@@ -1,0 +1,14 @@
+{
+ "id": "SFX_014",
+ "ad": "Tencere ritmi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Tencere ritmi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket2.py)",
+ "tarif": {
+  "islev": "SFX_014_TENCERE"
+ },
+ "dosya": "assets/audio/SFX_014_TENCERE.wav"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "ANIM_030_WORK",
+ "ad": "Elleriyle uğraşma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Elleriyle uğraşma",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "anahtar kare (JSON)",
+ "dur": 0.75,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "solK": [
+    -1.15,
+    0,
+    -0.1
+   ],
+   "sagK": [
+    -1.45,
+    0,
+    0.1
+   ],
+   "govde": [
+    0.16,
+    0.08,
+    0
+   ],
+   "bas": [
+    0.2,
+    0.12,
+    0
+   ]
+  },
+  {
+   "t": 0.5,
+   "solK": [
+    -1.5,
+    0,
+    -0.2
+   ],
+   "sagK": [
+    -1.1,
+    0,
+    0.2
+   ],
+   "govde": [
+    0.2,
+    -0.08,
+    0
+   ],
+   "bas": [
+    0.22,
+    -0.12,
+    0
+   ]
+  },
+  {
+   "t": 1,
+   "solK": [
+    -1.15,
+    0,
+    -0.1
+   ],
+   "sagK": [
+    -1.45,
+    0,
+    0.1
+   ],
+   "govde": [
+    0.16,
+    0.08,
+    0
+   ],
+   "bas": [
+    0.2,
+    0.12,
+    0
+   ]
+  }
+ ]
+}

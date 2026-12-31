@@ -1,0 +1,21 @@
+{
+ "id": "PROP_010",
+ "ad": "Kuş sürüsü",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Kuş sürüsü",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+ "uretim_tarifi": {
+  "builder": "kuslar",
+  "params": {
+   "n": 16
+  }
+ },
+ "builder": "kuslar",
+ "params": {
+  "n": 16
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

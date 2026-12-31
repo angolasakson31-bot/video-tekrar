@@ -15,7 +15,11 @@ def bagimsiz_film(P): # sahne verisi + kutuphanedeki ASIL varliklar (film.json i
             if a["params" if g=="varlik" else "keys"]!=F[g][k].get("params" if g=="varlik" else "keys"): fark.append(k)
             F[g][k]=a
     return F,fark
-def goz(F,sorgu):
+def goz(F,sorgu): # buyuk sorgu 3 surece bolunur
+    n=min(3,len(sorgu)//4)
+    if n<2: return _goz(F,sorgu)
+    from concurrent.futures import ThreadPoolExecutor as X; k=-(-len(sorgu)//n); return sum(X(n).map(lambda i:_goz(F,sorgu[i*k:(i+1)*k]),range(n)),[])
+def _goz(F,sorgu):
     with tempfile.TemporaryDirectory() as d:
         json.dump(F,open(d+"/f.json","w")); json.dump(sorgu,open(d+"/q.json","w")); r=subprocess.run(["node",yol("quality-control","goz.cjs"),d+"/f.json",d+"/q.json"],capture_output=True,text=True)
         if r.returncode: raise RuntimeError(r.stderr[-400:])
@@ -33,6 +37,6 @@ def kamera_hatalari(id,o): # goz olcumu -> hata listesi
     if k: e("KAM_KADRAJ","MAJOR",f"Öznenin başı sahnenin %{100*len(k)//n} kadarında kadraj dışında.","track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı.")
     f=[r for r in o if r["on"]>R["on_nesne_max"]]
     if f and not ic: e("KAM_ONNESNE","MAJOR",f"Ön plandaki bir nesne kadrajın %{int(100*max(r['on'] for r in f))} kadarını kapatıyor.","Kamera açısı değiştirilmeli.")
-    alt=[r for r in o if r.get("kafaBoy",0)>.08 and .66<r["ekran"][1]<.74 and r["kadraj"]>=.8]
+    alt=[r for r in o if (r.get("kafaBoy") or 0)>.08 and .66<r["ekran"][1]<.74 and r["kadraj"]>=.8]
     if len(alt)>n/2: e("KAM_ALTYAZI","MINOR","Yüz altyazı bandının arkasında kalıyor.","headroom düşürülmeli.")
     return h

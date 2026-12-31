@@ -1,0 +1,49 @@
+{
+ "id": "PROP_007",
+ "ad": "Denizdeki kedi",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Denizdeki kedi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+ "uretim_tarifi": {
+  "builder": "kedi",
+  "params": {
+   "bahcesiz": 1,
+   "pembe": "#4a3560",
+   "kunyesiz": 1,
+   "parla": 2.6,
+   "renk": [
+    "#151d3d",
+    "#26335f",
+    "#1b2448",
+    "#1b2448"
+   ],
+   "goz": [
+    "#fff7b0",
+    "#ffc93a",
+    "#e07a18"
+   ]
+  }
+ },
+ "builder": "kedi",
+ "params": {
+  "bahcesiz": 1,
+  "pembe": "#4a3560",
+  "kunyesiz": 1,
+  "parla": 2.6,
+  "renk": [
+   "#151d3d",
+   "#26335f",
+   "#1b2448",
+   "#1b2448"
+  ],
+  "goz": [
+   "#fff7b0",
+   "#ffc93a",
+   "#e07a18"
+  ]
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

@@ -85,7 +85,11 @@
   "poz": 1.2,
   "doy": 1.1,
   "vinyet": 0.26,
-  "parlama": 0.34
+  "parlama": 0.34,
+  "kontur": [
+   "#8fb0ff",
+   1.1
+  ]
  },
  "safak": {
   "gokUst": "#5b62b8",
@@ -130,5 +134,154 @@
   "doy": 1.12,
   "vinyet": 0.2,
   "parlama": 0.25
+ },
+ "meydan_gunduz": {
+  "gokUst": "#3f86d8",
+  "gokAlt": "#a9d6f2",
+  "yildiz": 0,
+  "cisim": [
+   0.6,
+   0.75,
+   0.4
+  ],
+  "cisimRenk": "#fff3d0",
+  "bulut": "#ffffff",
+  "bulutIsik": "#7f98b8",
+  "sis": [
+   70,
+   420
+  ],
+  "hemi": [
+   "#cfe4ff",
+   "#b79a86",
+   1.7
+  ],
+  "ana": [
+   "#fff0d2",
+   2.7,
+   [
+    0.55,
+    0.8,
+    -0.5
+   ]
+  ],
+  "dolgu": [
+   "#ffe6d0",
+   0.75
+  ],
+  "deniz": [
+   "#1a63a8",
+   "#3f9ed0"
+  ],
+  "pencere": 0.12,
+  "poz": 1.24,
+  "doy": 1.2,
+  "vinyet": 0.12,
+  "parlama": 0.16,
+  "kontur": [
+   "#fff0d0",
+   0.9
+  ]
+ },
+ "ani": {
+  "gokUst": "#f0b48a",
+  "gokAlt": "#ffe6c4",
+  "yildiz": 0,
+  "cisim": [
+   0.6,
+   0.75,
+   0.4
+  ],
+  "cisimRenk": "#fff3d0",
+  "bulut": "#fff3df",
+  "bulutIsik": "#d8a888",
+  "sis": [
+   30,
+   150
+  ],
+  "hemi": [
+   "#ffe9cc",
+   "#d8a07a",
+   1.8
+  ],
+  "ana": [
+   "#ffd7a0",
+   2.5,
+   [
+    0.7,
+    0.55,
+    -0.5
+   ]
+  ],
+  "dolgu": [
+   "#ffe6d0",
+   0.75
+  ],
+  "deniz": [
+   "#c88a70",
+   "#f0c49a"
+  ],
+  "pencere": 0.12,
+  "poz": 1.24,
+  "doy": 0.82,
+  "vinyet": 0.5,
+  "parlama": 0.4,
+  "kontur": [
+   "#fff0d0",
+   0.9
+  ],
+  "tint": [
+   1.06,
+   1,
+   0.88
+  ]
+ },
+ "kabus": {
+  "gokUst": "#2a0612",
+  "gokAlt": "#b0263a",
+  "yildiz": 0,
+  "cisim": [
+   -0.35,
+   0.42,
+   -1
+  ],
+  "cisimRenk": "#e8efff",
+  "bulut": "#5a1024",
+  "bulutIsik": "#3a0818",
+  "sis": [
+   40,
+   190
+  ],
+  "hemi": [
+   "#ff7a80",
+   "#3a1020",
+   1.1
+  ],
+  "ana": [
+   "#ff8a70",
+   2.4,
+   [
+    -0.5,
+    0.35,
+    -0.7
+   ]
+  ],
+  "dolgu": [
+   "#ff6a4a",
+   0.7
+  ],
+  "deniz": [
+   "#3a0818",
+   "#8a1a2a"
+  ],
+  "pencere": 1.7,
+  "poz": 1.2,
+  "doy": 1.1,
+  "vinyet": 0.45,
+  "parlama": 0.34,
+  "kontur": [
+   "#ff5a4a",
+   1.6
+  ]
  }
 }

@@ -1,0 +1,64 @@
+{
+ "id": "ANIM_032_LEAN_BACK",
+ "ad": "Geriye çekilme",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Geriye çekilme",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "anahtar kare (JSON)",
+ "dur": 0.8,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 0.35,
+   "govde": [
+    -0.32,
+    0,
+    0
+   ],
+   "bas": [
+    -0.1,
+    0,
+    0
+   ],
+   "solK": [
+    -0.9,
+    0,
+    0.9
+   ],
+   "sagK": [
+    -0.9,
+    0,
+    -0.9
+   ],
+   "z": -0.15
+  },
+  {
+   "t": 1,
+   "govde": [
+    -0.24,
+    0,
+    0
+   ],
+   "bas": [
+    -0.05,
+    0,
+    0
+   ],
+   "solK": [
+    -0.7,
+    0,
+    0.7
+   ],
+   "sagK": [
+    -0.7,
+    0,
+    -0.7
+   ],
+   "z": -0.1
+  }
+ ]
+}

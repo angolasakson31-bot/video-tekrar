@@ -22,3 +22,12 @@ Kod yazma, motoru okuma. Yalnızca JSON yaz ve komut çalıştır. `PY=productio
 - Duygu yakın plan, mekân geniş plan, yürüyüş track, gerilim orbit veya push_in, sakin an static. Yürüyüş yönü ardışık sahnelerde ekranda aynı kalsın.
 - Yüzler: normal mutlu kizgin bagiran korku uzgun hayran sinsi kirp. Konuşan karaktere `"talk":true`.
 - Atmosfer: gunduz gece safak. Zemin düzeni ve yürünebilir alan mekânın `asset.json` dosyasında.
+
+## Film dili (PROJECT_002 ve sonrası bunu kullan)
+Tam örnek: `projects/PROJECT_002_PAMUK/script/sahneler.py` (çekim listesini `scenes.json` dosyasına çevirir).
+- Serbest kamera: `move:"path"`, `keys:[{at,pos,look,fov,roll}]`; `pesinde:true` özneyi izler, `uc` kesme anındaki hız. Plan kesilirken kamera hâlâ hareket etsin.
+- Geçiş: `cikis`/`giris` `{tip:"savur"|"dal",yon,sure}`; iki planı bağlamak için ikisinde de aynı `yon`. Aynı kadrajda eşleşen kesme en güçlüsü. Geçişi her kesmeye koyma, 4–6 yer yeter.
+- `sars:[{at,guc,sonum|surekli}]` sarsıntı, `el` elde kamera, `golge` büyük nesnede 34–46.
+- Oyunculuk: `face` liste olabilir (dönüş), `titre`, `faz`; yüzler ayrıca aglayan hapsu gidik sus. Her planda ön, orta ve arkada bir şey olsun, ayakta boş duran kalmasın.
+- Canlı nesne: `p:{...}` durum değeri (`keys` içinde de). Dev kedi PROP_005: bas goz bx by gul agiz kabar kulak uza egil egim mir kiz gizliKunye.
+- Atmosfer ayrıca: meydan_gunduz ani kabus. Bilerek yapılan kural dışı kadraj: sahneye `niyet:{KOD:"gerekçe"}`.

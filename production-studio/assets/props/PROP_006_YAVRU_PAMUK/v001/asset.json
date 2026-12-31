@@ -1,0 +1,21 @@
+{
+ "id": "PROP_006",
+ "ad": "Yavru Pamuk",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Pamuk'un yavru hâli, scale 0.085 ile kullanılır",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+ "uretim_tarifi": {
+  "builder": "kedi",
+  "params": {
+   "genc": 1
+  }
+ },
+ "builder": "kedi",
+ "params": {
+  "genc": 1
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

@@ -3,7 +3,7 @@
 import sys,subprocess,shutil,time as Z,numpy as np
 from difflib import SequenceMatcher as SM
 from ortak import *; import varlik as V
-PY=sys.executable; ENG=[yol("engine",x) for x in("modeller.js","studyo.js","kamera.js")]; SR=48000; ON=.12
+PY=sys.executable; ENG=[yol("engine",x) for x in("modeller.js","studyo.js","kamera.js","modeller2.js")]; SR=48000; ON=.12
 kos=lambda *a,**k:subprocess.run([str(x) for x in a],check=True,**k)
 class Proje:
     def __init__(s,ad): s.ad=ad; s.d=proje(ad); s.y=lambda *a:os.path.join(s.d,*a); s.c=db()
@@ -70,8 +70,13 @@ def zamanla(P):
         for c in r.get("characters",[]):
             for a in c.get("actions",[]): a["t0"]=f(a.get("at",0)); a["t1"]=f(a.get("until")); a["tut"]=a.get("hold",False)
             c["faces"]=[dict(face=q["face"],t0=f(q.get("at",0))) for q in c.get("faces",[])]
+            if isinstance(c.get("face"),list): [q.update(t0=f(q.get("at",0))) for q in c["face"]]
             if "go" in c: c["go"]=[f(x)/(son-bas) for x in c["go"]]
+        for q in r["camera"].get("keys",[]): q["t0"]=f(q.get("at",0))
+        for q in r["camera"].get("sars",[]): q["t0"]=f(q.get("at",0))
+        r["camera"]["sure"]=round(son-bas,3)
         for p in r.get("props",[]):
+            if "at" in p: p["t0"]=f(p["at"])
             for k in p.get("keys",[]): k["t0"]=f(k.get("at",0))
         for x in r.get("sfx",[]): x["t0"]=round(bas+f(x.get("at",0)),3)
         # ayak sesleri yuruyus dongusunden kendiliginden cikar

@@ -1,0 +1,4055 @@
+{
+ "title": "Pamuk'u uyandırma",
+ "voice": "VOICE_001",
+ "speed": 1.1,
+ "tail": 2.2,
+ "ambience": {
+  "id": "SFX_003",
+  "gain": 0.05
+ },
+ "music": [
+  {
+   "id": "MUS_001",
+   "from": "SCENE_001"
+  },
+  {
+   "id": "MUS_002",
+   "from": "SCENE_007"
+  },
+  {
+   "id": "MUS_003",
+   "from": "SCENE_019"
+  },
+  {
+   "id": "MUS_004",
+   "from": "SCENE_024"
+  },
+  {
+   "id": "MUS_002",
+   "from": "SCENE_026"
+  }
+ ],
+ "mix": {
+  "music": 0.2
+ },
+ "scenes": [
+  {
+   "id": "SCENE_001",
+   "purpose": "Dev kediyi ve kasabayı tek harekette göster",
+   "narration": "Kasabamızın ortasında dev bir kedi uyuyor.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      2,
+      -11
+     ],
+     "end": [
+      2,
+      -15
+     ],
+     "face": 180,
+     "actions": [
+      {
+       "anim": "ANIM_019_TIPTOE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_002",
+     "start": [
+      -7,
+      -9
+     ],
+     "end": [
+      -2.5,
+      -9
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_019_TIPTOE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_007",
+     "start": [
+      10,
+      -13
+     ],
+     "end": [
+      6,
+      -13
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_019_TIPTOE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {}
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       -15,
+       36,
+       -66
+      ],
+      "look": [
+       3,
+       14,
+       20
+      ],
+      "fov": 44,
+      "roll": 0
+     },
+     {
+      "at": 0.55,
+      "pos": [
+       -5,
+       15,
+       -42
+      ],
+      "look": [
+       0,
+       11,
+       14
+      ],
+      "fov": 42,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       1,
+       8.2,
+       -31
+      ],
+      "look": [
+       0,
+       9,
+       8
+      ],
+      "fov": 40,
+      "roll": 0
+     }
+    ],
+    "subject": "PROP_005",
+    "golge": 46,
+    "dof": 0.12
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "SCENE_002",
+   "purpose": "Kuralı söyle, izleyiciyi içeri al",
+   "narration": "Ve ses çıkarmak yasak.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      1,
+      -14
+     ],
+     "face": [
+      {
+       "at": 0,
+       "deg": 35
+      },
+      {
+       "at": 0.08,
+       "deg": 184
+      }
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_025_HUSH",
+       "at": 0.12,
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal",
+       "at": 0
+      },
+      {
+       "face": "sus",
+       "at": 0.18
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {}
+    }
+   ],
+   "camera": {
+    "shot": "MCU",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       -0.6,
+       6.6,
+       -21.6
+      ],
+      "look": [
+       0.9,
+       5.7,
+       -14
+      ],
+      "fov": 34,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       0.6,
+       6.2,
+       -19.8
+      ],
+      "look": [
+       1,
+       5.75,
+       -14
+      ],
+      "fov": 34,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_001",
+    "cikis": {
+     "tip": "savur",
+     "yon": 1,
+     "sure": 0.2
+    },
+    "dof": 0.7
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_004",
+     "at": "@yasak+0.35",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "SCENE_003",
+   "purpose": "Ayaklardan yüzlere: herkes sessiz",
+   "narration": "Herkes parmak ucunda yürür.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_002",
+     "start": [
+      9.5,
+      -10
+     ],
+     "end": [
+      4,
+      -10
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_019_TIPTOE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "sus"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_006",
+     "start": [
+      12.2,
+      -8.6
+     ],
+     "end": [
+      6.7,
+      -8.6
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_019_TIPTOE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "gidik"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_008",
+     "start": [
+      6.9,
+      -8.4
+     ],
+     "end": [
+      1.4,
+      -8.4
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_019_TIPTOE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {}
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       11.5,
+       2.8,
+       -18
+      ],
+      "look": [
+       9.4,
+       3,
+       -10
+      ],
+      "fov": 42,
+      "roll": 0
+     },
+     {
+      "at": 0.42,
+      "pos": [
+       10.4,
+       3.6,
+       -19
+      ],
+      "look": [
+       9.3,
+       3.7,
+       -10
+      ],
+      "fov": 42,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       7.2,
+       6.4,
+       -21.5
+      ],
+      "look": [
+       9.2,
+       5.3,
+       -10
+      ],
+      "fov": 42,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_002",
+    "pesinde": true,
+    "giris": {
+     "tip": "savur",
+     "yon": 1,
+     "sure": 0.26
+    },
+    "dof": 0.35
+   },
+   "transition": "cut",
+   "niyet": {
+    "KAM_KADRAJ": "Plan parmak uçlarındaki ayaklardan başlayıp yüze çıkar."
+   }
+  },
+  {
+   "id": "SCENE_004",
+   "purpose": "Komik ayrıntı: çoraplı tencereler",
+   "narration": "Aşçı, tencerelerine çorap giydirir.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_003",
+     "start": [
+      -13,
+      -5.8
+     ],
+     "face": 180,
+     "actions": [
+      {
+       "anim": "ANIM_030_WORK"
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal",
+       "at": 0
+      },
+      {
+       "face": "mutlu",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "id": "CHAR_005",
+     "start": [
+      -16.6,
+      -6.2
+     ],
+     "face": 150,
+     "actions": [
+      {
+       "anim": "ANIM_025_HUSH",
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "sus"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {}
+    },
+    {
+     "id": "PROP_008",
+     "pos": [
+      -14.6,
+      4.05,
+      -8.3
+     ]
+    },
+    {
+     "id": "PROP_008",
+     "pos": [
+      -12.9,
+      4.05,
+      -8.5
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "pos": [
+        -12.9,
+        4.25,
+        -8.4
+       ],
+       "rot": [
+        0,
+        0,
+        8
+       ]
+      },
+      {
+       "at": 0.4,
+       "pos": [
+        -12.9,
+        4.05,
+        -8.5
+       ],
+       "rot": [
+        0,
+        30,
+        -5
+       ]
+      },
+      {
+       "at": 0.7,
+       "pos": [
+        -12.9,
+        4.05,
+        -8.5
+       ],
+       "rot": [
+        0,
+        60,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "PROP_008",
+     "pos": [
+      -11.2,
+      4.05,
+      -8.2
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "MS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       -6.5,
+       7.2,
+       -15
+      ],
+      "look": [
+       -12,
+       5.2,
+       -7
+      ],
+      "fov": 38,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       -13.2,
+       8.4,
+       -16.8
+      ],
+      "look": [
+       -13,
+       5.6,
+       -7
+      ],
+      "fov": 36,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_003",
+    "dof": 0.6
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "SCENE_005",
+   "purpose": "Kaptan fısıldayarak bağırıyor",
+   "narration": "Kaptan bile fısıldayarak bağırır.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_004",
+     "start": [
+      8,
+      -16
+     ],
+     "face": 196,
+     "actions": [
+      {
+       "anim": "ANIM_029_WHISPER_SHOUT"
+      }
+     ],
+     "faces": [
+      {
+       "face": "bagiran"
+      }
+     ],
+     "talk": true
+    },
+    {
+     "id": "CHAR_006",
+     "start": [
+      4.6,
+      -12.5
+     ],
+     "face": 200,
+     "actions": [
+      {
+       "anim": "ANIM_024_SHIVER"
+      }
+     ],
+     "faces": [
+      {
+       "face": "sus"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_007",
+     "start": [
+      12,
+      -12
+     ],
+     "face": 170,
+     "actions": [
+      {
+       "anim": "ANIM_019_TIPTOE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "sus"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {}
+    }
+   ],
+   "camera": {
+    "shot": "MCU",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       3,
+       5.6,
+       -26.5
+      ],
+      "look": [
+       8,
+       6.2,
+       -16
+      ],
+      "fov": 42,
+      "roll": -7
+     },
+     {
+      "at": 0.35,
+      "pos": [
+       5.2,
+       6.3,
+       -25.3
+      ],
+      "look": [
+       8,
+       6.2,
+       -16
+      ],
+      "fov": 36,
+      "roll": -5
+     },
+     {
+      "at": 1,
+      "pos": [
+       5.9,
+       6.5,
+       -24.4
+      ],
+      "look": [
+       8,
+       6.3,
+       -16
+      ],
+      "fov": 35,
+      "roll": -3
+     }
+    ],
+    "subject": "CHAR_004",
+    "giris": {
+     "tip": "dal",
+     "sure": 0.25
+    },
+    "cikis": {
+     "tip": "savur",
+     "yon": -1,
+     "sure": 0.2
+    },
+    "dof": 0.6
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "SCENE_006",
+   "purpose": "Korkulan hâli: kâbus",
+   "narration": "Çünkü uyanırsa, hepimizi yermiş.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "kabus",
+   "characters": [
+    {
+     "id": "CHAR_007",
+     "start": [
+      -5,
+      -6
+     ],
+     "end": [
+      -8.5,
+      -16
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_023_PANIC_RUN"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_008",
+     "start": [
+      4,
+      -5
+     ],
+     "end": [
+      9.5,
+      -17
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_023_PANIC_RUN"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_006",
+     "start": [
+      0.5,
+      -3
+     ],
+     "end": [
+      -2.4,
+      -11
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_023_PANIC_RUN"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "p": {
+        "bas": 0.75,
+        "goz": 0.7,
+        "kiz": 1,
+        "gizliKunye": 1,
+        "agiz": 0.1,
+        "kulak": 0.5,
+        "kabar": 0.6
+       }
+      },
+      {
+       "at": "@hepimizi",
+       "p": {
+        "bas": 1,
+        "goz": 0.8,
+        "kiz": 1,
+        "gizliKunye": 1,
+        "agiz": 0.25,
+        "kulak": 1,
+        "kabar": 1
+       }
+      },
+      {
+       "at": "@yermiş",
+       "p": {
+        "bas": 0.9,
+        "goz": 0.8,
+        "kiz": 1,
+        "gizliKunye": 1,
+        "agiz": 1,
+        "kulak": 1,
+        "kabar": 1,
+        "uza": 4,
+        "egil": 0.15
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       7,
+       3,
+       -25
+      ],
+      "look": [
+       0,
+       13,
+       6
+      ],
+      "fov": 58,
+      "roll": -8
+     },
+     {
+      "at": 1,
+      "pos": [
+       1.5,
+       3.4,
+       -18.5
+      ],
+      "look": [
+       0,
+       16,
+       6
+      ],
+      "fov": 62,
+      "roll": -3
+     }
+    ],
+    "subject": "PROP_005",
+    "giris": {
+     "tip": "savur",
+     "yon": -1,
+     "sure": 0.26
+    },
+    "golge": 40,
+    "sars": [
+     {
+      "at": "@hepimizi",
+      "guc": 0.25,
+      "surekli": true
+     }
+    ],
+    "dof": 0.1
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_006",
+     "at": "@hepimizi",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "SCENE_007",
+   "purpose": "Burnu kaşınıyor",
+   "narration": "Ama bir gün, burnum kaşındı.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      1,
+      -6
+     ],
+     "face": 180,
+     "actions": [
+      {
+       "anim": "ANIM_020_ITCH",
+       "at": 0.3,
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal",
+       "at": 0
+      },
+      {
+       "face": "gidik",
+       "at": "@burnum"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {}
+    }
+   ],
+   "camera": {
+    "shot": "CU",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       2.6,
+       6.5,
+       -14
+      ],
+      "look": [
+       1,
+       6,
+       -6
+      ],
+      "fov": 38,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       1.2,
+       6.1,
+       -10.6
+      ],
+      "look": [
+       1,
+       5.95,
+       -6
+      ],
+      "fov": 44,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_001",
+    "dof": 0.8
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "SCENE_008",
+   "purpose": "Üç adımda tırmanan gerilim",
+   "narration": "Tuttum. Tuttum. Tutamadım.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      1,
+      -6
+     ],
+     "face": 180,
+     "actions": [
+      {
+       "anim": "ANIM_020_ITCH",
+       "until": 0.6
+      },
+      {
+       "anim": "ANIM_032_LEAN_BACK",
+       "at": "@tutamadım",
+       "hold": true,
+       "guc": 1.3
+      }
+     ],
+     "faces": [
+      {
+       "face": "gidik",
+       "at": 0
+      },
+      {
+       "face": "hapsu",
+       "at": "@tutamadım"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_003",
+     "start": [
+      6.2,
+      -3.5
+     ],
+     "face": [
+      {
+       "at": 0,
+       "deg": 180
+      },
+      {
+       "at": 0.2,
+       "deg": 245
+      }
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_012_SURPRISE",
+       "at": 0.25,
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal",
+       "at": 0
+      },
+      {
+       "face": "korku",
+       "at": 0.25
+      }
+     ]
+    },
+    {
+     "id": "CHAR_002",
+     "start": [
+      -3.6,
+      -3.4
+     ],
+     "face": [
+      {
+       "at": 0,
+       "deg": 200
+      },
+      {
+       "at": 0.3,
+       "deg": 112
+      }
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_012_SURPRISE",
+       "at": 0.32,
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal",
+       "at": 0
+      },
+      {
+       "face": "korku",
+       "at": 0.32
+      }
+     ]
+    },
+    {
+     "id": "CHAR_004",
+     "start": [
+      9.6,
+      -7.5
+     ],
+     "face": [
+      {
+       "at": 0,
+       "deg": 200
+      },
+      {
+       "at": 0.15,
+       "deg": 280
+      }
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_012_SURPRISE",
+       "at": 0.2,
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal",
+       "at": 0
+      },
+      {
+       "face": "korku",
+       "at": 0.2
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {}
+    }
+   ],
+   "camera": {
+    "shot": "MS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       7.5,
+       6.6,
+       -19
+      ],
+      "look": [
+       1,
+       5.8,
+       -6
+      ],
+      "fov": 38,
+      "roll": 0
+     },
+     {
+      "at": 0.24,
+      "pos": [
+       5.4,
+       6.5,
+       -16.4
+      ],
+      "look": [
+       1,
+       5.8,
+       -6
+      ],
+      "fov": 38,
+      "roll": 0
+     },
+     {
+      "at": 0.36,
+      "pos": [
+       4.2,
+       6.3,
+       -14.2
+      ],
+      "look": [
+       1,
+       5.9,
+       -6
+      ],
+      "fov": 36,
+      "roll": 3
+     },
+     {
+      "at": 0.58,
+      "pos": [
+       3.4,
+       6.2,
+       -13.2
+      ],
+      "look": [
+       1,
+       5.9,
+       -6
+      ],
+      "fov": 36,
+      "roll": 3
+     },
+     {
+      "at": 0.7,
+      "pos": [
+       2.1,
+       6.1,
+       -11.2
+      ],
+      "look": [
+       1,
+       6,
+       -6
+      ],
+      "fov": 38,
+      "roll": -4
+     },
+     {
+      "at": 1,
+      "pos": [
+       1.7,
+       6.1,
+       -10.7
+      ],
+      "look": [
+       1,
+       6.05,
+       -6
+      ],
+      "fov": 38,
+      "roll": -5
+     }
+    ],
+    "subject": "CHAR_001",
+    "dof": 0.4
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "SCENE_009",
+   "purpose": "Hapşırık patlıyor",
+   "narration": "Hapşu!",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      1,
+      -6
+     ],
+     "face": 180,
+     "actions": [
+      {
+       "anim": "ANIM_021_SNEEZE",
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "hapsu"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_003",
+     "start": [
+      6.2,
+      -3.5
+     ],
+     "face": 245,
+     "actions": [
+      {
+       "anim": "ANIM_022_FREEZE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_002",
+     "start": [
+      -3.6,
+      -3.4
+     ],
+     "face": 112,
+     "actions": [
+      {
+       "anim": "ANIM_022_FREEZE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_004",
+     "start": [
+      9.6,
+      -7.5
+     ],
+     "face": 280,
+     "actions": [
+      {
+       "anim": "ANIM_022_FREEZE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {}
+    },
+    {
+     "id": "PROP_011",
+     "pos": [
+      1,
+      5.6,
+      -7.4
+     ],
+     "at": 0.16
+    }
+   ],
+   "camera": {
+    "shot": "MWS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       1.2,
+       5.8,
+       -10.4
+      ],
+      "look": [
+       1,
+       5.9,
+       -6
+      ],
+      "fov": 44,
+      "roll": 0
+     },
+     {
+      "at": 0.35,
+      "pos": [
+       1,
+       7,
+       -16
+      ],
+      "look": [
+       1,
+       5.6,
+       -6
+      ],
+      "fov": 56,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       1,
+       7.6,
+       -19
+      ],
+      "look": [
+       1,
+       5.6,
+       -5
+      ],
+      "fov": 58,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_001",
+    "uc": 0.2,
+    "dof": 0.2,
+    "sars": [
+     {
+      "at": 0.08,
+      "guc": 2.4,
+      "sonum": 4
+     }
+    ]
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_016",
+     "at": 0.1,
+     "gain": 0.6
+    },
+    {
+     "id": "SFX_005",
+     "at": 0.12,
+     "gain": 0.45
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "SCENE_010",
+   "purpose": "Donup kalan kalabalık",
+   "narration": "Herkes dondu.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      1,
+      -6
+     ],
+     "face": 180,
+     "actions": [
+      {
+       "anim": "ANIM_022_FREEZE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_003",
+     "start": [
+      6,
+      -3
+     ],
+     "face": 235,
+     "actions": [
+      {
+       "anim": "ANIM_022_FREEZE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_002",
+     "start": [
+      -3.6,
+      -3.4
+     ],
+     "face": 120,
+     "actions": [
+      {
+       "anim": "ANIM_022_FREEZE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_007",
+     "start": [
+      -7.5,
+      -6.5
+     ],
+     "face": 100,
+     "actions": [
+      {
+       "anim": "ANIM_022_FREEZE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "sus"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_008",
+     "start": [
+      -5.6,
+      -10.5
+     ],
+     "face": 60,
+     "actions": [
+      {
+       "anim": "ANIM_022_FREEZE"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {}
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       12.5,
+       5.6,
+       -15.5
+      ],
+      "look": [
+       1,
+       5.2,
+       -5
+      ],
+      "fov": 40,
+      "roll": 4
+     },
+     {
+      "at": 1,
+      "pos": [
+       7.5,
+       6,
+       -18.5
+      ],
+      "look": [
+       0.5,
+       5.3,
+       -5
+      ],
+      "fov": 38,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_001",
+    "dof": 0.15
+   },
+   "transition": "cut",
+   "hold": 0.25
+  },
+  {
+   "id": "SCENE_011",
+   "purpose": "Kuşlar kaçıyor",
+   "narration": "Kuşlar havalandı.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {}
+    },
+    {
+     "id": "PROP_010",
+     "pos": [
+      -1,
+      21,
+      10
+     ],
+     "at": 0.05
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       5,
+       7,
+       -24
+      ],
+      "look": [
+       0,
+       19,
+       8
+      ],
+      "fov": 46,
+      "roll": 0
+     },
+     {
+      "at": 0.35,
+      "pos": [
+       4.5,
+       7,
+       -23
+      ],
+      "look": [
+       0,
+       24,
+       8
+      ],
+      "fov": 46,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       3.5,
+       7,
+       -22
+      ],
+      "look": [
+       0,
+       37,
+       2
+      ],
+      "fov": 50,
+      "roll": 0
+     }
+    ],
+    "point": [
+     0,
+     24,
+     8
+    ],
+    "dof": 0.05,
+    "golge": 46
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_012",
+     "at": 0.02,
+     "gain": 0.6
+    }
+   ],
+   "hold": 0.1
+  },
+  {
+   "id": "SCENE_012",
+   "purpose": "Göz açılıyor",
+   "narration": "Sonra koca bir göz açıldı.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "p": {}
+      },
+      {
+       "at": "@koca",
+       "p": {
+        "goz": 0.0
+       }
+      },
+      {
+       "at": "@göz",
+       "p": {
+        "goz": 0.95,
+        "by": 0.1
+       }
+      },
+      {
+       "at": "@açıldı",
+       "p": {
+        "goz": 1,
+        "bx": 0.05,
+        "by": -0.25
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "CU",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       7.5,
+       9.2,
+       -12.5
+      ],
+      "look": [
+       3.6,
+       9.9,
+       5
+      ],
+      "fov": 34,
+      "roll": 0
+     },
+     {
+      "at": 0.5,
+      "pos": [
+       5.6,
+       9.8,
+       -9
+      ],
+      "look": [
+       3.75,
+       10.1,
+       5
+      ],
+      "fov": 32,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       4.8,
+       10,
+       -7.4
+      ],
+      "look": [
+       3.75,
+       10.2,
+       5
+      ],
+      "fov": 30,
+      "roll": 0
+     }
+    ],
+    "point": [
+     3.75,
+     10.2,
+     5
+    ],
+    "dof": 0.15,
+    "golge": 30,
+    "cikis": {
+     "tip": "dal",
+     "sure": 0.16
+    },
+    "sars": [
+     {
+      "at": "@göz",
+      "guc": 0.5,
+      "sonum": 3
+     }
+    ]
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_005",
+     "at": "@göz",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "id": "SCENE_013",
+   "purpose": "Herkes kaçar, çocuk kalır",
+   "narration": "Herkes kaçtı. Ben kaçamadım.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      1,
+      -7
+     ],
+     "face": 180,
+     "actions": [
+      {
+       "anim": "ANIM_024_SHIVER"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ],
+     "titre": 0.03
+    },
+    {
+     "id": "CHAR_003",
+     "start": [
+      7,
+      -5
+     ],
+     "end": [
+      9.5,
+      -27
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_023_PANIC_RUN"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ],
+     "go": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "id": "CHAR_002",
+     "start": [
+      -4.5,
+      -5
+     ],
+     "end": [
+      -8,
+      -27
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_023_PANIC_RUN"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ],
+     "go": [
+      0,
+      0.55
+     ]
+    },
+    {
+     "id": "CHAR_007",
+     "start": [
+      -7.5,
+      -6.5
+     ],
+     "end": [
+      -13,
+      -24
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_023_PANIC_RUN"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ],
+     "go": [
+      0,
+      0.45
+     ]
+    },
+    {
+     "id": "CHAR_004",
+     "start": [
+      11,
+      -9
+     ],
+     "end": [
+      15,
+      -26
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_023_PANIC_RUN"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ],
+     "go": [
+      0,
+      0.4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "p": {
+        "goz": 1,
+        "by": -0.25
+       }
+      },
+      {
+       "at": 0.45,
+       "p": {
+        "bas": 0.1,
+        "goz": 1,
+        "by": -0.25
+       }
+      },
+      {
+       "at": 1,
+       "p": {
+        "bas": 0.62,
+        "goz": 1,
+        "by": -0.5
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "MWS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       1,
+       5.2,
+       -22
+      ],
+      "look": [
+       1,
+       6.6,
+       -6
+      ],
+      "fov": 46,
+      "roll": 0
+     },
+     {
+      "at": 0.5,
+      "pos": [
+       1,
+       5.4,
+       -17
+      ],
+      "look": [
+       1,
+       7,
+       -6
+      ],
+      "fov": 42,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       1,
+       5.4,
+       -13.6
+      ],
+      "look": [
+       1,
+       7.6,
+       -5
+      ],
+      "fov": 40,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_001",
+    "giris": {
+     "tip": "dal",
+     "sure": 0.22
+    },
+    "golge": 34,
+    "sars": [
+     {
+      "at": 0,
+      "guc": 0.22,
+      "surekli": true
+     }
+    ],
+    "dof": 0.12
+   },
+   "transition": "cut",
+   "step_sfx": "SFX_001"
+  },
+  {
+   "id": "SCENE_014",
+   "purpose": "Dev burun çocuğa uzanıyor",
+   "narration": "Burnunu bana uzattı.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      0,
+      -8.4
+     ],
+     "face": 0,
+     "actions": [
+      {
+       "anim": "ANIM_032_LEAN_BACK",
+       "at": 0.1,
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku",
+       "at": 0
+      },
+      {
+       "face": "hayran",
+       "at": 0.72
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "p": {
+        "bas": 0.4,
+        "goz": 1,
+        "by": -0.5
+       }
+      },
+      {
+       "at": 0.75,
+       "p": {
+        "bas": 0,
+        "goz": 1,
+        "by": -0.35,
+        "uza": 6.6,
+        "yuk": -0.9,
+        "egil": 0.05
+       }
+      },
+      {
+       "at": 1,
+       "p": {
+        "bas": 0,
+        "goz": 0.85,
+        "by": -0.35,
+        "uza": 6.9,
+        "yuk": -0.9,
+        "egil": 0.05
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "MWS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       23,
+       10,
+       -19
+      ],
+      "look": [
+       0,
+       8.4,
+       -6.4
+      ],
+      "fov": 38,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       16.5,
+       6.8,
+       -14.5
+      ],
+      "look": [
+       0,
+       6.9,
+       -7
+      ],
+      "fov": 36,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_001",
+    "golge": 30,
+    "dof": 0.15
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_006",
+     "at": 0.05,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "id": "SCENE_015",
+   "purpose": "Künye: Pamuk",
+   "narration": "Boynunda bir künye vardı. Pamuk yazıyordu.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "p": {
+        "bas": 1,
+        "goz": 1,
+        "by": -0.45
+       }
+      },
+      {
+       "at": 1,
+       "p": {
+        "bas": 1,
+        "goz": 1,
+        "by": -0.45,
+        "egim": 0.1
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       7,
+       10,
+       -22
+      ],
+      "look": [
+       0,
+       18,
+       6
+      ],
+      "fov": 40,
+      "roll": 0
+     },
+     {
+      "at": 0.42,
+      "pos": [
+       4,
+       9,
+       -15
+      ],
+      "look": [
+       0,
+       11,
+       9
+      ],
+      "fov": 38,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       0.7,
+       7.8,
+       -6.5
+      ],
+      "look": [
+       0,
+       8.1,
+       10.3
+      ],
+      "fov": 32,
+      "roll": 0
+     }
+    ],
+    "point": [
+     0,
+     8.4,
+     10.3
+    ],
+    "golge": 34,
+    "dof": 0.12
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_009",
+     "at": "@Pamuk",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "id": "SCENE_016",
+   "purpose": "Kedinin gözünden minik çocuk",
+   "narration": "Fısıldadım: Pamuk?",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      0,
+      -11
+     ],
+     "face": 0,
+     "actions": [
+      {
+       "anim": "ANIM_015_LOOK_UP",
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "hayran"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "FS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       4.5,
+       19,
+       -3
+      ],
+      "look": [
+       0,
+       5,
+       -11
+      ],
+      "fov": 38,
+      "roll": -4
+     },
+     {
+      "at": 1,
+      "pos": [
+       1.6,
+       13.5,
+       -5.6
+      ],
+      "look": [
+       0,
+       5.6,
+       -11
+      ],
+      "fov": 34,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_001",
+    "dof": 0.25
+   },
+   "transition": "cut",
+   "hold": 0.2
+  },
+  {
+   "id": "SCENE_017",
+   "purpose": "Her yer titriyor",
+   "narration": "Bütün kasaba titremeye başladı.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      0,
+      -11
+     ],
+     "face": 0,
+     "actions": [
+      {
+       "anim": "ANIM_024_SHIVER"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ],
+     "titre": 0.05
+    },
+    {
+     "id": "CHAR_003",
+     "start": [
+      -3.2,
+      -11
+     ],
+     "face": 20,
+     "actions": [
+      {
+       "anim": "ANIM_024_SHIVER"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ],
+     "titre": 0.07,
+     "faz": 1
+    },
+    {
+     "id": "CHAR_008",
+     "start": [
+      -12.6,
+      -11.5
+     ],
+     "face": 30,
+     "actions": [
+      {
+       "anim": "ANIM_024_SHIVER"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ],
+     "titre": 0.07,
+     "faz": 2
+    },
+    {
+     "id": "CHAR_006",
+     "start": [
+      8,
+      -10
+     ],
+     "face": -20,
+     "actions": [
+      {
+       "anim": "ANIM_024_SHIVER"
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ],
+     "titre": 0.07,
+     "faz": 3
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "p": {
+        "bas": 1,
+        "goz": 0.9,
+        "by": -0.4
+       }
+      },
+      {
+       "at": "@titremeye",
+       "p": {
+        "bas": 1,
+        "goz": 0.55,
+        "by": -0.4,
+        "mir": 1
+       }
+      },
+      {
+       "at": 1,
+       "p": {
+        "bas": 1,
+        "goz": 0.35,
+        "by": -0.3,
+        "mir": 1
+       }
+      }
+     ]
+    },
+    {
+     "id": "PROP_011",
+     "pos": [
+      -9,
+      9,
+      -3
+     ],
+     "at": "@titremeye"
+    },
+    {
+     "id": "PROP_011",
+     "pos": [
+      6,
+      9,
+      -5
+     ],
+     "at": "@titremeye+0.2"
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       -14.5,
+       5.6,
+       -18
+      ],
+      "look": [
+       4,
+       9.5,
+       4
+      ],
+      "fov": 54,
+      "roll": -8
+     },
+     {
+      "at": 1,
+      "pos": [
+       -9.4,
+       6.2,
+       -18.6
+      ],
+      "look": [
+       1.5,
+       11,
+       4
+      ],
+      "fov": 52,
+      "roll": -4
+     }
+    ],
+    "subject": "PROP_005",
+    "golge": 44,
+    "sars": [
+     {
+      "at": "@kasaba",
+      "guc": 1.15,
+      "surekli": true
+     }
+    ],
+    "dof": 0.08
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_010",
+     "at": "@kasaba",
+     "gain": 0.75,
+     "until_end": true
+    },
+    {
+     "id": "SFX_005",
+     "at": "@titremeye",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "SCENE_018",
+   "purpose": "Mırlayan dev",
+   "narration": "Ama kızgın değildi. Mırlıyordu.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "p": {
+        "bas": 1,
+        "goz": 0.6,
+        "mir": 0.8
+       }
+      },
+      {
+       "at": "@mırlıyordu",
+       "p": {
+        "bas": 0.97,
+        "goz": 0.0,
+        "gul": 1,
+        "mir": 1,
+        "egim": 0.16
+       }
+      },
+      {
+       "at": 1,
+       "p": {
+        "bas": 0.95,
+        "goz": 0,
+        "gul": 1,
+        "mir": 1,
+        "egim": -0.1
+       }
+      }
+     ]
+    },
+    {
+     "id": "PROP_012",
+     "pos": [
+      0,
+      19,
+      -1
+     ],
+     "at": "@mırlıyordu"
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       8,
+       13.5,
+       -21
+      ],
+      "look": [
+       0,
+       18,
+       6
+      ],
+      "fov": 36,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       -5,
+       15.5,
+       -19
+      ],
+      "look": [
+       0,
+       18.6,
+       6
+      ],
+      "fov": 34,
+      "roll": 0
+     }
+    ],
+    "subject": "PROP_005",
+    "golge": 34,
+    "sars": [
+     {
+      "at": 0,
+      "guc": 0.18,
+      "surekli": true
+     }
+    ],
+    "dof": 0.08
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_010",
+     "at": 0,
+     "gain": 0.7,
+     "until_end": true
+    }
+   ],
+   "step": 0
+  },
+  {
+   "id": "SCENE_019",
+   "purpose": "Baston yere düşüyor",
+   "narration": "Arkamda bir baston düştü.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_002",
+     "start": [
+      -2.2,
+      -11.6
+     ],
+     "face": 0,
+     "actions": [],
+     "faces": [
+      {
+       "face": "aglayan"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {
+      "bas": 1,
+      "goz": 0,
+      "gul": 1,
+      "mir": 0.5
+     }
+    },
+    {
+     "id": "PROP_009",
+     "pos": [
+      -3.4,
+      2,
+      -14
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "rot": [
+        0,
+        20,
+        4
+       ]
+      },
+      {
+       "at": 0.22,
+       "rot": [
+        0,
+        20,
+        14
+       ]
+      },
+      {
+       "at": 0.52,
+       "rot": [
+        0,
+        24,
+        88
+       ]
+      },
+      {
+       "at": 0.62,
+       "rot": [
+        0,
+        26,
+        82
+       ]
+      },
+      {
+       "at": 0.72,
+       "rot": [
+        0,
+        27,
+        88
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "CU",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       -6.4,
+       3.6,
+       -20
+      ],
+      "look": [
+       -3.2,
+       3.9,
+       -14
+      ],
+      "fov": 34,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       -5.8,
+       3.1,
+       -19.8
+      ],
+      "look": [
+       -4.25,
+       2.5,
+       -14
+      ],
+      "fov": 38,
+      "roll": 4
+     }
+    ],
+    "subject": "PROP_009",
+    "dof": 0.8,
+    "sars": [
+     {
+      "at": 0.52,
+      "guc": 0.35,
+      "sonum": 8
+     }
+    ]
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_013",
+     "at": 0.52,
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "id": "SCENE_020",
+   "purpose": "Anneanne ağlıyor",
+   "narration": "Anneannem ağlıyordu.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_002",
+     "start": [
+      -2.2,
+      -12
+     ],
+     "face": 0,
+     "actions": [
+      {
+       "anim": "ANIM_027_CRY"
+      },
+      {
+       "anim": "ANIM_015_LOOK_UP",
+       "hold": true,
+       "guc": 0.35
+      }
+     ],
+     "faces": [
+      {
+       "face": "aglayan"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_001",
+     "start": [
+      2.4,
+      -15.5
+     ],
+     "face": [
+      {
+       "at": 0,
+       "deg": 0
+      },
+      {
+       "at": 0.25,
+       "deg": 300
+      }
+     ],
+     "actions": [],
+     "faces": [
+      {
+       "face": "uzgun"
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "CU",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       1.4,
+       6.9,
+       -3.6
+      ],
+      "look": [
+       -2.2,
+       6,
+       -12
+      ],
+      "fov": 36,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       -1.2,
+       6.5,
+       -6.2
+      ],
+      "look": [
+       -2.2,
+       6.05,
+       -12
+      ],
+      "fov": 34,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_002",
+    "dof": 0.8
+   },
+   "transition": "cut",
+   "hold": 0.35
+  },
+  {
+   "id": "SCENE_021",
+   "purpose": "Çocukluk anısı",
+   "narration": "Çocukken minicik bir kedi kaybetmiş.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "ani",
+   "characters": [
+    {
+     "id": "CHAR_009",
+     "start": [
+      1.5,
+      -11.4
+     ],
+     "face": [
+      {
+       "at": 0,
+       "deg": 215
+      }
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_033_PET"
+      }
+     ],
+     "faces": [
+      {
+       "face": "mutlu"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_006",
+     "pos": [
+      -0.7,
+      2,
+      -12
+     ],
+     "rot": [
+      0,
+      172,
+      0
+     ],
+     "scale": 0.095,
+     "keys": [
+      {
+       "at": 0,
+       "p": {
+        "bas": 1,
+        "goz": 1
+       }
+      },
+      {
+       "at": 0.5,
+       "p": {
+        "bas": 1,
+        "goz": 0.1,
+        "gul": 1,
+        "egim": 0.18
+       }
+      },
+      {
+       "at": 1,
+       "p": {
+        "bas": 1,
+        "goz": 0.0,
+        "gul": 1,
+        "egim": 0.12
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "MWS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       -5.2,
+       4.9,
+       -18.4
+      ],
+      "look": [
+       0.3,
+       3.9,
+       -12
+      ],
+      "fov": 34,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       -2,
+       4.9,
+       -20.4
+      ],
+      "look": [
+       0.3,
+       4.3,
+       -12
+      ],
+      "fov": 34,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_009",
+    "dof": 0.5,
+    "giris": {
+     "tip": "dal",
+     "sure": 0.3
+    }
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_011",
+     "at": 0.55,
+     "gain": 0.3
+    },
+    {
+     "id": "SFX_009",
+     "at": 0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "id": "SCENE_022",
+   "purpose": "Eşleşen kesme 1: minicik kedi",
+   "narration": "Kedi hiç gitmemiş.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "ani",
+   "characters": [],
+   "props": [
+    {
+     "id": "PROP_006",
+     "pos": [
+      0,
+      2,
+      -10
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "scale": 0.095,
+     "p": {
+      "bas": 1,
+      "goz": 1
+     }
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       1.235,
+       2.95,
+       -16.27
+      ],
+      "look": [
+       0.0,
+       3.282,
+       -10.76
+      ],
+      "fov": 40,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       0.855,
+       2.902,
+       -15.605
+      ],
+      "look": [
+       0.0,
+       3.282,
+       -10.76
+      ],
+      "fov": 40,
+      "roll": 0
+     }
+    ],
+    "point": [
+     0,
+     3.3,
+     -10.7
+    ],
+    "uc": 1,
+    "el": 0.001,
+    "dof": 0.25
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "SCENE_023",
+   "purpose": "Eşleşen kesme 2: aynı kadraj, dev kedi",
+   "narration": "Sadece büyümüş.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "safak",
+   "characters": [
+    {
+     "id": "CHAR_002",
+     "start": [
+      -3,
+      -6
+     ],
+     "face": 0,
+     "actions": [
+      {
+       "anim": "ANIM_015_LOOK_UP",
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal"
+      }
+     ]
+    },
+    {
+     "id": "CHAR_001",
+     "start": [
+      1.2,
+      -7.5
+     ],
+     "face": 0,
+     "actions": [
+      {
+       "anim": "ANIM_015_LOOK_UP",
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "p": {
+      "bas": 1,
+      "goz": 1,
+      "by": -0.1
+     }
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       9,
+       11.5,
+       -35
+      ],
+      "look": [
+       0,
+       15.5,
+       16
+      ],
+      "fov": 40,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       4,
+       11,
+       -27
+      ],
+      "look": [
+       0,
+       15.5,
+       16
+      ],
+      "fov": 40,
+      "roll": 0
+     }
+    ],
+    "subject": "PROP_005",
+    "uc": 1,
+    "el": 0.001,
+    "golge": 46,
+    "dof": 0.05,
+    "sars": [
+     {
+      "at": 0,
+      "guc": 0.5,
+      "sonum": 6
+     }
+    ]
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_005",
+     "at": 0,
+     "gain": 0.55
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "SCENE_024",
+   "purpose": "Kavuşma",
+   "narration": "Altmış yıldır, adını söylemesini beklemiş.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "safak",
+   "characters": [
+    {
+     "id": "CHAR_002",
+     "start": [
+      0,
+      -9.6
+     ],
+     "end": [
+      0,
+      -7.7
+     ],
+     "face": 0,
+     "actions": [
+      {
+       "anim": "ANIM_028_HUG",
+       "at": 0.12,
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "aglayan"
+      }
+     ],
+     "go": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "id": "CHAR_001",
+     "start": [
+      4,
+      -11.5
+     ],
+     "face": -20,
+     "actions": [],
+     "faces": [
+      {
+       "face": "mutlu"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "p": {
+        "bas": 0.25,
+        "goz": 0.7,
+        "by": -0.4,
+        "uza": 4,
+        "egil": 0.02
+       }
+      },
+      {
+       "at": 0.3,
+       "p": {
+        "bas": 0,
+        "goz": 0.3,
+        "by": -0.35,
+        "uza": 6.6,
+        "yuk": -0.9,
+        "egil": 0.05,
+        "gul": 1
+       }
+      },
+      {
+       "at": 1,
+       "p": {
+        "bas": 0,
+        "goz": 0,
+        "uza": 6.8,
+        "yuk": -0.9,
+        "egil": 0.06,
+        "gul": 1,
+        "mir": 0.4
+       }
+      }
+     ]
+    },
+    {
+     "id": "PROP_012",
+     "pos": [
+      0,
+      11,
+      -3
+     ],
+     "at": "@söylemesini"
+    }
+   ],
+   "camera": {
+    "shot": "MWS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       -19,
+       10,
+       -20
+      ],
+      "look": [
+       0,
+       8,
+       -5.4
+      ],
+      "fov": 38,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       -13,
+       6.9,
+       -16.5
+      ],
+      "look": [
+       0,
+       6.9,
+       -6.7
+      ],
+      "fov": 34,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_002",
+    "golge": 34,
+    "dof": 0.12
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_010",
+     "at": 0.2,
+     "gain": 0.35,
+     "until_end": true
+    }
+   ],
+   "hold": 0.35
+  },
+  {
+   "id": "SCENE_025",
+   "purpose": "Gürültü şenliği",
+   "narration": "Artık kasabamızda sessizlik yasak.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "meydan_gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      0,
+      -13
+     ],
+     "face": 190,
+     "actions": [
+      {
+       "anim": "ANIM_026_CHEER"
+      }
+     ],
+     "faces": [
+      {
+       "face": "mutlu"
+      }
+     ],
+     "faz": 0
+    },
+    {
+     "id": "CHAR_003",
+     "start": [
+      -5,
+      -10.5
+     ],
+     "face": 175,
+     "actions": [
+      {
+       "anim": "ANIM_031_DRUM"
+      }
+     ],
+     "faces": [
+      {
+       "face": "mutlu"
+      }
+     ],
+     "faz": 0
+    },
+    {
+     "id": "CHAR_004",
+     "start": [
+      5,
+      -10.5
+     ],
+     "face": 190,
+     "actions": [
+      {
+       "anim": "ANIM_026_CHEER"
+      }
+     ],
+     "faces": [
+      {
+       "face": "mutlu"
+      }
+     ],
+     "faz": 1
+    },
+    {
+     "id": "CHAR_008",
+     "start": [
+      -8.6,
+      -13.5
+     ],
+     "face": 160,
+     "actions": [
+      {
+       "anim": "ANIM_026_CHEER"
+      }
+     ],
+     "faces": [
+      {
+       "face": "mutlu"
+      }
+     ],
+     "faz": 2
+    },
+    {
+     "id": "CHAR_006",
+     "start": [
+      8.8,
+      -13
+     ],
+     "face": 205,
+     "actions": [
+      {
+       "anim": "ANIM_031_DRUM"
+      }
+     ],
+     "faces": [
+      {
+       "face": "mutlu"
+      }
+     ],
+     "faz": 1
+    },
+    {
+     "id": "CHAR_002",
+     "start": [
+      2.6,
+      -8.6
+     ],
+     "face": 185,
+     "actions": [
+      {
+       "anim": "ANIM_026_CHEER"
+      }
+     ],
+     "faces": [
+      {
+       "face": "mutlu"
+      }
+     ],
+     "faz": 3
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "p": {
+        "bas": 1,
+        "goz": 1,
+        "gul": 1,
+        "egim": 0.14
+       }
+      },
+      {
+       "at": 0.25,
+       "p": {
+        "bas": 0.94,
+        "goz": 1,
+        "gul": 1,
+        "egim": -0.14
+       }
+      },
+      {
+       "at": 0.5,
+       "p": {
+        "bas": 1,
+        "goz": 1,
+        "gul": 1,
+        "egim": 0.14
+       }
+      },
+      {
+       "at": 0.75,
+       "p": {
+        "bas": 0.94,
+        "goz": 1,
+        "gul": 1,
+        "egim": -0.14
+       }
+      },
+      {
+       "at": 1,
+       "p": {
+        "bas": 1,
+        "goz": 1,
+        "gul": 1,
+        "egim": 0.14
+       }
+      }
+     ]
+    },
+    {
+     "id": "PROP_008",
+     "pos": [
+      -5,
+      3.8,
+      -11.8
+     ]
+    },
+    {
+     "id": "PROP_008",
+     "pos": [
+      8.3,
+      3.8,
+      -14.2
+     ]
+    },
+    {
+     "id": "PROP_012",
+     "pos": [
+      0,
+      15,
+      -4
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       9.5,
+       4.6,
+       -25
+      ],
+      "look": [
+       0,
+       7,
+       -10
+      ],
+      "fov": 52,
+      "roll": 5
+     },
+     {
+      "at": 0.5,
+      "pos": [
+       2,
+       5.2,
+       -24.8
+      ],
+      "look": [
+       0,
+       8.6,
+       -6
+      ],
+      "fov": 54,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       -6,
+       7.4,
+       -24.6
+      ],
+      "look": [
+       0,
+       8.8,
+       -5
+      ],
+      "fov": 54,
+      "roll": -4
+     }
+    ],
+    "subject": "CHAR_001",
+    "golge": 44,
+    "dof": 0.06,
+    "giris": {
+     "tip": "savur",
+     "yon": 1,
+     "sure": 0.26
+    }
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_014",
+     "at": 0,
+     "gain": 0.5,
+     "until_end": true
+    }
+   ],
+   "hold": 0.3
+  },
+  {
+   "id": "SCENE_026",
+   "purpose": "Gece: kedi denize kabarıyor",
+   "narration": "Ama dün gece, Pamuk denize bakıp tüylerini kabarttı.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "gece",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      3.9,
+      -14
+     ],
+     "face": [
+      {
+       "at": 0,
+       "deg": 150
+      },
+      {
+       "at": 0.45,
+       "deg": 196
+      }
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_032_LEAN_BACK",
+       "at": "@kabarttı",
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal",
+       "at": 0
+      },
+      {
+       "face": "korku",
+       "at": "@tüylerini"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_005",
+     "pos": [
+      0,
+      2,
+      24
+     ],
+     "rot": [
+      0,
+      180,
+      0
+     ],
+     "keys": [
+      {
+       "at": 0,
+       "p": {
+        "bas": 1,
+        "goz": 1
+       }
+      },
+      {
+       "at": "@tüylerini",
+       "p": {
+        "bas": 0.95,
+        "goz": 1,
+        "by": 0.1
+       }
+      },
+      {
+       "at": "@kabarttı",
+       "p": {
+        "bas": 1.05,
+        "goz": 1,
+        "kabar": 1.6,
+        "kulak": 1,
+        "kiz": 0.6,
+        "by": 0.1
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       7,
+       5.2,
+       -24.6
+      ],
+      "look": [
+       1,
+       12.5,
+       2
+      ],
+      "fov": 50,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       4.8,
+       6,
+       -22.4
+      ],
+      "look": [
+       0.4,
+       14.5,
+       2
+      ],
+      "fov": 50,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_001",
+    "golge": 46,
+    "dof": 0.05,
+    "cikis": {
+     "tip": "savur",
+     "yon": 1,
+     "sure": 0.2
+    }
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_003",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "id": "SFX_005",
+     "at": "@kabarttı",
+     "gain": 0.35
+    }
+   ]
+  },
+  {
+   "id": "SCENE_027",
+   "purpose": "Denizden gelen cevap",
+   "narration": "Çünkü denizden biri, ona miyavladı.",
+   "location": "ENV_002_PLAZA",
+   "atmosphere": "gece",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      1.6,
+      -22
+     ],
+     "face": 180,
+     "actions": [
+      {
+       "anim": "ANIM_032_LEAN_BACK",
+       "at": "@miyavladı",
+       "hold": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_007",
+     "pos": [
+      0,
+      -14,
+      -118
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6,
+     "keys": [
+      {
+       "at": 0,
+       "pos": [
+        0,
+        -40,
+        -118
+       ],
+       "p": {
+        "bas": 1
+       }
+      },
+      {
+       "at": "@denizden",
+       "pos": [
+        0,
+        -34,
+        -118
+       ],
+       "p": {
+        "bas": 1
+       }
+      },
+      {
+       "at": "@miyavladı",
+       "pos": [
+        0,
+        -9,
+        -118
+       ],
+       "p": {
+        "bas": 1,
+        "goz": 1,
+        "kulak": 0.0
+       }
+      },
+      {
+       "at": 1,
+       "pos": [
+        0,
+        -8,
+        -118
+       ],
+       "p": {
+        "bas": 1,
+        "goz": 1
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "MWS",
+    "angle": "eye",
+    "move": "path",
+    "keys": [
+     {
+      "at": 0,
+      "pos": [
+       4,
+       7.4,
+       -9
+      ],
+      "look": [
+       1,
+       9,
+       -60
+      ],
+      "fov": 40,
+      "roll": 0
+     },
+     {
+      "at": 1,
+      "pos": [
+       3.2,
+       7,
+       -11.5
+      ],
+      "look": [
+       0.4,
+       12,
+       -60
+      ],
+      "fov": 40,
+      "roll": 0
+     }
+    ],
+    "subject": "CHAR_001",
+    "giris": {
+     "tip": "savur",
+     "yon": 1,
+     "sure": 0.26
+    },
+    "uc": 0.8,
+    "dof": 0.05,
+    "sars": [
+     {
+      "at": "@miyavladı",
+      "guc": 0.2,
+      "surekli": true
+     }
+    ]
+   },
+   "transition": "cut",
+   "sfx": [
+    {
+     "id": "SFX_015",
+     "at": "@miyavladı+0.15",
+     "gain": 0.7
+    },
+    {
+     "id": "SFX_003",
+     "at": 0,
+     "gain": 0.3
+    }
+   ]
+  }
+ ]
+}

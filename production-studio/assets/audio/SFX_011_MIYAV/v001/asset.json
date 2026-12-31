@@ -1,0 +1,14 @@
+{
+ "id": "SFX_011",
+ "ad": "Miyav",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Miyav",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket2.py)",
+ "tarif": {
+  "islev": "SFX_011_MIYAV"
+ },
+ "dosya": "assets/audio/SFX_011_MIYAV.wav"
+}

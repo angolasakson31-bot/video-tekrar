@@ -1,0 +1,84 @@
+{
+ "id": "ANIM_031_DRUM",
+ "ad": "Tencere çalma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Tencere çalma",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "anahtar kare (JSON)",
+ "dur": 0.42,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "solK": [
+    -2.4,
+    0,
+    0
+   ],
+   "sagK": [
+    -1,
+    0,
+    0
+   ],
+   "govde": [
+    0.08,
+    0.12,
+    0
+   ],
+   "bas": [
+    0.05,
+    0,
+    0.12
+   ]
+  },
+  {
+   "t": 0.5,
+   "solK": [
+    -1,
+    0,
+    0
+   ],
+   "sagK": [
+    -2.4,
+    0,
+    0
+   ],
+   "govde": [
+    0.08,
+    -0.12,
+    0
+   ],
+   "bas": [
+    0.05,
+    0,
+    -0.12
+   ],
+   "y": 0.12
+  },
+  {
+   "t": 1,
+   "solK": [
+    -2.4,
+    0,
+    0
+   ],
+   "sagK": [
+    -1,
+    0,
+    0
+   ],
+   "govde": [
+    0.08,
+    0.12,
+    0
+   ],
+   "bas": [
+    0.05,
+    0,
+    0.12
+   ]
+  }
+ ]
+}

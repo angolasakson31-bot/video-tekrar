@@ -1,0 +1,17 @@
+{
+ "id": "PROP_005",
+ "ad": "Dev kedi Pamuk",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Beyaz dev kedi, kırmızı tasma, sırtında bahçe. Durum: p{bas,goz,bx,by,gul,agiz,kabar,kulak,uza,egil,egim,don,mir,kiz}",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+ "uretim_tarifi": {
+  "builder": "kedi",
+  "params": {}
+ },
+ "builder": "kedi",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

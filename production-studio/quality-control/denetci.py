@@ -23,7 +23,10 @@ elif sn.get("kaynak_gerekli") and not glob.glob(P+"/research/*"): e("SEN_KAYNAK"
 # C) kamera geometrisi
 G=goz(F,[dict(id=s["id"]) for s in SA]); yon=None
 for i,(s,o) in enumerate(zip(SA,G)):
-    H+=kamera_hatalari(s["id"],o)
+    ist=s.get("niyet",{}) # yonetmenin yazili tercihi: hata sayilmaz ama rapora gerekcesiyle girer
+    for h in kamera_hatalari(s["id"],o):
+        if h["kod"] in ist and h["onem"]!="CRITICAL": KANIT.setdefault("bilincli_tercih",[]).append(f"{s['id']} {h['kod']}: {ist[h['kod']]}")
+        else: H.append(h)
     for p in s.get("props",[]):
         if not any(r["gor"].get(p["id"]) for r in o): e("GOR_NESNE",s["id"],"gorsel","MAJOR",f"{p['id']} sahnede var ama hiç görünmüyor.","Konum veya kamera düzeltilmeli.")
     c=(s.get("characters") or [{}])[0]; y=None
@@ -32,9 +35,10 @@ for i,(s,o) in enumerate(zip(SA,G)):
         import math; vx,vz=c["end"][0]-c["start"][0],c["end"][1]-c["start"][1]; m=o[len(o)//2]; bx=c["start"][0]+vx/2-m["kam"][0]; bz=c["start"][1]+vz/2-m["kam"][2]; y=(c["id"],s["location"],1 if vx*-bz+vz*bx>0 else -1)
     if y and yon and i and y[:2]==yon[:2] and y[2]!=yon[2]: e("KAM_YON",s["id"],"kamera","MAJOR","Yürüyüş yönü önceki sahneye göre ekranda ters döndü.","Kamera aynı tarafta kalmalı.")
     yon=y
-if len({s["camera"]["move"] for s in SA})<min(3,len(SA)): e("KAM_CESIT","","kamera","MINOR","Üçten az farklı kamera hareketi var.")
+hr_=lambda c:c["move"] if c["move"]!="path" else json.dumps([k["pos"] for k in c["keys"]]) # elle cizilen yol kendi basina bir harekettir
+if len({hr_(s["camera"]) for s in SA})<min(3,len(SA)): e("KAM_CESIT","","kamera","MINOR","Üçten az farklı kamera hareketi var.")
 for i in range(2,len(SA)):
-    if len({(x["camera"]["shot"],x["camera"]["move"]) for x in SA[i-2:i+1]})==1: e("KAM_TEKDUZE",SA[i]["id"],"kamera","MINOR","Üç sahne üst üste aynı çekim ve hareket.")
+    if len({(x["camera"]["shot"],hr_(x["camera"])) for x in SA[i-2:i+1]})==1: e("KAM_TEKDUZE",SA[i]["id"],"kamera","MINOR","Üç sahne üst üste aynı çekim ve hareket.")
 if fark: e("VAR_FARK","","gorsel","CRITICAL",f"Projedeki {', '.join(fark)} verisi kütüphanedeki asıl varlıkla aynı değil.","Kütüphanedeki varlıkla yeniden üretilmeli.")
 if not ON:
     import numpy as np,cv2; V=P+"/final_video/video.mp4"

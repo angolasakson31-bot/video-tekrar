@@ -1,0 +1,14 @@
+{
+ "id": "SFX_015",
+ "ad": "Denizden gelen derin miyav",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Denizden gelen derin miyav",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket2.py)",
+ "tarif": {
+  "islev": "SFX_015_DERIN_MIYAV"
+ },
+ "dosya": "assets/audio/SFX_015_DERIN_MIYAV.wav"
+}

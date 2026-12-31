@@ -12,7 +12,9 @@ if kam:
     F,_=bagimsiz_film(P)
     for s in S["scenes"]:
         if s["id"] not in kam: continue
-        c=s["camera"]; ada=[]; f=next(x for x in F["sahneler"] if x["id"]==s["id"]); yuruyor=any(x.get("end") for x in s.get("characters",[]))
+        c=s["camera"]; ada=[]
+        if c["move"]=="path": yap.append(f"{s['id']}: elle çizilmiş kamera yolu, yönetmen düzeltmeli"); continue
+        f=next(x for x in F["sahneler"] if x["id"]==s["id"]); yuruyor=any(x.get("end") for x in s.get("characters",[]))
         for m in [c["move"]]+(["track"] if yuruyor and c["move"]!="track" else []):
             for g in(1,.6,.35):
                 for a in(0,18,-18,35,-35,55,-55):

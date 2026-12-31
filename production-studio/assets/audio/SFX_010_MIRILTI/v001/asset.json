@@ -1,0 +1,14 @@
+{
+ "id": "SFX_010",
+ "ad": "Dev mırıltı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Dev mırıltı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket2.py)",
+ "tarif": {
+  "islev": "SFX_010_MIRILTI"
+ },
+ "dosya": "assets/audio/SFX_010_MIRILTI.wav"
+}

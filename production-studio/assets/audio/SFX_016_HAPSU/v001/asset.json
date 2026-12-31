@@ -1,0 +1,14 @@
+{
+ "id": "SFX_016",
+ "ad": "Hapşırık patlaması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Hapşırık patlaması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket2.py)",
+ "tarif": {
+  "islev": "SFX_016_HAPSU"
+ },
+ "dosya": "assets/audio/SFX_016_HAPSU.wav"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "SFX_012",
+ "ad": "Kuşların havalanması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kuşların havalanması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket2.py)",
+ "tarif": {
+  "islev": "SFX_012_KANAT"
+ },
+ "dosya": "assets/audio/SFX_012_KANAT.wav"
+}

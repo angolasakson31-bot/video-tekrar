@@ -1,0 +1,17 @@
+{
+ "id": "PROP_008",
+ "ad": "Çoraplı tencere",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Çoraplı tencere",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+ "uretim_tarifi": {
+  "builder": "tencere",
+  "params": {}
+ },
+ "builder": "tencere",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

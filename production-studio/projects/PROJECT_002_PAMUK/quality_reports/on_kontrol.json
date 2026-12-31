@@ -1,0 +1,28 @@
+{
+ "proje": "PROJECT_002_PAMUK",
+ "tur": 0,
+ "on_kontrol": true,
+ "karar": "PASS",
+ "puan": {
+  "senaryo": 95,
+  "kamera": 100,
+  "gorsel": 100
+ },
+ "hatalar": [
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_009",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.0 saniye.",
+   "oneri": ""
+  }
+ ],
+ "yeniden_cizilecek": [],
+ "kanit": {
+  "bilincli_tercih": [
+   "SCENE_003 KAM_KADRAJ: Plan parmak uçlarındaki ayaklardan başlayıp yüze çıkar."
+  ]
+ },
+ "zaman": "2026-12-31 16:43:25"
+}

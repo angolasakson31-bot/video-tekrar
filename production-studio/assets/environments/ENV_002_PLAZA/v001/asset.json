@@ -1,0 +1,42 @@
+{
+ "id": "ENV_002_PLAZA",
+ "ad": "Kasaba meydanı",
+ "kategori": "environments",
+ "surum": 1,
+ "aciklama": "Renkli dükkânlar, tenteler, flamalar, lambalar, ağaçlar, tezgâh; önü deniz (-z).",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+ "uretim_tarifi": {
+  "builder": "meydan",
+  "params": {
+   "zemin": 2
+  }
+ },
+ "builder": "meydan",
+ "params": {
+  "zemin": 2
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz.",
+ "yerlesim": {
+  "yon": "Deniz -z, arka evler +z",
+  "yurunebilir": {
+   "x": [
+    -20,
+    20
+   ],
+   "z": [
+    -24,
+    0
+   ]
+  },
+  "dev_yeri": [
+   0,
+   24
+  ],
+  "tezgah": [
+   -13,
+   -8
+  ]
+ }
+}

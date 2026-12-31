@@ -1,0 +1,17 @@
+{
+ "id": "PROP_009",
+ "ad": "Baston",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Baston",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+ "uretim_tarifi": {
+  "builder": "baston",
+  "params": {}
+ },
+ "builder": "baston",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

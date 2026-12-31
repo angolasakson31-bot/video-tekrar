@@ -1,0 +1,14 @@
+{
+ "id": "SFX_013",
+ "ad": "Bastonun taşa düşmesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Bastonun taşa düşmesi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket2.py)",
+ "tarif": {
+  "islev": "SFX_013_TOK"
+ },
+ "dosya": "assets/audio/SFX_013_TOK.wav"
+}

@@ -1,0 +1,22 @@
+{
+ "baslik": "Pamuk'u uyandırma",
+ "kaynak_gerekli": false,
+ "ozgun": true,
+ "fikir": "Kasabanın ortasında uyuyan dev kedi ve ses yasağı",
+ "yapi": [
+  "tuhaf kural",
+  "komik ayrıntılar",
+  "kuralın bozulması",
+  "korku",
+  "dönüş: kızgın değil",
+  "duygusal kavuşma",
+  "yeni soru"
+ ],
+ "karakterler": [
+  "CHAR_001 Ege",
+  "CHAR_002 Anneanne",
+  "PROP_005 Pamuk"
+ ],
+ "mekan": "ENV_002_PLAZA",
+ "sonuc": "Kedi adını bekliyormuş; denizde başka bir kedi var."
+}

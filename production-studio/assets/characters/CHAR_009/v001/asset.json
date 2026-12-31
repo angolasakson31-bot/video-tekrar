@@ -1,0 +1,38 @@
+{
+ "id": "CHAR_009",
+ "ad": "Anneannenin çocukluğu",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Mor hırkalı küçük kız, uzun kahverengi saç",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#7b4fa3",
+   "alt": "#5a3b78",
+   "tip": "hirka",
+   "detay": "#8f5fb8",
+   "detay2": "#f3e6cc",
+   "sac": "#7a4a2a",
+   "stil": "uzun",
+   "gozluk": 0,
+   "ten": "#efc3a0",
+   "boy": 0.72
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#7b4fa3",
+  "alt": "#5a3b78",
+  "tip": "hirka",
+  "detay": "#8f5fb8",
+  "detay2": "#f3e6cc",
+  "sac": "#7a4a2a",
+  "stil": "uzun",
+  "gozluk": 0,
+  "ten": "#efc3a0",
+  "boy": 0.72
+ }
+}

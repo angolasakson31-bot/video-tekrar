@@ -1,0 +1,54 @@
+# Ikinci varlik paketi: PROJECT_002 ile gelen hareket, karakter, nesne, mekan ve sesler. Kayitli dosyayi degistirmez, yalniz olmayani ekler.
+import numpy as np,soundfile as sf
+from ortak import *
+from ses_kutup import tt,flt,gur,SR,hz
+def ekle(kat,id,klas,ad,**k):
+    p=yol("assets",kat,klas,"v001","asset.json")
+    if not os.path.exists(p): yaz(p,dict(id=id,ad=ad,kategori=kat,surum=1,aciklama=k.pop("aciklama",ad),seed=None,kaynak="özgün",**k))
+A=lambda s,b,k:(lambda n:ekle("animations",n,n,s,yontem="anahtar kare (JSON)",**b,keys=k))
+def an(id,ad,keys,**b): ekle("animations",id,id,ad,yontem="anahtar kare (JSON)",**b,keys=keys)
+K=lambda t,**k:dict(t=t,**k)
+an("ANIM_019_TIPTOE","Parmak ucunda yürüme",[K(0,solB=[.75,0,0],sagB=[-.5,0,0],solK=[-1.15,0,.35],sagK=[-.75,0,-.35],govde=[.2,0,.06],bas=[-.1,.25,0],y=.1),K(.25,solB=[0,0,0],sagB=[-.95,0,0],solK=[-.95,0,.35],sagK=[-.95,0,-.35],govde=[.12,0,0],bas=[-.05,0,0],y=.34),K(.5,solB=[-.5,0,0],sagB=[.75,0,0],solK=[-.75,0,.35],sagK=[-1.15,0,-.35],govde=[.2,0,-.06],bas=[-.1,-.25,0],y=.1),K(.75,solB=[-.95,0,0],sagB=[0,0,0],solK=[-.95,0,.35],sagK=[-.95,0,-.35],govde=[.12,0,0],bas=[-.05,0,0],y=.34),K(1,solB=[.75,0,0],sagB=[-.5,0,0],solK=[-1.15,0,.35],sagK=[-.75,0,-.35],govde=[.2,0,.06],bas=[-.1,.25,0],y=.1)],dur=1,loop=True,byDistance=True,stride=3.2)
+an("ANIM_020_ITCH","Burnu kaşınma",[K(0),K(.2,bas=[-.12,.2,.12],sagK=[-1.3,0,.35]),K(.4,bas=[-.05,-.2,-.12],sagK=[-1.8,0,.5],solK=[-.4,0,.2]),K(.6,bas=[-.16,.18,.14],sagK=[-1.68,0,.38],solK=[-.6,0,.2]),K(.8,bas=[-.08,-.16,-.1],sagK=[-1.82,0,.52],solK=[-.4,0,.2]),K(1,bas=[-.2,.1,.08],sagK=[-1.72,0,.45])],dur=1.5)
+an("ANIM_021_SNEEZE","Hapşırma",[K(0,bas=[-.45,0,0],govde=[-.28,0,0],solK=[-.9,0,.7],sagK=[-.9,0,-.7]),K(.18,bas=[-.55,0,0],govde=[-.34,0,0],solK=[-1.1,0,.9],sagK=[-1.1,0,-.9],y=.12),K(.36,bas=[.5,0,0],govde=[.55,0,0],solK=[.9,0,.45],sagK=[.9,0,-.45],y=.3),K(.6,bas=[.35,0,0],govde=[.42,0,0],solK=[.6,0,.3],sagK=[.6,0,-.3],y=0),K(1,bas=[.1,0,0],govde=[.12,0,0],solK=[.1,0,.15],sagK=[.1,0,-.15])],dur=.9)
+an("ANIM_022_FREEZE","Donup kalma",[K(0,solK=[-1.3,0,.8],sagK=[.5,0,-.9],solB=[-.8,0,0],sagB=[.1,0,0],govde=[.1,0,.1],bas=[-.1,0,.06],y=.05),K(1,solK=[-1.3,0,.8],sagK=[.5,0,-.9],solB=[-.8,0,0],sagB=[.1,0,0],govde=[.1,0,.1],bas=[-.1,0,.06],y=.05)],dur=1)
+an("ANIM_023_PANIC_RUN","Panikle kaçma",[K(0,solB=[1,0,0],sagB=[-1,0,0],solK=[-2.9,0,.3],sagK=[-2.6,0,-.55],govde=[.22,.12,0],bas=[-.15,0,.12],y=.02),K(.25,solK=[-2.6,0,.65],sagK=[-2.9,0,-.25],y=.38),K(.5,solB=[-1,0,0],sagB=[1,0,0],solK=[-2.9,0,.25],sagK=[-2.6,0,-.6],govde=[.22,-.12,0],bas=[-.15,0,-.12],y=.02),K(.75,solK=[-2.6,0,.6],sagK=[-2.9,0,-.3],y=.38),K(1,solB=[1,0,0],sagB=[-1,0,0],solK=[-2.9,0,.3],sagK=[-2.6,0,-.55],govde=[.22,.12,0],bas=[-.15,0,.12],y=.02)],dur=.5,loop=True,byDistance=True,stride=6)
+an("ANIM_024_SHIVER","Titreme",[K(0,solK=[-1.25,0,-.5],sagK=[-1.25,0,.5],solB=[0,0,.04],sagB=[0,0,-.04],govde=[.1,0,.03],bas=[0,0,.05]),K(.5,solK=[-1.38,0,-.42],sagK=[-1.38,0,.42],solB=[0,0,-.04],sagB=[0,0,.04],govde=[.1,0,-.03],bas=[0,0,-.05]),K(1,solK=[-1.25,0,-.5],sagK=[-1.25,0,.5],solB=[0,0,.04],sagB=[0,0,-.04],govde=[.1,0,.03],bas=[0,0,.05])],dur=.13,loop=True)
+an("ANIM_025_HUSH","Sus işareti",[K(0),K(.35,sagK=[-1.78,0,.5],govde=[.1,0,-.05],bas=[.05,.1,.08],solK=[-.2,0,.25]),K(.6,sagK=[-1.7,0,.46],govde=[.16,0,-.05],bas=[.02,-.1,.05],solK=[-.2,0,.25]),K(1,sagK=[-1.78,0,.5],govde=[.12,0,-.05],bas=[.05,.06,.08],solK=[-.2,0,.25])],dur=1.4)
+an("ANIM_026_CHEER","Sevinçle zıplama",[K(0,solK=[-2.7,0,.5],sagK=[-2.7,0,-.5],govde=[0,0,.08],y=0),K(.25,solK=[-3,0,.25],sagK=[-3,0,-.25],solB=[-.3,0,.2],sagB=[.3,0,-.2],bas=[-.2,0,.1],y=.7),K(.5,solK=[-2.7,0,.5],sagK=[-2.7,0,-.5],govde=[0,0,-.08],y=0),K(.75,solK=[-3,0,.25],sagK=[-3,0,-.25],solB=[.3,0,.2],sagB=[-.3,0,-.2],bas=[-.2,0,-.1],y=.7),K(1,solK=[-2.7,0,.5],sagK=[-2.7,0,-.5],govde=[0,0,.08],y=0)],dur=.9,loop=True)
+an("ANIM_027_CRY","Ağlama",[K(0,solK=[-1.55,0,-.62],sagK=[-1.55,0,.62],govde=[.05,0,0],bas=[-.12,0,.05]),K(.25,solK=[-1.65,0,-.62],sagK=[-1.65,0,.62],govde=[.1,0,0],bas=[-.05,0,.02],y=.05),K(.5,solK=[-1.55,0,-.62],sagK=[-1.55,0,.62],govde=[.05,0,0],bas=[-.14,0,-.04]),K(.75,solK=[-1.65,0,-.62],sagK=[-1.65,0,.62],govde=[.1,0,0],bas=[-.05,0,0],y=.05),K(1,solK=[-1.55,0,-.62],sagK=[-1.55,0,.62],govde=[.05,0,0],bas=[-.12,0,.05])],dur=.9,loop=True)
+an("ANIM_028_HUG","Sarılma",[K(0,solK=[-.6,0,.5],sagK=[-.6,0,-.5]),K(.5,solK=[-1.7,0,.8],sagK=[-1.7,0,-.8],govde=[.1,0,0],bas=[-.2,0,0]),K(1,solK=[-1.75,0,.42],sagK=[-1.75,0,-.42],govde=[.24,0,0],bas=[-.05,.3,.15])],dur=1.2)
+an("ANIM_029_WHISPER_SHOUT","Fısıldayarak bağırma",[K(0,solK=[-1.2,0,-.3],sagK=[-1.2,0,.3]),K(.2,solK=[-2,0,-.62],sagK=[-2,0,.62],govde=[-.12,0,0],bas=[-.1,0,0]),K(.4,solK=[-1.95,0,-.6],sagK=[-1.95,0,.6],govde=[.3,.15,0],bas=[-.2,.1,0],y=.05),K(.7,solK=[-2,0,-.62],sagK=[-2,0,.62],govde=[.22,-.2,0],bas=[-.15,-.15,0]),K(1,solK=[-1.95,0,-.6],sagK=[-1.95,0,.6],govde=[.3,.05,0],bas=[-.2,0,0])],dur=1.7)
+an("ANIM_030_WORK","Elleriyle uğraşma",[K(0,solK=[-1.15,0,-.1],sagK=[-1.45,0,.1],govde=[.16,.08,0],bas=[.2,.12,0]),K(.5,solK=[-1.5,0,-.2],sagK=[-1.1,0,.2],govde=[.2,-.08,0],bas=[.22,-.12,0]),K(1,solK=[-1.15,0,-.1],sagK=[-1.45,0,.1],govde=[.16,.08,0],bas=[.2,.12,0])],dur=.75,loop=True)
+an("ANIM_031_DRUM","Tencere çalma",[K(0,solK=[-2.4,0,0],sagK=[-1,0,0],govde=[.08,.12,0],bas=[.05,0,.12]),K(.5,solK=[-1,0,0],sagK=[-2.4,0,0],govde=[.08,-.12,0],bas=[.05,0,-.12],y=.12),K(1,solK=[-2.4,0,0],sagK=[-1,0,0],govde=[.08,.12,0],bas=[.05,0,.12])],dur=.42,loop=True)
+an("ANIM_032_LEAN_BACK","Geriye çekilme",[K(0),K(.35,govde=[-.32,0,0],bas=[-.1,0,0],solK=[-.9,0,.9],sagK=[-.9,0,-.9],z=-.15),K(1,govde=[-.24,0,0],bas=[-.05,0,0],solK=[-.7,0,.7],sagK=[-.7,0,-.7],z=-.1)],dur=.8)
+an("ANIM_033_PET","Okşama",[K(0,govde=[.3,0,0],bas=[.15,0,.1],sagK=[-.95,0,.35],solK=[-.35,0,.1],y=-.05),K(.5,govde=[.34,0,0],bas=[.18,0,-.05],sagK=[-1.2,0,.1],solK=[-.35,0,.1],y=-.05),K(1,govde=[.3,0,0],bas=[.15,0,.1],sagK=[-.95,0,.35],solK=[-.35,0,.1],y=-.05)],dur=.8,loop=True)
+def model(kat,id,klas,ad,b,params={},**k): ekle(kat,id,klas,ad,yontem="prosedürel three.js modeli (engine/modeller2.js)",uretim_tarifi=dict(builder=b,params=params),builder=b,params=params,seed_notu="Model kodla kurulur, seed kullanılmaz.",**k)
+model("environments","ENV_002_PLAZA","ENV_002_PLAZA","Kasaba meydanı","meydan",dict(zemin=2),aciklama="Renkli dükkânlar, tenteler, flamalar, lambalar, ağaçlar, tezgâh; önü deniz (-z).",yerlesim=dict(yon="Deniz -z, arka evler +z",yurunebilir=dict(x=[-20,20],z=[-24,0]),dev_yeri=[0,24],tezgah=[-13,-8]))
+model("props","PROP_005","PROP_005_PAMUK","Dev kedi Pamuk","kedi",{},aciklama="Beyaz dev kedi, kırmızı tasma, sırtında bahçe. Durum: p{bas,goz,bx,by,gul,agiz,kabar,kulak,uza,egil,egim,don,mir,kiz}")
+model("props","PROP_006","PROP_006_YAVRU_PAMUK","Yavru Pamuk","kedi",dict(genc=1),aciklama="Pamuk'un yavru hâli, scale 0.085 ile kullanılır")
+model("props","PROP_007","PROP_007_KARANLIK_KEDI","Denizdeki kedi","kedi",dict(bahcesiz=1,pembe="#4a3560",kunyesiz=1,parla=2.6,renk=["#151d3d","#26335f","#1b2448","#1b2448"],goz=["#fff7b0","#ffc93a","#e07a18"]))
+model("props","PROP_008","PROP_008_CORAPLI_TENCERE","Çoraplı tencere","tencere"); model("props","PROP_009","PROP_009_BASTON","Baston","baston"); model("props","PROP_010","PROP_010_KUSLAR","Kuş sürüsü","kuslar",dict(n=16)); model("props","PROP_011","PROP_011_TOZ","Toz ve damla patlaması","toz",dict(n=26)); model("props","PROP_012","PROP_012_KALPLER","Kalpler","kalp")
+p=oku(yol("assets","characters","CHAR_002","v001","asset.json"))["params"]; pr={**p,"sac":"#7a4a2a","stil":"uzun","gozluk":0,"boy":.72}
+if not os.path.exists(yol("assets","characters","CHAR_009","v001","asset.json")): ekle("characters","CHAR_009","CHAR_009","Anneannenin çocukluğu",yontem="prosedürel three.js modeli (engine/modeller.js)",uretim_tarifi=dict(builder="karakter",params=pr),builder="karakter",params=pr,aciklama="Mor hırkalı küçük kız, uzun kahverengi saç")
+# sesler
+def miril(d=5): t=tt(d); f=24+1.5*np.sin(2*np.pi*.45*t); a=np.clip(np.sin(2*np.pi*np.cumsum(f)/SR),0,1)**1.6; e=.65+.35*np.sin(2*np.pi*.45*t); return (flt(gur(d),[70,420],"band")*a+np.sin(2*np.pi*48*t)*a*.5)*e*np.minimum(1,np.minimum(t,d-t)/.3)
+def miyav(d=1.1,k=1.): t=tt(d); u=t/d; f=k*np.interp(u,[0,.25,.6,1],[430,720,640,380])*(1+.012*np.sin(2*np.pi*6*t)); p=2*np.pi*np.cumsum(f)/SR; s=sum(np.sin(p*j)/j for j in range(1,14)); y=np.zeros_like(t); w=np.interp(u,[0,.35,1],[0,1,.25]); y=flt(s,[500*k,1100*k],"band")*(1-w)+flt(s,[900*k,2600*k],"band")*w*1.2; return y*np.sin(np.pi*np.clip(u,0,1))**.6
+def kanat(d=1.6): t=tt(d); return sum(flt(gur(d),[500+q*120,2600],"band")*np.clip(np.sin(2*np.pi*(11+q)*t+q*2),0,1)**3 for q in range(4))*np.exp(-t*1.3)*np.minimum(1,t/.03)
+def tok(): t=tt(.7); y=np.zeros_like(t); [y.__iadd__(np.where(t>=a,(np.sin(2*np.pi*620*(t-a))+.6*np.sin(2*np.pi*1310*(t-a)))*np.exp(-np.clip(t-a,0,9)*55)*g,0)) for a,g in((0,1),(.16,.5),(.25,.28),(.31,.15))]; return y
+def tencere(): t=tt(.8); return sum(np.sin(2*np.pi*f*t)*np.exp(-t*q)*a for f,q,a in((540,7,1),(1190,9,.7),(1870,12,.5),(2930,16,.35)))
+def patla(): t=tt(.6); return flt(gur(.6),[700,5200],"band")*np.exp(-t*9)*np.minimum(1,t/.008)+np.sin(2*np.pi*120*t)*np.exp(-t*18)
+def davul(d=6): # tencerelerle ritim
+    y=np.zeros(int(d*SR)); q=tencere()
+    for i in range(int(d/.21)):
+        if i%8 in(0,2,3,5,6): a=int(i*.21*SR); z=q[:len(y)-a]*(1 if i%8 in(0,5) else .5); y[a:a+len(z)]+=z
+    return y
+for k,(f,a) in {"SFX_010_MIRILTI":(miril,"Dev mırıltı"),"SFX_011_MIYAV":(miyav,"Miyav"),"SFX_012_KANAT":(kanat,"Kuşların havalanması"),"SFX_013_TOK":(tok,"Bastonun taşa düşmesi"),"SFX_014_TENCERE":(davul,"Tencere ritmi"),"SFX_015_DERIN_MIYAV":(lambda:miyav(2.4,.3),"Denizden gelen derin miyav"),"SFX_016_HAPSU":(patla,"Hapşırık patlaması")}.items():
+    p=yol("assets","audio",k+".wav")
+    if not os.path.exists(p): x=f(); sf.write(p,x/np.abs(x).max()*.8,SR,subtype="PCM_16")
+    ekle("audio","_".join(k.split("_")[:2]),k,a,yontem="numpy ses sentezi (pipeline/paket2.py)",tarif=dict(islev=k),dosya=f"assets/audio/{k}.wav")
+T=oku(yol("templates","atmosfer.json")); g=json.loads(json.dumps(T["gunduz"]))
+g.update(poz=1.24,doy=1.2,parlama=.16,kontur=["#fff0d0",.9]); T.setdefault("meydan_gunduz",g)
+T.setdefault("ani",{**g,"gokUst":"#f0b48a","gokAlt":"#ffe6c4","bulut":"#fff3df","bulutIsik":"#d8a888","hemi":["#ffe9cc","#d8a07a",1.8],"ana":["#ffd7a0",2.5,[.7,.55,-.5]],"sis":[30,150],"doy":.82,"vinyet":.5,"parlama":.4,"tint":[1.06,1,.88],"deniz":["#c88a70","#f0c49a"]})
+T.setdefault("kabus",{**T["gece"],"gokUst":"#2a0612","gokAlt":"#b0263a","yildiz":0,"bulut":"#5a1024","bulutIsik":"#3a0818","hemi":["#ff7a80","#3a1020",1.1],"ana":["#ff8a70",2.4,[-.5,.35,-.7]],"dolgu":["#ff6a4a",.7],"deniz":["#3a0818","#8a1a2a"],"sis":[40,190],"vinyet":.45,"kontur":["#ff5a4a",1.6]})
+T["gece"].setdefault("kontur",["#8fb0ff",1.1]); yaz(yol("templates","atmosfer.json"),T)
