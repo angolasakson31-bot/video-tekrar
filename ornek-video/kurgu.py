@@ -3,7 +3,7 @@ import sys,json,glob,re,os,numpy as np,librosa,soundfile as sf
 from difflib import SequenceMatcher as SM
 from faster_whisper import WhisperModel
 KAYIT,ASR=sys.argv[1:3]; SR=48000; HIZ=float(os.environ.get("HIZ","1.05")); ARA=.16; L=json.load(open("senaryo.json",encoding="utf8"))
-W=WhisperModel(ASR,compute_type="int8",cpu_threads=4)
+W=WhisperModel(ASR,compute_type="int8",cpu_threads=int(os.environ.get("T","4")))
 low=lambda s:re.sub(r"[^a-zçğıöşü ]","",s.replace("I","ı").replace("İ","i").lower()).strip()
 cache=f"{KAYIT}/puan.json"; P=json.load(open(cache)) if os.path.exists(cache) else {}
 for f in sorted(glob.glob(f"{KAYIT}/[0-9]*.wav")):
