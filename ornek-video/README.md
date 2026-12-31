@@ -10,3 +10,8 @@ Hazır görüntü/video uygulaması kullanılmadan, kodla üretilmiş 61 saniyel
 6. `./birlestir.sh` – videoyu oluşturur
 
 Yazı tipi: Montserrat (OFL).
+
+## 2B sürüm (`iki-boyut/`)
+
+`cizim.js` karakter ve ışık motoru, `film.js` 28 sahne, `dudak.py` ağız hareketi. Sırasıyla:
+`python dudak.py 0 SURE`, `node film.cjs kareler kareler 0 1`, `./film-birlestir.sh` → `fener-kasabasi-2b.mp4`
