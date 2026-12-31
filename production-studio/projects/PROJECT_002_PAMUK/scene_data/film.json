@@ -2494,11 +2494,11 @@
     {
      "id": "CHAR_003",
      "start": [
-      7,
-      -5
+      4,
+      -6.5
      ],
      "end": [
-      9.5,
+      5.6,
       -27
      ],
      "actions": [
@@ -2517,17 +2517,75 @@
      ],
      "go": [
       0.0,
-      0.5001492537313439
+      0.9501492537313443
      ]
     },
     {
      "id": "CHAR_002",
      "start": [
-      -4.5,
-      -5
+      -2,
+      -6
      ],
      "end": [
-      -8,
+      -4.4,
+      -27
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_023_PANIC_RUN",
+       "t0": 0.0,
+       "t1": 2.233,
+       "tut": false
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku",
+       "t0": 0.0
+      }
+     ],
+     "go": [
+      0.020149253731343308,
+      0.9998507462686579
+     ]
+    },
+    {
+     "id": "CHAR_007",
+     "start": [
+      -4.6,
+      -2.5
+     ],
+     "end": [
+      -3.4,
+      -27
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_023_PANIC_RUN",
+       "t0": 0.0,
+       "t1": 2.233,
+       "tut": false
+      }
+     ],
+     "faces": [
+      {
+       "face": "korku",
+       "t0": 0.0
+      }
+     ],
+     "go": [
+      0.030000000000000037,
+      0.9998507462686579
+     ]
+    },
+    {
+     "id": "CHAR_004",
+     "start": [
+      6.4,
+      -2.5
+     ],
+     "end": [
+      4.4,
       -27
      ],
      "actions": [
@@ -2546,65 +2604,7 @@
      ],
      "go": [
       0.0,
-      0.5498507462686574
-     ]
-    },
-    {
-     "id": "CHAR_007",
-     "start": [
-      -7.5,
-      -6.5
-     ],
-     "end": [
-      -13,
-      -24
-     ],
-     "actions": [
-      {
-       "anim": "ANIM_023_PANIC_RUN",
-       "t0": 0.0,
-       "t1": 2.233,
-       "tut": false
-      }
-     ],
-     "faces": [
-      {
-       "face": "korku",
-       "t0": 0.0
-      }
-     ],
-     "go": [
-      0.0,
-      0.45000000000000046
-     ]
-    },
-    {
-     "id": "CHAR_004",
-     "start": [
-      11,
-      -9
-     ],
-     "end": [
-      15,
-      -26
-     ],
-     "actions": [
-      {
-       "anim": "ANIM_023_PANIC_RUN",
-       "t0": 0.0,
-       "t1": 2.233,
-       "tut": false
-      }
-     ],
-     "faces": [
-      {
-       "face": "korku",
-       "t0": 0.0
-      }
-     ],
-     "go": [
-      0.0,
-      0.3998507462686572
+      0.9000000000000009
      ]
     }
    ],
@@ -2753,157 +2753,175 @@
    "sfx": [
     {
      "id": "SFX_001",
-     "t0": 24.751,
+     "t0": 24.91,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 24.903,
+     "t0": 25.219,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.054,
+     "t0": 25.529,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.205,
+     "t0": 25.838,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.357,
+     "t0": 26.148,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.508,
+     "t0": 26.458,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.659,
+     "t0": 24.931,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 24.752,
+     "t0": 25.216,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 24.904,
+     "t0": 25.502,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.056,
+     "t0": 25.788,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.209,
+     "t0": 26.074,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.361,
+     "t0": 26.359,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.513,
+     "t0": 26.645,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.665,
+     "t0": 24.932,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.817,
+     "t0": 25.197,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 24.764,
+     "t0": 25.462,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 24.929,
+     "t0": 25.727,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.093,
+     "t0": 25.992,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.257,
+     "t0": 26.256,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.422,
+     "t0": 26.521,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.586,
+     "t0": 26.786,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 24.753,
+     "t0": 24.845,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 24.907,
+     "t0": 25.091,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.06,
+     "t0": 25.336,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.214,
+     "t0": 25.581,
      "gain": 0.16,
      "oto": true
     },
     {
      "id": "SFX_001",
-     "t0": 25.367,
+     "t0": 25.827,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 26.072,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 26.317,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 26.562,
      "gain": 0.16,
      "oto": true
     }
@@ -4556,7 +4574,7 @@
         "bas": 0,
         "goz": 0.3,
         "by": -0.35,
-        "uza": 6.6,
+        "uza": 6.1,
         "yuk": -0.9,
         "egil": 0.05,
         "gul": 1
@@ -4568,9 +4586,9 @@
        "p": {
         "bas": 0,
         "goz": 0,
-        "uza": 6.8,
+        "uza": 6.2,
         "yuk": -0.9,
-        "egil": 0.06,
+        "egil": 0.05,
         "gul": 1,
         "mir": 0.4
        },
@@ -5297,10 +5315,50 @@
        ],
        "p": {
         "bas": 1,
-        "goz": 1,
-        "kulak": 0.0
+        "goz": 1
        },
        "t0": 1.462
+      },
+      {
+       "at": "@miyavladı+0.45",
+       "pos": [
+        0,
+        -8.6,
+        -118
+       ],
+       "p": {
+        "bas": 1.05,
+        "goz": 0.8,
+        "agiz": 0.85
+       },
+       "t0": 1.912
+      },
+      {
+       "at": "@miyavladı+1.6",
+       "pos": [
+        0,
+        -8.3,
+        -118
+       ],
+       "p": {
+        "bas": 1.05,
+        "goz": 0.85,
+        "agiz": 0.7
+       },
+       "t0": 3.062
+      },
+      {
+       "at": "@miyavladı+2.1",
+       "pos": [
+        0,
+        -8,
+        -118
+       ],
+       "p": {
+        "bas": 1,
+        "goz": 1
+       },
+       "t0": 3.562
       },
       {
        "at": 1,
@@ -5423,146 +5481,6 @@
   }
  ],
  "varlik": {
-  "PROP_012": {
-   "id": "PROP_012",
-   "ad": "Kalpler",
-   "kategori": "props",
-   "surum": 1,
-   "aciklama": "Kalpler",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
-   "uretim_tarifi": {
-    "builder": "kalp",
-    "params": {}
-   },
-   "builder": "kalp",
-   "params": {},
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
-  },
-  "PROP_010": {
-   "id": "PROP_010",
-   "ad": "Kuş sürüsü",
-   "kategori": "props",
-   "surum": 1,
-   "aciklama": "Kuş sürüsü",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
-   "uretim_tarifi": {
-    "builder": "kuslar",
-    "params": {
-     "n": 16
-    }
-   },
-   "builder": "kuslar",
-   "params": {
-    "n": 16
-   },
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
-  },
-  "CHAR_002": {
-   "id": "CHAR_002",
-   "ad": "Anneanne",
-   "kategori": "characters",
-   "surum": 1,
-   "aciklama": "Mor hırkalı, gözlüklü, topuzlu gri saç.",
-   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
-   "uretim_tarifi": {
-    "builder": "karakter",
-    "params": {
-     "ust": "#7b4fa3",
-     "alt": "#5a3b78",
-     "tip": "hirka",
-     "detay": "#8f5fb8",
-     "detay2": "#f3e6cc",
-     "sac": "#d9dbe4",
-     "stil": "topuz",
-     "gozluk": 1,
-     "ten": "#efc3a0",
-     "boy": 0.92
-    }
-   },
-   "builder": "karakter",
-   "params": {
-    "ust": "#7b4fa3",
-    "alt": "#5a3b78",
-    "tip": "hirka",
-    "detay": "#8f5fb8",
-    "detay2": "#f3e6cc",
-    "sac": "#d9dbe4",
-    "stil": "topuz",
-    "gozluk": 1,
-    "ten": "#efc3a0",
-    "boy": 0.92
-   },
-   "seed": null,
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
-   "kaynak": "özgün",
-   "boy_birim": 4.97,
-   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
-   "ifadeler": [
-    "normal",
-    "mutlu",
-    "kizgin",
-    "bagiran",
-    "korku",
-    "uzgun",
-    "hayran",
-    "sinsi",
-    "kirp"
-   ]
-  },
-  "CHAR_003": {
-   "id": "CHAR_003",
-   "ad": "Aşçı",
-   "kategori": "characters",
-   "surum": 1,
-   "aciklama": "Beyaz önlük, aşçı şapkası, bıyık.",
-   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
-   "uretim_tarifi": {
-    "builder": "karakter",
-    "params": {
-     "ust": "#f4f0e6",
-     "alt": "#6b6f7d",
-     "tip": "onluk",
-     "detay2": "#fffaf0",
-     "sapka": "asci",
-     "sac": "#2b1b14",
-     "stil": "kisa",
-     "biyik": 1,
-     "ten": "#e0a77d"
-    }
-   },
-   "builder": "karakter",
-   "params": {
-    "ust": "#f4f0e6",
-    "alt": "#6b6f7d",
-    "tip": "onluk",
-    "detay2": "#fffaf0",
-    "sapka": "asci",
-    "sac": "#2b1b14",
-    "stil": "kisa",
-    "biyik": 1,
-    "ten": "#e0a77d"
-   },
-   "seed": null,
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
-   "kaynak": "özgün",
-   "boy_birim": 5.4,
-   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
-   "ifadeler": [
-    "normal",
-    "mutlu",
-    "kizgin",
-    "bagiran",
-    "korku",
-    "uzgun",
-    "hayran",
-    "sinsi",
-    "kirp"
-   ]
-  },
   "PROP_006": {
    "id": "PROP_006",
    "ad": "Yavru Pamuk",
@@ -5584,295 +5502,36 @@
    },
    "seed_notu": "Model kodla kurulur, seed kullanılmaz."
   },
-  "PROP_008": {
-   "id": "PROP_008",
-   "ad": "Çoraplı tencere",
-   "kategori": "props",
-   "surum": 1,
-   "aciklama": "Çoraplı tencere",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
-   "uretim_tarifi": {
-    "builder": "tencere",
-    "params": {}
-   },
-   "builder": "tencere",
-   "params": {},
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
-  },
-  "CHAR_007": {
-   "id": "CHAR_007",
-   "ad": "Hasır şapkalı",
+  "CHAR_006": {
+   "id": "CHAR_006",
+   "ad": "Denizci",
    "kategori": "characters",
    "surum": 1,
-   "aciklama": "Turuncu yelek, hasır şapka.",
+   "aciklama": "Çizgili kazak, kırmızı bere.",
    "yontem": "prosedürel three.js modeli (engine/modeller.js)",
    "uretim_tarifi": {
     "builder": "karakter",
     "params": {
-     "ust": "#e57f3c",
-     "alt": "#2f4b46",
-     "tip": "yelek",
-     "detay": "#5c4630",
-     "sapka": "hasir",
-     "sac": "#8a5a2d",
-     "stil": "uzun"
+     "ust": "#3f8f86",
+     "alt": "#4a3a2c",
+     "tip": "cizgili",
+     "detay2": "#f2ead6",
+     "sapka": "bere",
+     "sapkaR": "#c4473a",
+     "sac": "#6b3d22",
+     "stil": "kisa"
     }
    },
    "builder": "karakter",
    "params": {
-    "ust": "#e57f3c",
-    "alt": "#2f4b46",
-    "tip": "yelek",
-    "detay": "#5c4630",
-    "sapka": "hasir",
-    "sac": "#8a5a2d",
-    "stil": "uzun"
-   },
-   "seed": null,
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
-   "kaynak": "özgün",
-   "boy_birim": 5.4,
-   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
-   "ifadeler": [
-    "normal",
-    "mutlu",
-    "kizgin",
-    "bagiran",
-    "korku",
-    "uzgun",
-    "hayran",
-    "sinsi",
-    "kirp"
-   ]
-  },
-  "PROP_009": {
-   "id": "PROP_009",
-   "ad": "Baston",
-   "kategori": "props",
-   "surum": 1,
-   "aciklama": "Baston",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
-   "uretim_tarifi": {
-    "builder": "baston",
-    "params": {}
-   },
-   "builder": "baston",
-   "params": {},
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
-  },
-  "PROP_005": {
-   "id": "PROP_005",
-   "ad": "Dev kedi Pamuk",
-   "kategori": "props",
-   "surum": 1,
-   "aciklama": "Beyaz dev kedi, kırmızı tasma, sırtında bahçe. Durum: p{bas,goz,bx,by,gul,agiz,kabar,kulak,uza,egil,egim,don,mir,kiz}",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
-   "uretim_tarifi": {
-    "builder": "kedi",
-    "params": {}
-   },
-   "builder": "kedi",
-   "params": {},
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
-  },
-  "CHAR_001": {
-   "id": "CHAR_001",
-   "ad": "Ege",
-   "kategori": "characters",
-   "surum": 1,
-   "aciklama": "Anlatıcı çocuk. Sarı mont, kıvırcık kahverengi saç, kırmızı ayakkabı.",
-   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
-   "uretim_tarifi": {
-    "builder": "karakter",
-    "params": {
-     "ust": "#f5b82e",
-     "alt": "#2f5597",
-     "tip": "mont",
-     "detay": "#ffe08a",
-     "detay2": "#e9f1f7",
-     "sac": "#5a3220",
-     "stil": "dagin",
-     "ten": "#f2c79c",
-     "boy": 0.86,
-     "ayk": "#c8433a"
-    }
-   },
-   "builder": "karakter",
-   "params": {
-    "ust": "#f5b82e",
-    "alt": "#2f5597",
-    "tip": "mont",
-    "detay": "#ffe08a",
-    "detay2": "#e9f1f7",
-    "sac": "#5a3220",
-    "stil": "dagin",
-    "ten": "#f2c79c",
-    "boy": 0.86,
-    "ayk": "#c8433a"
-   },
-   "seed": null,
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
-   "kaynak": "özgün",
-   "boy_birim": 4.64,
-   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
-   "ifadeler": [
-    "normal",
-    "mutlu",
-    "kizgin",
-    "bagiran",
-    "korku",
-    "uzgun",
-    "hayran",
-    "sinsi",
-    "kirp"
-   ]
-  },
-  "CHAR_009": {
-   "id": "CHAR_009",
-   "ad": "Anneannenin çocukluğu",
-   "kategori": "characters",
-   "surum": 1,
-   "aciklama": "Mor hırkalı küçük kız, uzun kahverengi saç",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
-   "uretim_tarifi": {
-    "builder": "karakter",
-    "params": {
-     "ust": "#7b4fa3",
-     "alt": "#5a3b78",
-     "tip": "hirka",
-     "detay": "#8f5fb8",
-     "detay2": "#f3e6cc",
-     "sac": "#7a4a2a",
-     "stil": "uzun",
-     "gozluk": 0,
-     "ten": "#efc3a0",
-     "boy": 0.72
-    }
-   },
-   "builder": "karakter",
-   "params": {
-    "ust": "#7b4fa3",
-    "alt": "#5a3b78",
-    "tip": "hirka",
-    "detay": "#8f5fb8",
-    "detay2": "#f3e6cc",
-    "sac": "#7a4a2a",
-    "stil": "uzun",
-    "gozluk": 0,
-    "ten": "#efc3a0",
-    "boy": 0.72
-   }
-  },
-  "PROP_007": {
-   "id": "PROP_007",
-   "ad": "Denizdeki kedi",
-   "kategori": "props",
-   "surum": 1,
-   "aciklama": "Denizdeki kedi",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
-   "uretim_tarifi": {
-    "builder": "kedi",
-    "params": {
-     "bahcesiz": 1,
-     "pembe": "#4a3560",
-     "kunyesiz": 1,
-     "parla": 2.6,
-     "renk": [
-      "#151d3d",
-      "#26335f",
-      "#1b2448",
-      "#1b2448"
-     ],
-     "goz": [
-      "#fff7b0",
-      "#ffc93a",
-      "#e07a18"
-     ]
-    }
-   },
-   "builder": "kedi",
-   "params": {
-    "bahcesiz": 1,
-    "pembe": "#4a3560",
-    "kunyesiz": 1,
-    "parla": 2.6,
-    "renk": [
-     "#151d3d",
-     "#26335f",
-     "#1b2448",
-     "#1b2448"
-    ],
-    "goz": [
-     "#fff7b0",
-     "#ffc93a",
-     "#e07a18"
-    ]
-   },
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
-  },
-  "PROP_011": {
-   "id": "PROP_011",
-   "ad": "Toz ve damla patlaması",
-   "kategori": "props",
-   "surum": 1,
-   "aciklama": "Toz ve damla patlaması",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
-   "uretim_tarifi": {
-    "builder": "toz",
-    "params": {
-     "n": 26
-    }
-   },
-   "builder": "toz",
-   "params": {
-    "n": 26
-   },
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
-  },
-  "CHAR_004": {
-   "id": "CHAR_004",
-   "ad": "Kaptan",
-   "kategori": "characters",
-   "surum": 1,
-   "aciklama": "Lacivert mont, kaptan şapkası, beyaz bıyık.",
-   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
-   "uretim_tarifi": {
-    "builder": "karakter",
-    "params": {
-     "ust": "#26365f",
-     "alt": "#1d2740",
-     "tip": "mont",
-     "detay": "#e6b94d",
-     "detay2": "#f5f5f5",
-     "sapka": "kaptan",
-     "sac": "#c9c9c9",
-     "stil": "kisa",
-     "biyik": 1
-    }
-   },
-   "builder": "karakter",
-   "params": {
-    "ust": "#26365f",
-    "alt": "#1d2740",
-    "tip": "mont",
-    "detay": "#e6b94d",
-    "detay2": "#f5f5f5",
-    "sapka": "kaptan",
-    "sac": "#c9c9c9",
-    "stil": "kisa",
-    "biyik": 1
+    "ust": "#3f8f86",
+    "alt": "#4a3a2c",
+    "tip": "cizgili",
+    "detay2": "#f2ead6",
+    "sapka": "bere",
+    "sapkaR": "#c4473a",
+    "sac": "#6b3d22",
+    "stil": "kisa"
    },
    "seed": null,
    "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
@@ -5933,6 +5592,450 @@
     ]
    }
   },
+  "PROP_010": {
+   "id": "PROP_010",
+   "ad": "Kuş sürüsü",
+   "kategori": "props",
+   "surum": 1,
+   "aciklama": "Kuş sürüsü",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+   "uretim_tarifi": {
+    "builder": "kuslar",
+    "params": {
+     "n": 16
+    }
+   },
+   "builder": "kuslar",
+   "params": {
+    "n": 16
+   },
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+  },
+  "CHAR_003": {
+   "id": "CHAR_003",
+   "ad": "Aşçı",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Beyaz önlük, aşçı şapkası, bıyık.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#f4f0e6",
+     "alt": "#6b6f7d",
+     "tip": "onluk",
+     "detay2": "#fffaf0",
+     "sapka": "asci",
+     "sac": "#2b1b14",
+     "stil": "kisa",
+     "biyik": 1,
+     "ten": "#e0a77d"
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#f4f0e6",
+    "alt": "#6b6f7d",
+    "tip": "onluk",
+    "detay2": "#fffaf0",
+    "sapka": "asci",
+    "sac": "#2b1b14",
+    "stil": "kisa",
+    "biyik": 1,
+    "ten": "#e0a77d"
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "boy_birim": 5.4,
+   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+   "ifadeler": [
+    "normal",
+    "mutlu",
+    "kizgin",
+    "bagiran",
+    "korku",
+    "uzgun",
+    "hayran",
+    "sinsi",
+    "kirp"
+   ]
+  },
+  "PROP_009": {
+   "id": "PROP_009",
+   "ad": "Baston",
+   "kategori": "props",
+   "surum": 1,
+   "aciklama": "Baston",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+   "uretim_tarifi": {
+    "builder": "baston",
+    "params": {}
+   },
+   "builder": "baston",
+   "params": {},
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+  },
+  "CHAR_007": {
+   "id": "CHAR_007",
+   "ad": "Hasır şapkalı",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Turuncu yelek, hasır şapka.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#e57f3c",
+     "alt": "#2f4b46",
+     "tip": "yelek",
+     "detay": "#5c4630",
+     "sapka": "hasir",
+     "sac": "#8a5a2d",
+     "stil": "uzun"
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#e57f3c",
+    "alt": "#2f4b46",
+    "tip": "yelek",
+    "detay": "#5c4630",
+    "sapka": "hasir",
+    "sac": "#8a5a2d",
+    "stil": "uzun"
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "boy_birim": 5.4,
+   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+   "ifadeler": [
+    "normal",
+    "mutlu",
+    "kizgin",
+    "bagiran",
+    "korku",
+    "uzgun",
+    "hayran",
+    "sinsi",
+    "kirp"
+   ]
+  },
+  "CHAR_001": {
+   "id": "CHAR_001",
+   "ad": "Ege",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Anlatıcı çocuk. Sarı mont, kıvırcık kahverengi saç, kırmızı ayakkabı.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#f5b82e",
+     "alt": "#2f5597",
+     "tip": "mont",
+     "detay": "#ffe08a",
+     "detay2": "#e9f1f7",
+     "sac": "#5a3220",
+     "stil": "dagin",
+     "ten": "#f2c79c",
+     "boy": 0.86,
+     "ayk": "#c8433a"
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#f5b82e",
+    "alt": "#2f5597",
+    "tip": "mont",
+    "detay": "#ffe08a",
+    "detay2": "#e9f1f7",
+    "sac": "#5a3220",
+    "stil": "dagin",
+    "ten": "#f2c79c",
+    "boy": 0.86,
+    "ayk": "#c8433a"
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "boy_birim": 4.64,
+   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+   "ifadeler": [
+    "normal",
+    "mutlu",
+    "kizgin",
+    "bagiran",
+    "korku",
+    "uzgun",
+    "hayran",
+    "sinsi",
+    "kirp"
+   ]
+  },
+  "PROP_008": {
+   "id": "PROP_008",
+   "ad": "Çoraplı tencere",
+   "kategori": "props",
+   "surum": 1,
+   "aciklama": "Çoraplı tencere",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+   "uretim_tarifi": {
+    "builder": "tencere",
+    "params": {}
+   },
+   "builder": "tencere",
+   "params": {},
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+  },
+  "CHAR_002": {
+   "id": "CHAR_002",
+   "ad": "Anneanne",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Mor hırkalı, gözlüklü, topuzlu gri saç.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#7b4fa3",
+     "alt": "#5a3b78",
+     "tip": "hirka",
+     "detay": "#8f5fb8",
+     "detay2": "#f3e6cc",
+     "sac": "#d9dbe4",
+     "stil": "topuz",
+     "gozluk": 1,
+     "ten": "#efc3a0",
+     "boy": 0.92
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#7b4fa3",
+    "alt": "#5a3b78",
+    "tip": "hirka",
+    "detay": "#8f5fb8",
+    "detay2": "#f3e6cc",
+    "sac": "#d9dbe4",
+    "stil": "topuz",
+    "gozluk": 1,
+    "ten": "#efc3a0",
+    "boy": 0.92
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "boy_birim": 4.97,
+   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+   "ifadeler": [
+    "normal",
+    "mutlu",
+    "kizgin",
+    "bagiran",
+    "korku",
+    "uzgun",
+    "hayran",
+    "sinsi",
+    "kirp"
+   ]
+  },
+  "CHAR_004": {
+   "id": "CHAR_004",
+   "ad": "Kaptan",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Lacivert mont, kaptan şapkası, beyaz bıyık.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#26365f",
+     "alt": "#1d2740",
+     "tip": "mont",
+     "detay": "#e6b94d",
+     "detay2": "#f5f5f5",
+     "sapka": "kaptan",
+     "sac": "#c9c9c9",
+     "stil": "kisa",
+     "biyik": 1
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#26365f",
+    "alt": "#1d2740",
+    "tip": "mont",
+    "detay": "#e6b94d",
+    "detay2": "#f5f5f5",
+    "sapka": "kaptan",
+    "sac": "#c9c9c9",
+    "stil": "kisa",
+    "biyik": 1
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "boy_birim": 5.4,
+   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+   "ifadeler": [
+    "normal",
+    "mutlu",
+    "kizgin",
+    "bagiran",
+    "korku",
+    "uzgun",
+    "hayran",
+    "sinsi",
+    "kirp"
+   ]
+  },
+  "PROP_011": {
+   "id": "PROP_011",
+   "ad": "Toz ve damla patlaması",
+   "kategori": "props",
+   "surum": 1,
+   "aciklama": "Toz ve damla patlaması",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+   "uretim_tarifi": {
+    "builder": "toz",
+    "params": {
+     "n": 26
+    }
+   },
+   "builder": "toz",
+   "params": {
+    "n": 26
+   },
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+  },
+  "PROP_012": {
+   "id": "PROP_012",
+   "ad": "Kalpler",
+   "kategori": "props",
+   "surum": 1,
+   "aciklama": "Kalpler",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+   "uretim_tarifi": {
+    "builder": "kalp",
+    "params": {}
+   },
+   "builder": "kalp",
+   "params": {},
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+  },
+  "CHAR_009": {
+   "id": "CHAR_009",
+   "ad": "Anneannenin çocukluğu",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Mor hırkalı küçük kız, uzun kahverengi saç",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#7b4fa3",
+     "alt": "#5a3b78",
+     "tip": "hirka",
+     "detay": "#8f5fb8",
+     "detay2": "#f3e6cc",
+     "sac": "#7a4a2a",
+     "stil": "uzun",
+     "gozluk": 0,
+     "ten": "#efc3a0",
+     "boy": 0.72
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#7b4fa3",
+    "alt": "#5a3b78",
+    "tip": "hirka",
+    "detay": "#8f5fb8",
+    "detay2": "#f3e6cc",
+    "sac": "#7a4a2a",
+    "stil": "uzun",
+    "gozluk": 0,
+    "ten": "#efc3a0",
+    "boy": 0.72
+   }
+  },
+  "PROP_005": {
+   "id": "PROP_005",
+   "ad": "Dev kedi Pamuk",
+   "kategori": "props",
+   "surum": 1,
+   "aciklama": "Beyaz dev kedi, kırmızı tasma, sırtında bahçe. Durum: p{bas,goz,bx,by,gul,agiz,kabar,kulak,uza,egil,egim,don,mir,kiz}",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
+   "uretim_tarifi": {
+    "builder": "kedi",
+    "params": {}
+   },
+   "builder": "kedi",
+   "params": {},
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+  },
+  "CHAR_005": {
+   "id": "CHAR_005",
+   "ad": "Kırmızı yelekli kız",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Uzun siyah saç, kırmızı yelek.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#c8433a",
+     "alt": "#3b4a68",
+     "tip": "yelek",
+     "detay": "#7a2d2a",
+     "sac": "#20140f",
+     "stil": "uzun",
+     "ten": "#d99b72"
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#c8433a",
+    "alt": "#3b4a68",
+    "tip": "yelek",
+    "detay": "#7a2d2a",
+    "sac": "#20140f",
+    "stil": "uzun",
+    "ten": "#d99b72"
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "boy_birim": 5.4,
+   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+   "ifadeler": [
+    "normal",
+    "mutlu",
+    "kizgin",
+    "bagiran",
+    "korku",
+    "uzgun",
+    "hayran",
+    "sinsi",
+    "kirp"
+   ]
+  },
   "CHAR_008": {
    "id": "CHAR_008",
    "ad": "Pembe montlu",
@@ -5981,102 +6084,1250 @@
     "kirp"
    ]
   },
-  "CHAR_006": {
-   "id": "CHAR_006",
-   "ad": "Denizci",
-   "kategori": "characters",
+  "PROP_007": {
+   "id": "PROP_007",
+   "ad": "Denizdeki kedi",
+   "kategori": "props",
    "surum": 1,
-   "aciklama": "Çizgili kazak, kırmızı bere.",
-   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "aciklama": "Denizdeki kedi",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "prosedürel three.js modeli (engine/modeller2.js)",
    "uretim_tarifi": {
-    "builder": "karakter",
+    "builder": "kedi",
     "params": {
-     "ust": "#3f8f86",
-     "alt": "#4a3a2c",
-     "tip": "cizgili",
-     "detay2": "#f2ead6",
-     "sapka": "bere",
-     "sapkaR": "#c4473a",
-     "sac": "#6b3d22",
-     "stil": "kisa"
+     "bahcesiz": 1,
+     "pembe": "#4a3560",
+     "kunyesiz": 1,
+     "parla": 2.6,
+     "renk": [
+      "#151d3d",
+      "#26335f",
+      "#1b2448",
+      "#1b2448"
+     ],
+     "goz": [
+      "#fff7b0",
+      "#ffc93a",
+      "#e07a18"
+     ]
     }
    },
-   "builder": "karakter",
+   "builder": "kedi",
    "params": {
-    "ust": "#3f8f86",
-    "alt": "#4a3a2c",
-    "tip": "cizgili",
-    "detay2": "#f2ead6",
-    "sapka": "bere",
-    "sapkaR": "#c4473a",
-    "sac": "#6b3d22",
-    "stil": "kisa"
+    "bahcesiz": 1,
+    "pembe": "#4a3560",
+    "kunyesiz": 1,
+    "parla": 2.6,
+    "renk": [
+     "#151d3d",
+     "#26335f",
+     "#1b2448",
+     "#1b2448"
+    ],
+    "goz": [
+     "#fff7b0",
+     "#ffc93a",
+     "#e07a18"
+    ]
    },
-   "seed": null,
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
-   "kaynak": "özgün",
-   "boy_birim": 5.4,
-   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
-   "ifadeler": [
-    "normal",
-    "mutlu",
-    "kizgin",
-    "bagiran",
-    "korku",
-    "uzgun",
-    "hayran",
-    "sinsi",
-    "kirp"
-   ]
-  },
-  "CHAR_005": {
-   "id": "CHAR_005",
-   "ad": "Kırmızı yelekli kız",
-   "kategori": "characters",
-   "surum": 1,
-   "aciklama": "Uzun siyah saç, kırmızı yelek.",
-   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
-   "uretim_tarifi": {
-    "builder": "karakter",
-    "params": {
-     "ust": "#c8433a",
-     "alt": "#3b4a68",
-     "tip": "yelek",
-     "detay": "#7a2d2a",
-     "sac": "#20140f",
-     "stil": "uzun",
-     "ten": "#d99b72"
-    }
-   },
-   "builder": "karakter",
-   "params": {
-    "ust": "#c8433a",
-    "alt": "#3b4a68",
-    "tip": "yelek",
-    "detay": "#7a2d2a",
-    "sac": "#20140f",
-    "stil": "uzun",
-    "ten": "#d99b72"
-   },
-   "seed": null,
-   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
-   "kaynak": "özgün",
-   "boy_birim": 5.4,
-   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
-   "ifadeler": [
-    "normal",
-    "mutlu",
-    "kizgin",
-    "bagiran",
-    "korku",
-    "uzgun",
-    "hayran",
-    "sinsi",
-    "kirp"
-   ]
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz."
   }
  },
  "anim": {
+  "ANIM_023_PANIC_RUN": {
+   "id": "ANIM_023_PANIC_RUN",
+   "ad": "Panikle kaçma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Panikle kaçma",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 0.5,
+   "loop": true,
+   "byDistance": true,
+   "stride": 6,
+   "keys": [
+    {
+     "t": 0,
+     "solB": [
+      1,
+      0,
+      0
+     ],
+     "sagB": [
+      -1,
+      0,
+      0
+     ],
+     "solK": [
+      -2.9,
+      0,
+      0.3
+     ],
+     "sagK": [
+      -2.6,
+      0,
+      -0.55
+     ],
+     "govde": [
+      0.22,
+      0.12,
+      0
+     ],
+     "bas": [
+      -0.15,
+      0,
+      0.12
+     ],
+     "y": 0.02
+    },
+    {
+     "t": 0.25,
+     "solK": [
+      -2.6,
+      0,
+      0.65
+     ],
+     "sagK": [
+      -2.9,
+      0,
+      -0.25
+     ],
+     "y": 0.38
+    },
+    {
+     "t": 0.5,
+     "solB": [
+      -1,
+      0,
+      0
+     ],
+     "sagB": [
+      1,
+      0,
+      0
+     ],
+     "solK": [
+      -2.9,
+      0,
+      0.25
+     ],
+     "sagK": [
+      -2.6,
+      0,
+      -0.6
+     ],
+     "govde": [
+      0.22,
+      -0.12,
+      0
+     ],
+     "bas": [
+      -0.15,
+      0,
+      -0.12
+     ],
+     "y": 0.02
+    },
+    {
+     "t": 0.75,
+     "solK": [
+      -2.6,
+      0,
+      0.6
+     ],
+     "sagK": [
+      -2.9,
+      0,
+      -0.3
+     ],
+     "y": 0.38
+    },
+    {
+     "t": 1,
+     "solB": [
+      1,
+      0,
+      0
+     ],
+     "sagB": [
+      -1,
+      0,
+      0
+     ],
+     "solK": [
+      -2.9,
+      0,
+      0.3
+     ],
+     "sagK": [
+      -2.6,
+      0,
+      -0.55
+     ],
+     "govde": [
+      0.22,
+      0.12,
+      0
+     ],
+     "bas": [
+      -0.15,
+      0,
+      0.12
+     ],
+     "y": 0.02
+    }
+   ]
+  },
+  "ANIM_029_WHISPER_SHOUT": {
+   "id": "ANIM_029_WHISPER_SHOUT",
+   "ad": "Fısıldayarak bağırma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Fısıldayarak bağırma",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 1.7,
+   "keys": [
+    {
+     "t": 0,
+     "solK": [
+      -1.2,
+      0,
+      -0.3
+     ],
+     "sagK": [
+      -1.2,
+      0,
+      0.3
+     ]
+    },
+    {
+     "t": 0.2,
+     "solK": [
+      -2,
+      0,
+      -0.62
+     ],
+     "sagK": [
+      -2,
+      0,
+      0.62
+     ],
+     "govde": [
+      -0.12,
+      0,
+      0
+     ],
+     "bas": [
+      -0.1,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.4,
+     "solK": [
+      -1.95,
+      0,
+      -0.6
+     ],
+     "sagK": [
+      -1.95,
+      0,
+      0.6
+     ],
+     "govde": [
+      0.3,
+      0.15,
+      0
+     ],
+     "bas": [
+      -0.2,
+      0.1,
+      0
+     ],
+     "y": 0.05
+    },
+    {
+     "t": 0.7,
+     "solK": [
+      -2,
+      0,
+      -0.62
+     ],
+     "sagK": [
+      -2,
+      0,
+      0.62
+     ],
+     "govde": [
+      0.22,
+      -0.2,
+      0
+     ],
+     "bas": [
+      -0.15,
+      -0.15,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "solK": [
+      -1.95,
+      0,
+      -0.6
+     ],
+     "sagK": [
+      -1.95,
+      0,
+      0.6
+     ],
+     "govde": [
+      0.3,
+      0.05,
+      0
+     ],
+     "bas": [
+      -0.2,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "ANIM_020_ITCH": {
+   "id": "ANIM_020_ITCH",
+   "ad": "Burnu kaşınma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Burnu kaşınma",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 1.5,
+   "keys": [
+    {
+     "t": 0
+    },
+    {
+     "t": 0.2,
+     "bas": [
+      -0.12,
+      0.2,
+      0.12
+     ],
+     "sagK": [
+      -1.3,
+      0,
+      0.35
+     ]
+    },
+    {
+     "t": 0.4,
+     "bas": [
+      -0.05,
+      -0.2,
+      -0.12
+     ],
+     "sagK": [
+      -1.8,
+      0,
+      0.5
+     ],
+     "solK": [
+      -0.4,
+      0,
+      0.2
+     ]
+    },
+    {
+     "t": 0.6,
+     "bas": [
+      -0.16,
+      0.18,
+      0.14
+     ],
+     "sagK": [
+      -1.68,
+      0,
+      0.38
+     ],
+     "solK": [
+      -0.6,
+      0,
+      0.2
+     ]
+    },
+    {
+     "t": 0.8,
+     "bas": [
+      -0.08,
+      -0.16,
+      -0.1
+     ],
+     "sagK": [
+      -1.82,
+      0,
+      0.52
+     ],
+     "solK": [
+      -0.4,
+      0,
+      0.2
+     ]
+    },
+    {
+     "t": 1,
+     "bas": [
+      -0.2,
+      0.1,
+      0.08
+     ],
+     "sagK": [
+      -1.72,
+      0,
+      0.45
+     ]
+    }
+   ]
+  },
+  "ANIM_022_FREEZE": {
+   "id": "ANIM_022_FREEZE",
+   "ad": "Donup kalma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Donup kalma",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 1,
+   "keys": [
+    {
+     "t": 0,
+     "solK": [
+      -1.3,
+      0,
+      0.8
+     ],
+     "sagK": [
+      0.5,
+      0,
+      -0.9
+     ],
+     "solB": [
+      -0.8,
+      0,
+      0
+     ],
+     "sagB": [
+      0.1,
+      0,
+      0
+     ],
+     "govde": [
+      0.1,
+      0,
+      0.1
+     ],
+     "bas": [
+      -0.1,
+      0,
+      0.06
+     ],
+     "y": 0.05
+    },
+    {
+     "t": 1,
+     "solK": [
+      -1.3,
+      0,
+      0.8
+     ],
+     "sagK": [
+      0.5,
+      0,
+      -0.9
+     ],
+     "solB": [
+      -0.8,
+      0,
+      0
+     ],
+     "sagB": [
+      0.1,
+      0,
+      0
+     ],
+     "govde": [
+      0.1,
+      0,
+      0.1
+     ],
+     "bas": [
+      -0.1,
+      0,
+      0.06
+     ],
+     "y": 0.05
+    }
+   ]
+  },
+  "ANIM_012_SURPRISE": {
+   "id": "ANIM_012_SURPRISE",
+   "ad": "Şaşırma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Şaşırma",
+   "yontem": "anahtar kare (JSON)",
+   "kaynak": "özgün",
+   "seed": null,
+   "dur": 0.45,
+   "keys": [
+    {
+     "t": 0
+    },
+    {
+     "t": 0.45,
+     "govde": [
+      -0.22,
+      0,
+      0
+     ],
+     "bas": [
+      -0.16,
+      0,
+      0
+     ],
+     "solK": [
+      -0.6,
+      0,
+      0.95
+     ],
+     "sagK": [
+      -0.6,
+      0,
+      -0.95
+     ],
+     "y": 0.28
+    },
+    {
+     "t": 1,
+     "govde": [
+      -0.12,
+      0,
+      0
+     ],
+     "bas": [
+      -0.1,
+      0,
+      0
+     ],
+     "solK": [
+      -0.35,
+      0,
+      0.6
+     ],
+     "sagK": [
+      -0.35,
+      0,
+      -0.6
+     ]
+    }
+   ]
+  },
+  "ANIM_027_CRY": {
+   "id": "ANIM_027_CRY",
+   "ad": "Ağlama",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Ağlama",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 0.9,
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "solK": [
+      -1.55,
+      0,
+      -0.62
+     ],
+     "sagK": [
+      -1.55,
+      0,
+      0.62
+     ],
+     "govde": [
+      0.05,
+      0,
+      0
+     ],
+     "bas": [
+      -0.12,
+      0,
+      0.05
+     ]
+    },
+    {
+     "t": 0.25,
+     "solK": [
+      -1.65,
+      0,
+      -0.62
+     ],
+     "sagK": [
+      -1.65,
+      0,
+      0.62
+     ],
+     "govde": [
+      0.1,
+      0,
+      0
+     ],
+     "bas": [
+      -0.05,
+      0,
+      0.02
+     ],
+     "y": 0.05
+    },
+    {
+     "t": 0.5,
+     "solK": [
+      -1.55,
+      0,
+      -0.62
+     ],
+     "sagK": [
+      -1.55,
+      0,
+      0.62
+     ],
+     "govde": [
+      0.05,
+      0,
+      0
+     ],
+     "bas": [
+      -0.14,
+      0,
+      -0.04
+     ]
+    },
+    {
+     "t": 0.75,
+     "solK": [
+      -1.65,
+      0,
+      -0.62
+     ],
+     "sagK": [
+      -1.65,
+      0,
+      0.62
+     ],
+     "govde": [
+      0.1,
+      0,
+      0
+     ],
+     "bas": [
+      -0.05,
+      0,
+      0
+     ],
+     "y": 0.05
+    },
+    {
+     "t": 1,
+     "solK": [
+      -1.55,
+      0,
+      -0.62
+     ],
+     "sagK": [
+      -1.55,
+      0,
+      0.62
+     ],
+     "govde": [
+      0.05,
+      0,
+      0
+     ],
+     "bas": [
+      -0.12,
+      0,
+      0.05
+     ]
+    }
+   ]
+  },
+  "ANIM_015_LOOK_UP": {
+   "id": "ANIM_015_LOOK_UP",
+   "ad": "Yukarı bakma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Yukarı bakma",
+   "yontem": "anahtar kare (JSON)",
+   "kaynak": "özgün",
+   "seed": null,
+   "dur": 1.1,
+   "keys": [
+    {
+     "t": 0,
+     "bas": [
+      0.45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.3,
+     "bas": [
+      0.3,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "bas": [
+      -0.5,
+      0,
+      0
+     ],
+     "govde": [
+      -0.12,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "ANIM_033_PET": {
+   "id": "ANIM_033_PET",
+   "ad": "Okşama",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Okşama",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 0.8,
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "govde": [
+      0.3,
+      0,
+      0
+     ],
+     "bas": [
+      0.15,
+      0,
+      0.1
+     ],
+     "sagK": [
+      -0.95,
+      0,
+      0.35
+     ],
+     "solK": [
+      -0.35,
+      0,
+      0.1
+     ],
+     "y": -0.05
+    },
+    {
+     "t": 0.5,
+     "govde": [
+      0.34,
+      0,
+      0
+     ],
+     "bas": [
+      0.18,
+      0,
+      -0.05
+     ],
+     "sagK": [
+      -1.2,
+      0,
+      0.1
+     ],
+     "solK": [
+      -0.35,
+      0,
+      0.1
+     ],
+     "y": -0.05
+    },
+    {
+     "t": 1,
+     "govde": [
+      0.3,
+      0,
+      0
+     ],
+     "bas": [
+      0.15,
+      0,
+      0.1
+     ],
+     "sagK": [
+      -0.95,
+      0,
+      0.35
+     ],
+     "solK": [
+      -0.35,
+      0,
+      0.1
+     ],
+     "y": -0.05
+    }
+   ]
+  },
+  "ANIM_025_HUSH": {
+   "id": "ANIM_025_HUSH",
+   "ad": "Sus işareti",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Sus işareti",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 1.4,
+   "keys": [
+    {
+     "t": 0
+    },
+    {
+     "t": 0.35,
+     "sagK": [
+      -1.78,
+      0,
+      0.5
+     ],
+     "govde": [
+      0.1,
+      0,
+      -0.05
+     ],
+     "bas": [
+      0.05,
+      0.1,
+      0.08
+     ],
+     "solK": [
+      -0.2,
+      0,
+      0.25
+     ]
+    },
+    {
+     "t": 0.6,
+     "sagK": [
+      -1.7,
+      0,
+      0.46
+     ],
+     "govde": [
+      0.16,
+      0,
+      -0.05
+     ],
+     "bas": [
+      0.02,
+      -0.1,
+      0.05
+     ],
+     "solK": [
+      -0.2,
+      0,
+      0.25
+     ]
+    },
+    {
+     "t": 1,
+     "sagK": [
+      -1.78,
+      0,
+      0.5
+     ],
+     "govde": [
+      0.12,
+      0,
+      -0.05
+     ],
+     "bas": [
+      0.05,
+      0.06,
+      0.08
+     ],
+     "solK": [
+      -0.2,
+      0,
+      0.25
+     ]
+    }
+   ]
+  },
+  "ANIM_026_CHEER": {
+   "id": "ANIM_026_CHEER",
+   "ad": "Sevinçle zıplama",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Sevinçle zıplama",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 0.9,
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "solK": [
+      -2.7,
+      0,
+      0.5
+     ],
+     "sagK": [
+      -2.7,
+      0,
+      -0.5
+     ],
+     "govde": [
+      0,
+      0,
+      0.08
+     ],
+     "y": 0
+    },
+    {
+     "t": 0.25,
+     "solK": [
+      -3,
+      0,
+      0.25
+     ],
+     "sagK": [
+      -3,
+      0,
+      -0.25
+     ],
+     "solB": [
+      -0.3,
+      0,
+      0.2
+     ],
+     "sagB": [
+      0.3,
+      0,
+      -0.2
+     ],
+     "bas": [
+      -0.2,
+      0,
+      0.1
+     ],
+     "y": 0.7
+    },
+    {
+     "t": 0.5,
+     "solK": [
+      -2.7,
+      0,
+      0.5
+     ],
+     "sagK": [
+      -2.7,
+      0,
+      -0.5
+     ],
+     "govde": [
+      0,
+      0,
+      -0.08
+     ],
+     "y": 0
+    },
+    {
+     "t": 0.75,
+     "solK": [
+      -3,
+      0,
+      0.25
+     ],
+     "sagK": [
+      -3,
+      0,
+      -0.25
+     ],
+     "solB": [
+      0.3,
+      0,
+      0.2
+     ],
+     "sagB": [
+      -0.3,
+      0,
+      -0.2
+     ],
+     "bas": [
+      -0.2,
+      0,
+      -0.1
+     ],
+     "y": 0.7
+    },
+    {
+     "t": 1,
+     "solK": [
+      -2.7,
+      0,
+      0.5
+     ],
+     "sagK": [
+      -2.7,
+      0,
+      -0.5
+     ],
+     "govde": [
+      0,
+      0,
+      0.08
+     ],
+     "y": 0
+    }
+   ]
+  },
+  "ANIM_021_SNEEZE": {
+   "id": "ANIM_021_SNEEZE",
+   "ad": "Hapşırma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Hapşırma",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 0.9,
+   "keys": [
+    {
+     "t": 0,
+     "bas": [
+      -0.45,
+      0,
+      0
+     ],
+     "govde": [
+      -0.28,
+      0,
+      0
+     ],
+     "solK": [
+      -0.9,
+      0,
+      0.7
+     ],
+     "sagK": [
+      -0.9,
+      0,
+      -0.7
+     ]
+    },
+    {
+     "t": 0.18,
+     "bas": [
+      -0.55,
+      0,
+      0
+     ],
+     "govde": [
+      -0.34,
+      0,
+      0
+     ],
+     "solK": [
+      -1.1,
+      0,
+      0.9
+     ],
+     "sagK": [
+      -1.1,
+      0,
+      -0.9
+     ],
+     "y": 0.12
+    },
+    {
+     "t": 0.36,
+     "bas": [
+      0.5,
+      0,
+      0
+     ],
+     "govde": [
+      0.55,
+      0,
+      0
+     ],
+     "solK": [
+      0.9,
+      0,
+      0.45
+     ],
+     "sagK": [
+      0.9,
+      0,
+      -0.45
+     ],
+     "y": 0.3
+    },
+    {
+     "t": 0.6,
+     "bas": [
+      0.35,
+      0,
+      0
+     ],
+     "govde": [
+      0.42,
+      0,
+      0
+     ],
+     "solK": [
+      0.6,
+      0,
+      0.3
+     ],
+     "sagK": [
+      0.6,
+      0,
+      -0.3
+     ],
+     "y": 0
+    },
+    {
+     "t": 1,
+     "bas": [
+      0.1,
+      0,
+      0
+     ],
+     "govde": [
+      0.12,
+      0,
+      0
+     ],
+     "solK": [
+      0.1,
+      0,
+      0.15
+     ],
+     "sagK": [
+      0.1,
+      0,
+      -0.15
+     ]
+    }
+   ]
+  },
+  "ANIM_031_DRUM": {
+   "id": "ANIM_031_DRUM",
+   "ad": "Tencere çalma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Tencere çalma",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 0.42,
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "solK": [
+      -2.4,
+      0,
+      0
+     ],
+     "sagK": [
+      -1,
+      0,
+      0
+     ],
+     "govde": [
+      0.08,
+      0.12,
+      0
+     ],
+     "bas": [
+      0.05,
+      0,
+      0.12
+     ]
+    },
+    {
+     "t": 0.5,
+     "solK": [
+      -1,
+      0,
+      0
+     ],
+     "sagK": [
+      -2.4,
+      0,
+      0
+     ],
+     "govde": [
+      0.08,
+      -0.12,
+      0
+     ],
+     "bas": [
+      0.05,
+      0,
+      -0.12
+     ],
+     "y": 0.12
+    },
+    {
+     "t": 1,
+     "solK": [
+      -2.4,
+      0,
+      0
+     ],
+     "sagK": [
+      -1,
+      0,
+      0
+     ],
+     "govde": [
+      0.08,
+      0.12,
+      0
+     ],
+     "bas": [
+      0.05,
+      0,
+      0.12
+     ]
+    }
+   ]
+  },
   "ANIM_019_TIPTOE": {
    "id": "ANIM_019_TIPTOE",
    "ad": "Parmak ucunda yürüme",
@@ -6335,6 +7586,153 @@
     }
    ]
   },
+  "ANIM_032_LEAN_BACK": {
+   "id": "ANIM_032_LEAN_BACK",
+   "ad": "Geriye çekilme",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Geriye çekilme",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 0.8,
+   "keys": [
+    {
+     "t": 0
+    },
+    {
+     "t": 0.35,
+     "govde": [
+      -0.32,
+      0,
+      0
+     ],
+     "bas": [
+      -0.1,
+      0,
+      0
+     ],
+     "solK": [
+      -0.9,
+      0,
+      0.9
+     ],
+     "sagK": [
+      -0.9,
+      0,
+      -0.9
+     ],
+     "z": -0.15
+    },
+    {
+     "t": 1,
+     "govde": [
+      -0.24,
+      0,
+      0
+     ],
+     "bas": [
+      -0.05,
+      0,
+      0
+     ],
+     "solK": [
+      -0.7,
+      0,
+      0.7
+     ],
+     "sagK": [
+      -0.7,
+      0,
+      -0.7
+     ],
+     "z": -0.1
+    }
+   ]
+  },
+  "ANIM_030_WORK": {
+   "id": "ANIM_030_WORK",
+   "ad": "Elleriyle uğraşma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Elleriyle uğraşma",
+   "seed": null,
+   "kaynak": "özgün",
+   "yontem": "anahtar kare (JSON)",
+   "dur": 0.75,
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "solK": [
+      -1.15,
+      0,
+      -0.1
+     ],
+     "sagK": [
+      -1.45,
+      0,
+      0.1
+     ],
+     "govde": [
+      0.16,
+      0.08,
+      0
+     ],
+     "bas": [
+      0.2,
+      0.12,
+      0
+     ]
+    },
+    {
+     "t": 0.5,
+     "solK": [
+      -1.5,
+      0,
+      -0.2
+     ],
+     "sagK": [
+      -1.1,
+      0,
+      0.2
+     ],
+     "govde": [
+      0.2,
+      -0.08,
+      0
+     ],
+     "bas": [
+      0.22,
+      -0.12,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "solK": [
+      -1.15,
+      0,
+      -0.1
+     ],
+     "sagK": [
+      -1.45,
+      0,
+      0.1
+     ],
+     "govde": [
+      0.16,
+      0.08,
+      0
+     ],
+     "bas": [
+      0.2,
+      0.12,
+      0
+     ]
+    }
+   ]
+  },
   "ANIM_024_SHIVER": {
    "id": "ANIM_024_SHIVER",
    "ad": "Titreme",
@@ -6444,1346 +7842,6 @@
       0,
       0,
       0.05
-     ]
-    }
-   ]
-  },
-  "ANIM_020_ITCH": {
-   "id": "ANIM_020_ITCH",
-   "ad": "Burnu kaşınma",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Burnu kaşınma",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 1.5,
-   "keys": [
-    {
-     "t": 0
-    },
-    {
-     "t": 0.2,
-     "bas": [
-      -0.12,
-      0.2,
-      0.12
-     ],
-     "sagK": [
-      -1.3,
-      0,
-      0.35
-     ]
-    },
-    {
-     "t": 0.4,
-     "bas": [
-      -0.05,
-      -0.2,
-      -0.12
-     ],
-     "sagK": [
-      -1.8,
-      0,
-      0.5
-     ],
-     "solK": [
-      -0.4,
-      0,
-      0.2
-     ]
-    },
-    {
-     "t": 0.6,
-     "bas": [
-      -0.16,
-      0.18,
-      0.14
-     ],
-     "sagK": [
-      -1.68,
-      0,
-      0.38
-     ],
-     "solK": [
-      -0.6,
-      0,
-      0.2
-     ]
-    },
-    {
-     "t": 0.8,
-     "bas": [
-      -0.08,
-      -0.16,
-      -0.1
-     ],
-     "sagK": [
-      -1.82,
-      0,
-      0.52
-     ],
-     "solK": [
-      -0.4,
-      0,
-      0.2
-     ]
-    },
-    {
-     "t": 1,
-     "bas": [
-      -0.2,
-      0.1,
-      0.08
-     ],
-     "sagK": [
-      -1.72,
-      0,
-      0.45
-     ]
-    }
-   ]
-  },
-  "ANIM_012_SURPRISE": {
-   "id": "ANIM_012_SURPRISE",
-   "ad": "Şaşırma",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Şaşırma",
-   "yontem": "anahtar kare (JSON)",
-   "kaynak": "özgün",
-   "seed": null,
-   "dur": 0.45,
-   "keys": [
-    {
-     "t": 0
-    },
-    {
-     "t": 0.45,
-     "govde": [
-      -0.22,
-      0,
-      0
-     ],
-     "bas": [
-      -0.16,
-      0,
-      0
-     ],
-     "solK": [
-      -0.6,
-      0,
-      0.95
-     ],
-     "sagK": [
-      -0.6,
-      0,
-      -0.95
-     ],
-     "y": 0.28
-    },
-    {
-     "t": 1,
-     "govde": [
-      -0.12,
-      0,
-      0
-     ],
-     "bas": [
-      -0.1,
-      0,
-      0
-     ],
-     "solK": [
-      -0.35,
-      0,
-      0.6
-     ],
-     "sagK": [
-      -0.35,
-      0,
-      -0.6
-     ]
-    }
-   ]
-  },
-  "ANIM_032_LEAN_BACK": {
-   "id": "ANIM_032_LEAN_BACK",
-   "ad": "Geriye çekilme",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Geriye çekilme",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 0.8,
-   "keys": [
-    {
-     "t": 0
-    },
-    {
-     "t": 0.35,
-     "govde": [
-      -0.32,
-      0,
-      0
-     ],
-     "bas": [
-      -0.1,
-      0,
-      0
-     ],
-     "solK": [
-      -0.9,
-      0,
-      0.9
-     ],
-     "sagK": [
-      -0.9,
-      0,
-      -0.9
-     ],
-     "z": -0.15
-    },
-    {
-     "t": 1,
-     "govde": [
-      -0.24,
-      0,
-      0
-     ],
-     "bas": [
-      -0.05,
-      0,
-      0
-     ],
-     "solK": [
-      -0.7,
-      0,
-      0.7
-     ],
-     "sagK": [
-      -0.7,
-      0,
-      -0.7
-     ],
-     "z": -0.1
-    }
-   ]
-  },
-  "ANIM_033_PET": {
-   "id": "ANIM_033_PET",
-   "ad": "Okşama",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Okşama",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 0.8,
-   "loop": true,
-   "keys": [
-    {
-     "t": 0,
-     "govde": [
-      0.3,
-      0,
-      0
-     ],
-     "bas": [
-      0.15,
-      0,
-      0.1
-     ],
-     "sagK": [
-      -0.95,
-      0,
-      0.35
-     ],
-     "solK": [
-      -0.35,
-      0,
-      0.1
-     ],
-     "y": -0.05
-    },
-    {
-     "t": 0.5,
-     "govde": [
-      0.34,
-      0,
-      0
-     ],
-     "bas": [
-      0.18,
-      0,
-      -0.05
-     ],
-     "sagK": [
-      -1.2,
-      0,
-      0.1
-     ],
-     "solK": [
-      -0.35,
-      0,
-      0.1
-     ],
-     "y": -0.05
-    },
-    {
-     "t": 1,
-     "govde": [
-      0.3,
-      0,
-      0
-     ],
-     "bas": [
-      0.15,
-      0,
-      0.1
-     ],
-     "sagK": [
-      -0.95,
-      0,
-      0.35
-     ],
-     "solK": [
-      -0.35,
-      0,
-      0.1
-     ],
-     "y": -0.05
-    }
-   ]
-  },
-  "ANIM_027_CRY": {
-   "id": "ANIM_027_CRY",
-   "ad": "Ağlama",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Ağlama",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 0.9,
-   "loop": true,
-   "keys": [
-    {
-     "t": 0,
-     "solK": [
-      -1.55,
-      0,
-      -0.62
-     ],
-     "sagK": [
-      -1.55,
-      0,
-      0.62
-     ],
-     "govde": [
-      0.05,
-      0,
-      0
-     ],
-     "bas": [
-      -0.12,
-      0,
-      0.05
-     ]
-    },
-    {
-     "t": 0.25,
-     "solK": [
-      -1.65,
-      0,
-      -0.62
-     ],
-     "sagK": [
-      -1.65,
-      0,
-      0.62
-     ],
-     "govde": [
-      0.1,
-      0,
-      0
-     ],
-     "bas": [
-      -0.05,
-      0,
-      0.02
-     ],
-     "y": 0.05
-    },
-    {
-     "t": 0.5,
-     "solK": [
-      -1.55,
-      0,
-      -0.62
-     ],
-     "sagK": [
-      -1.55,
-      0,
-      0.62
-     ],
-     "govde": [
-      0.05,
-      0,
-      0
-     ],
-     "bas": [
-      -0.14,
-      0,
-      -0.04
-     ]
-    },
-    {
-     "t": 0.75,
-     "solK": [
-      -1.65,
-      0,
-      -0.62
-     ],
-     "sagK": [
-      -1.65,
-      0,
-      0.62
-     ],
-     "govde": [
-      0.1,
-      0,
-      0
-     ],
-     "bas": [
-      -0.05,
-      0,
-      0
-     ],
-     "y": 0.05
-    },
-    {
-     "t": 1,
-     "solK": [
-      -1.55,
-      0,
-      -0.62
-     ],
-     "sagK": [
-      -1.55,
-      0,
-      0.62
-     ],
-     "govde": [
-      0.05,
-      0,
-      0
-     ],
-     "bas": [
-      -0.12,
-      0,
-      0.05
-     ]
-    }
-   ]
-  },
-  "ANIM_025_HUSH": {
-   "id": "ANIM_025_HUSH",
-   "ad": "Sus işareti",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Sus işareti",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 1.4,
-   "keys": [
-    {
-     "t": 0
-    },
-    {
-     "t": 0.35,
-     "sagK": [
-      -1.78,
-      0,
-      0.5
-     ],
-     "govde": [
-      0.1,
-      0,
-      -0.05
-     ],
-     "bas": [
-      0.05,
-      0.1,
-      0.08
-     ],
-     "solK": [
-      -0.2,
-      0,
-      0.25
-     ]
-    },
-    {
-     "t": 0.6,
-     "sagK": [
-      -1.7,
-      0,
-      0.46
-     ],
-     "govde": [
-      0.16,
-      0,
-      -0.05
-     ],
-     "bas": [
-      0.02,
-      -0.1,
-      0.05
-     ],
-     "solK": [
-      -0.2,
-      0,
-      0.25
-     ]
-    },
-    {
-     "t": 1,
-     "sagK": [
-      -1.78,
-      0,
-      0.5
-     ],
-     "govde": [
-      0.12,
-      0,
-      -0.05
-     ],
-     "bas": [
-      0.05,
-      0.06,
-      0.08
-     ],
-     "solK": [
-      -0.2,
-      0,
-      0.25
-     ]
-    }
-   ]
-  },
-  "ANIM_015_LOOK_UP": {
-   "id": "ANIM_015_LOOK_UP",
-   "ad": "Yukarı bakma",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Yukarı bakma",
-   "yontem": "anahtar kare (JSON)",
-   "kaynak": "özgün",
-   "seed": null,
-   "dur": 1.1,
-   "keys": [
-    {
-     "t": 0,
-     "bas": [
-      0.45,
-      0,
-      0
-     ]
-    },
-    {
-     "t": 0.3,
-     "bas": [
-      0.3,
-      0,
-      0
-     ]
-    },
-    {
-     "t": 1,
-     "bas": [
-      -0.5,
-      0,
-      0
-     ],
-     "govde": [
-      -0.12,
-      0,
-      0
-     ]
-    }
-   ]
-  },
-  "ANIM_031_DRUM": {
-   "id": "ANIM_031_DRUM",
-   "ad": "Tencere çalma",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Tencere çalma",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 0.42,
-   "loop": true,
-   "keys": [
-    {
-     "t": 0,
-     "solK": [
-      -2.4,
-      0,
-      0
-     ],
-     "sagK": [
-      -1,
-      0,
-      0
-     ],
-     "govde": [
-      0.08,
-      0.12,
-      0
-     ],
-     "bas": [
-      0.05,
-      0,
-      0.12
-     ]
-    },
-    {
-     "t": 0.5,
-     "solK": [
-      -1,
-      0,
-      0
-     ],
-     "sagK": [
-      -2.4,
-      0,
-      0
-     ],
-     "govde": [
-      0.08,
-      -0.12,
-      0
-     ],
-     "bas": [
-      0.05,
-      0,
-      -0.12
-     ],
-     "y": 0.12
-    },
-    {
-     "t": 1,
-     "solK": [
-      -2.4,
-      0,
-      0
-     ],
-     "sagK": [
-      -1,
-      0,
-      0
-     ],
-     "govde": [
-      0.08,
-      0.12,
-      0
-     ],
-     "bas": [
-      0.05,
-      0,
-      0.12
-     ]
-    }
-   ]
-  },
-  "ANIM_026_CHEER": {
-   "id": "ANIM_026_CHEER",
-   "ad": "Sevinçle zıplama",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Sevinçle zıplama",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 0.9,
-   "loop": true,
-   "keys": [
-    {
-     "t": 0,
-     "solK": [
-      -2.7,
-      0,
-      0.5
-     ],
-     "sagK": [
-      -2.7,
-      0,
-      -0.5
-     ],
-     "govde": [
-      0,
-      0,
-      0.08
-     ],
-     "y": 0
-    },
-    {
-     "t": 0.25,
-     "solK": [
-      -3,
-      0,
-      0.25
-     ],
-     "sagK": [
-      -3,
-      0,
-      -0.25
-     ],
-     "solB": [
-      -0.3,
-      0,
-      0.2
-     ],
-     "sagB": [
-      0.3,
-      0,
-      -0.2
-     ],
-     "bas": [
-      -0.2,
-      0,
-      0.1
-     ],
-     "y": 0.7
-    },
-    {
-     "t": 0.5,
-     "solK": [
-      -2.7,
-      0,
-      0.5
-     ],
-     "sagK": [
-      -2.7,
-      0,
-      -0.5
-     ],
-     "govde": [
-      0,
-      0,
-      -0.08
-     ],
-     "y": 0
-    },
-    {
-     "t": 0.75,
-     "solK": [
-      -3,
-      0,
-      0.25
-     ],
-     "sagK": [
-      -3,
-      0,
-      -0.25
-     ],
-     "solB": [
-      0.3,
-      0,
-      0.2
-     ],
-     "sagB": [
-      -0.3,
-      0,
-      -0.2
-     ],
-     "bas": [
-      -0.2,
-      0,
-      -0.1
-     ],
-     "y": 0.7
-    },
-    {
-     "t": 1,
-     "solK": [
-      -2.7,
-      0,
-      0.5
-     ],
-     "sagK": [
-      -2.7,
-      0,
-      -0.5
-     ],
-     "govde": [
-      0,
-      0,
-      0.08
-     ],
-     "y": 0
-    }
-   ]
-  },
-  "ANIM_023_PANIC_RUN": {
-   "id": "ANIM_023_PANIC_RUN",
-   "ad": "Panikle kaçma",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Panikle kaçma",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 0.5,
-   "loop": true,
-   "byDistance": true,
-   "stride": 6,
-   "keys": [
-    {
-     "t": 0,
-     "solB": [
-      1,
-      0,
-      0
-     ],
-     "sagB": [
-      -1,
-      0,
-      0
-     ],
-     "solK": [
-      -2.9,
-      0,
-      0.3
-     ],
-     "sagK": [
-      -2.6,
-      0,
-      -0.55
-     ],
-     "govde": [
-      0.22,
-      0.12,
-      0
-     ],
-     "bas": [
-      -0.15,
-      0,
-      0.12
-     ],
-     "y": 0.02
-    },
-    {
-     "t": 0.25,
-     "solK": [
-      -2.6,
-      0,
-      0.65
-     ],
-     "sagK": [
-      -2.9,
-      0,
-      -0.25
-     ],
-     "y": 0.38
-    },
-    {
-     "t": 0.5,
-     "solB": [
-      -1,
-      0,
-      0
-     ],
-     "sagB": [
-      1,
-      0,
-      0
-     ],
-     "solK": [
-      -2.9,
-      0,
-      0.25
-     ],
-     "sagK": [
-      -2.6,
-      0,
-      -0.6
-     ],
-     "govde": [
-      0.22,
-      -0.12,
-      0
-     ],
-     "bas": [
-      -0.15,
-      0,
-      -0.12
-     ],
-     "y": 0.02
-    },
-    {
-     "t": 0.75,
-     "solK": [
-      -2.6,
-      0,
-      0.6
-     ],
-     "sagK": [
-      -2.9,
-      0,
-      -0.3
-     ],
-     "y": 0.38
-    },
-    {
-     "t": 1,
-     "solB": [
-      1,
-      0,
-      0
-     ],
-     "sagB": [
-      -1,
-      0,
-      0
-     ],
-     "solK": [
-      -2.9,
-      0,
-      0.3
-     ],
-     "sagK": [
-      -2.6,
-      0,
-      -0.55
-     ],
-     "govde": [
-      0.22,
-      0.12,
-      0
-     ],
-     "bas": [
-      -0.15,
-      0,
-      0.12
-     ],
-     "y": 0.02
-    }
-   ]
-  },
-  "ANIM_021_SNEEZE": {
-   "id": "ANIM_021_SNEEZE",
-   "ad": "Hapşırma",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Hapşırma",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 0.9,
-   "keys": [
-    {
-     "t": 0,
-     "bas": [
-      -0.45,
-      0,
-      0
-     ],
-     "govde": [
-      -0.28,
-      0,
-      0
-     ],
-     "solK": [
-      -0.9,
-      0,
-      0.7
-     ],
-     "sagK": [
-      -0.9,
-      0,
-      -0.7
-     ]
-    },
-    {
-     "t": 0.18,
-     "bas": [
-      -0.55,
-      0,
-      0
-     ],
-     "govde": [
-      -0.34,
-      0,
-      0
-     ],
-     "solK": [
-      -1.1,
-      0,
-      0.9
-     ],
-     "sagK": [
-      -1.1,
-      0,
-      -0.9
-     ],
-     "y": 0.12
-    },
-    {
-     "t": 0.36,
-     "bas": [
-      0.5,
-      0,
-      0
-     ],
-     "govde": [
-      0.55,
-      0,
-      0
-     ],
-     "solK": [
-      0.9,
-      0,
-      0.45
-     ],
-     "sagK": [
-      0.9,
-      0,
-      -0.45
-     ],
-     "y": 0.3
-    },
-    {
-     "t": 0.6,
-     "bas": [
-      0.35,
-      0,
-      0
-     ],
-     "govde": [
-      0.42,
-      0,
-      0
-     ],
-     "solK": [
-      0.6,
-      0,
-      0.3
-     ],
-     "sagK": [
-      0.6,
-      0,
-      -0.3
-     ],
-     "y": 0
-    },
-    {
-     "t": 1,
-     "bas": [
-      0.1,
-      0,
-      0
-     ],
-     "govde": [
-      0.12,
-      0,
-      0
-     ],
-     "solK": [
-      0.1,
-      0,
-      0.15
-     ],
-     "sagK": [
-      0.1,
-      0,
-      -0.15
-     ]
-    }
-   ]
-  },
-  "ANIM_022_FREEZE": {
-   "id": "ANIM_022_FREEZE",
-   "ad": "Donup kalma",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Donup kalma",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 1,
-   "keys": [
-    {
-     "t": 0,
-     "solK": [
-      -1.3,
-      0,
-      0.8
-     ],
-     "sagK": [
-      0.5,
-      0,
-      -0.9
-     ],
-     "solB": [
-      -0.8,
-      0,
-      0
-     ],
-     "sagB": [
-      0.1,
-      0,
-      0
-     ],
-     "govde": [
-      0.1,
-      0,
-      0.1
-     ],
-     "bas": [
-      -0.1,
-      0,
-      0.06
-     ],
-     "y": 0.05
-    },
-    {
-     "t": 1,
-     "solK": [
-      -1.3,
-      0,
-      0.8
-     ],
-     "sagK": [
-      0.5,
-      0,
-      -0.9
-     ],
-     "solB": [
-      -0.8,
-      0,
-      0
-     ],
-     "sagB": [
-      0.1,
-      0,
-      0
-     ],
-     "govde": [
-      0.1,
-      0,
-      0.1
-     ],
-     "bas": [
-      -0.1,
-      0,
-      0.06
-     ],
-     "y": 0.05
-    }
-   ]
-  },
-  "ANIM_029_WHISPER_SHOUT": {
-   "id": "ANIM_029_WHISPER_SHOUT",
-   "ad": "Fısıldayarak bağırma",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Fısıldayarak bağırma",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 1.7,
-   "keys": [
-    {
-     "t": 0,
-     "solK": [
-      -1.2,
-      0,
-      -0.3
-     ],
-     "sagK": [
-      -1.2,
-      0,
-      0.3
-     ]
-    },
-    {
-     "t": 0.2,
-     "solK": [
-      -2,
-      0,
-      -0.62
-     ],
-     "sagK": [
-      -2,
-      0,
-      0.62
-     ],
-     "govde": [
-      -0.12,
-      0,
-      0
-     ],
-     "bas": [
-      -0.1,
-      0,
-      0
-     ]
-    },
-    {
-     "t": 0.4,
-     "solK": [
-      -1.95,
-      0,
-      -0.6
-     ],
-     "sagK": [
-      -1.95,
-      0,
-      0.6
-     ],
-     "govde": [
-      0.3,
-      0.15,
-      0
-     ],
-     "bas": [
-      -0.2,
-      0.1,
-      0
-     ],
-     "y": 0.05
-    },
-    {
-     "t": 0.7,
-     "solK": [
-      -2,
-      0,
-      -0.62
-     ],
-     "sagK": [
-      -2,
-      0,
-      0.62
-     ],
-     "govde": [
-      0.22,
-      -0.2,
-      0
-     ],
-     "bas": [
-      -0.15,
-      -0.15,
-      0
-     ]
-    },
-    {
-     "t": 1,
-     "solK": [
-      -1.95,
-      0,
-      -0.6
-     ],
-     "sagK": [
-      -1.95,
-      0,
-      0.6
-     ],
-     "govde": [
-      0.3,
-      0.05,
-      0
-     ],
-     "bas": [
-      -0.2,
-      0,
-      0
-     ]
-    }
-   ]
-  },
-  "ANIM_030_WORK": {
-   "id": "ANIM_030_WORK",
-   "ad": "Elleriyle uğraşma",
-   "kategori": "animations",
-   "surum": 1,
-   "aciklama": "Elleriyle uğraşma",
-   "seed": null,
-   "kaynak": "özgün",
-   "yontem": "anahtar kare (JSON)",
-   "dur": 0.75,
-   "loop": true,
-   "keys": [
-    {
-     "t": 0,
-     "solK": [
-      -1.15,
-      0,
-      -0.1
-     ],
-     "sagK": [
-      -1.45,
-      0,
-      0.1
-     ],
-     "govde": [
-      0.16,
-      0.08,
-      0
-     ],
-     "bas": [
-      0.2,
-      0.12,
-      0
-     ]
-    },
-    {
-     "t": 0.5,
-     "solK": [
-      -1.5,
-      0,
-      -0.2
-     ],
-     "sagK": [
-      -1.1,
-      0,
-      0.2
-     ],
-     "govde": [
-      0.2,
-      -0.08,
-      0
-     ],
-     "bas": [
-      0.22,
-      -0.12,
-      0
-     ]
-    },
-    {
-     "t": 1,
-     "solK": [
-      -1.15,
-      0,
-      -0.1
-     ],
-     "sagK": [
-      -1.45,
-      0,
-      0.1
-     ],
-     "govde": [
-      0.16,
-      0.08,
-      0
-     ],
-     "bas": [
-      0.2,
-      0.12,
-      0
      ]
     }
    ]
