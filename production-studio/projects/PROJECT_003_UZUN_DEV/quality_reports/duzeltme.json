@@ -1,5 +1,8 @@
 {
- "uygulandi": [],
- "not_": "3 tur doldu",
- "tur": 0
+ "uygulandi": [
+  "En zayıf ses kaydı (bdd2ac7674e77685_achird.wav, 51bee39a46e9e927_achird.wav, c21c22a61f10c6ff_achird.wav, eb0bb7acfcedc722_achird.wav, c769c417a6a883ce_achird.wav, af061e9468c69268_achird.wav, a8ce2e796e92cda6_achird.wav, ed56c53b010daf31_achird.wav, 08de8c08eeff22bd_achird.wav, 174190e1d5da671a_achird.wav, ddf9dbc4f79de0c7_achird.wav, daeedfa0f37bf73d_achird.wav, 59cce231bd33fc95_achird.wav, f4cc4a4b35643f67_achird.wav, e3b937989b4049c9_achird.wav, 4fdd1cab3e3fe451_achird.wav, 0df3164e1807b8f5_achird.wav) elendi, sıradaki kayıt seçilecek",
+  "Yeniden çizilecek: SCENE_014, SCENE_015, SCENE_037, SCENE_067"
+ ],
+ "giderilemeyen": [],
+ "tur": 1
 }

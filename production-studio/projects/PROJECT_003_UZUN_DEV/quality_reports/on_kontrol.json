@@ -258,17 +258,19 @@
    "SCENE_041 KAM_KADRAJ: Çok yakın yüz",
    "SCENE_041 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
    "SCENE_046 KAM_KADRAJ: Omuz üstünden çekim",
+   "SCENE_055 GOR_NESNE PROP_027: Yarı saydam ıslak iz: ölçüm saydamı saymaz, karede gözle doğrulandı",
+   "SCENE_056 GOR_NESNE PROP_027: Yarı saydam ıslak iz: ölçüm saydamı saymaz, karede gözle doğrulandı",
    "SCENE_059 KAM_KADRAJ: Kaçışan kalabalık",
    "SCENE_062 KAM_KADRAJ: Özne yere basan çizme",
+   "SCENE_071 KAM_ENGEL: Sıçrayan su kısa süre öne geçer",
    "SCENE_078 KAM_KADRAJ: El sudan kadraja girer",
    "SCENE_080 KAM_ENGEL: Sarılma",
    "SCENE_093 KAM_KADRAJ: Özne penceredeki dev",
-   "SCENE_096 KAM_ENGEL: Dev elini uzatır, anneanne tutar",
    "SCENE_097 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
    "SCENE_098 KAM_KADRAJ: Kazan, dev ve aşçı birlikte",
    "SCENE_100 KAM_KADRAJ: Dev ve çocuklar birlikte",
    "SCENE_104 KAM_KADRAJ: Kamera çocukların önünden kayar"
   ]
  },
- "zaman": "2026-12-31 22:30:22"
+ "zaman": "2026-12-31 23:59:20"
 }
