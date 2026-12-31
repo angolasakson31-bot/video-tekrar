@@ -28,7 +28,9 @@ for i,(s,o) in enumerate(zip(SA,G)):
         if h["kod"] in ist and h["onem"]!="CRITICAL": KANIT.setdefault("bilincli_tercih",[]).append(f"{s['id']} {h['kod']}: {ist[h['kod']]}")
         else: H.append(h)
     for p in s.get("props",[]):
-        if not any(r["gor"].get(p["id"]) for r in o): e("GOR_NESNE",s["id"],"gorsel","MAJOR",f"{p['id']} sahnede var ama hiç görünmüyor.","Konum veya kamera düzeltilmeli.")
+        if any(r["gor"].get(p["id"]) for r in o): continue
+        if "GOR_NESNE" in ist: KANIT.setdefault("bilincli_tercih",[]).append(f"{s['id']} GOR_NESNE {p['id']}: {ist['GOR_NESNE']}")
+        else: e("GOR_NESNE",s["id"],"gorsel","MAJOR",f"{p['id']} sahnede var ama hiç görünmüyor.","Konum veya kamera düzeltilmeli.")
     c=(s.get("characters") or [{}])[0]; y=None
     if c.get("end") and s["camera"]["move"] not in("track","follow"): dx=o[-1]["ekran"][0]-o[0]["ekran"][0]; y=(c["id"],s["location"],1 if dx>0 else -1) if abs(dx)>.08 else None
     if c.get("end") and s["camera"]["move"]=="track": # ekran yonu: yuruyus vektorunun kamera saginda kalan parcasi

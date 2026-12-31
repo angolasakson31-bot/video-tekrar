@@ -2,355 +2,273 @@
  "proje": "PROJECT_003_UZUN_DEV",
  "tur": 0,
  "on_kontrol": true,
- "karar": "CRITICAL",
+ "karar": "PASS",
  "puan": {
-  "senaryo": 85,
-  "kamera": 0,
-  "gorsel": 0
+  "senaryo": 0,
+  "kamera": 100,
+  "gorsel": 100
  },
  "hatalar": [
   {
-   "kod": "SEN_HIZ",
-   "sahne": "SCENE_002",
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_003",
    "kategori": "senaryo",
    "onem": "MINOR",
-   "mesaj": "Konuşma hızı saniyede 1.3 kelime.",
+   "mesaj": "Sahne 1.1 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_016",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.1 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_018",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.1 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_024",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.1 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_027",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.2 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_031",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.0 saniye.",
    "oneri": ""
   },
   {
    "kod": "SEN_HIZ",
-   "sahne": "SCENE_021",
-   "kategori": "senaryo",
-   "onem": "MINOR",
-   "mesaj": "Konuşma hızı saniyede 5.3 kelime.",
-   "oneri": ""
-  },
-  {
-   "kod": "SEN_HIZ",
-   "sahne": "SCENE_026",
+   "sahne": "SCENE_032",
    "kategori": "senaryo",
    "onem": "MINOR",
    "mesaj": "Konuşma hızı saniyede 4.6 kelime.",
    "oneri": ""
   },
   {
-   "kod": "KAM_KADRAJ",
-   "sahne": "SCENE_001",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %23 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_003",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_001_LANTERN sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_006",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_001_LANTERN sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "KAM_KADRAJ",
-   "sahne": "SCENE_008",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %38 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
-  },
-  {
-   "kod": "KAM_DUVAR",
-   "sahne": "SCENE_010",
-   "kategori": "kamera",
-   "onem": "CRITICAL",
-   "mesaj": "Kamera sahnenin %23 kadarında bir cismin içinde (ENV_002_PLAZA:TubeGeometry).",
-   "oneri": "Kamera açısı veya mesafesi değiştirilmeli."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_014",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_001_LANTERN sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_015",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_001_LANTERN sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_016",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_001_LANTERN sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_017",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_001_LANTERN sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_018",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_001_LANTERN sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_020",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_015 sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "KAM_DUVAR",
-   "sahne": "SCENE_022",
-   "kategori": "kamera",
-   "onem": "CRITICAL",
-   "mesaj": "Kamera sahnenin %23 kadarında bir cismin içinde (ENV_002_PLAZA:IcosahedronGeometry).",
-   "oneri": "Kamera açısı veya mesafesi değiştirilmeli."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_023",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_015 sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_024",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_015 sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "KAM_KADRAJ",
-   "sahne": "SCENE_027",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %100 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
-  },
-  {
-   "kod": "KAM_KADRAJ",
-   "sahne": "SCENE_028",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %100 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
-  },
-  {
-   "kod": "KAM_KADRAJ",
-   "sahne": "SCENE_029",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %100 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
-  },
-  {
-   "kod": "KAM_KADRAJ",
-   "sahne": "SCENE_030",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %100 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_031",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_001_LANTERN sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "GOR_NESNE",
+   "kod": "SEN_SURE",
    "sahne": "SCENE_032",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_015 sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 0.9 saniye.",
+   "oneri": ""
   },
   {
-   "kod": "KAM_KADRAJ",
+   "kod": "SEN_HIZ",
    "sahne": "SCENE_033",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %53 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.6 kelime.",
+   "oneri": ""
   },
   {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_034",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_015 sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_033",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.1 saniye.",
+   "oneri": ""
   },
   {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_035",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_015 sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_044",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.3 kelime.",
+   "oneri": ""
   },
   {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_042",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_013 sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_046",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 5.8 kelime.",
+   "oneri": ""
   },
   {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_043",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_017 sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_048",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.1 saniye.",
+   "oneri": ""
   },
   {
-   "kod": "KAM_KADRAJ",
-   "sahne": "SCENE_047",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %38 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_052",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.2 saniye.",
+   "oneri": ""
   },
   {
-   "kod": "KAM_ENGEL",
-   "sahne": "SCENE_050",
-   "kategori": "kamera",
-   "onem": "CRITICAL",
-   "mesaj": "Öznenin başı sahnenin %61 kadarında CHAR_010 arkasında kalıyor.",
-   "oneri": "Kamera engelin çevresinden dolaştırılmalı."
-  },
-  {
-   "kod": "KAM_KADRAJ",
-   "sahne": "SCENE_057",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %61 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
-  },
-  {
-   "kod": "KAM_ENGEL",
+   "kod": "SEN_SURE",
    "sahne": "SCENE_059",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %15 kadarında CHAR_001 arkasında kalıyor.",
-   "oneri": "Kamera engelin çevresinden dolaştırılmalı."
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.0 saniye.",
+   "oneri": ""
   },
   {
-   "kod": "KAM_ENGEL",
-   "sahne": "SCENE_062",
-   "kategori": "kamera",
-   "onem": "CRITICAL",
-   "mesaj": "Öznenin başı sahnenin %100 kadarında PROP_021 arkasında kalıyor.",
-   "oneri": "Kamera engelin çevresinden dolaştırılmalı."
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_068",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.2 saniye.",
+   "oneri": ""
   },
   {
-   "kod": "KAM_KADRAJ",
-   "sahne": "SCENE_067",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %100 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_069",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_001_LANTERN sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
-  },
-  {
-   "kod": "KAM_KADRAJ",
+   "kod": "SEN_HIZ",
    "sahne": "SCENE_070",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %38 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.5 kelime.",
+   "oneri": ""
   },
   {
-   "kod": "KAM_KADRAJ",
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_073",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 5.0 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_073",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.1 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
    "sahne": "SCENE_074",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "Öznenin başı sahnenin %53 kadarında kadraj dışında.",
-   "oneri": "track hareketi, daha geniş ölçek veya daha kısa hareket kullanılmalı."
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.7 kelime.",
+   "oneri": ""
   },
   {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_075",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_024 sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_076",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.9 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_076",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.1 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_077",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.8 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_077",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.0 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_086",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.1 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_090",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.2 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_101",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 5.1 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_103",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.8 kelime.",
+   "oneri": ""
   }
  ],
- "yeniden_cizilecek": [
-  "SCENE_001",
-  "SCENE_003",
-  "SCENE_006",
-  "SCENE_008",
-  "SCENE_010",
-  "SCENE_014",
-  "SCENE_015",
-  "SCENE_016",
-  "SCENE_017",
-  "SCENE_018",
-  "SCENE_020",
-  "SCENE_022",
-  "SCENE_023",
-  "SCENE_024",
-  "SCENE_027",
-  "SCENE_028",
-  "SCENE_029",
-  "SCENE_030",
-  "SCENE_031",
-  "SCENE_032",
-  "SCENE_033",
-  "SCENE_034",
-  "SCENE_035",
-  "SCENE_042",
-  "SCENE_043",
-  "SCENE_047",
-  "SCENE_050",
-  "SCENE_057",
-  "SCENE_059",
-  "SCENE_062",
-  "SCENE_067",
-  "SCENE_069",
-  "SCENE_070",
-  "SCENE_074",
-  "SCENE_075"
- ],
- "kanit": {},
- "zaman": "2026-12-31 21:46:20"
+ "yeniden_cizilecek": [],
+ "kanit": {
+  "bilincli_tercih": [
+   "SCENE_001 KAM_KADRAJ: Kalabalık, tek özne yok",
+   "SCENE_003 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_006 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_008 KAM_KADRAJ: Çizmeden yüze tırmanış, yüz sonda açılır",
+   "SCENE_014 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_015 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_016 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_017 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_018 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_021 KAM_KADRAJ: Özne ayak izi",
+   "SCENE_026 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_027 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_034 KAM_KADRAJ: Gölge ve arkadan görünüş",
+   "SCENE_035 KAM_KADRAJ: Özne perdedeki gölge",
+   "SCENE_036 KAM_KADRAJ: Arkadan görünüş, özne perde",
+   "SCENE_037 KAM_KADRAJ: Özne aralıktaki göz",
+   "SCENE_038 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_040 KAM_KADRAJ: Omuz üstünden çekim",
+   "SCENE_041 KAM_KADRAJ: Çok yakın yüz",
+   "SCENE_041 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_046 KAM_KADRAJ: Omuz üstünden çekim",
+   "SCENE_059 KAM_KADRAJ: Kaçışan kalabalık",
+   "SCENE_062 KAM_KADRAJ: Özne yere basan çizme",
+   "SCENE_078 KAM_KADRAJ: El sudan kadraja girer",
+   "SCENE_080 KAM_ENGEL: Sarılma",
+   "SCENE_093 KAM_KADRAJ: Özne penceredeki dev",
+   "SCENE_096 KAM_ENGEL: Dev elini uzatır, anneanne tutar",
+   "SCENE_097 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
+   "SCENE_098 KAM_KADRAJ: Kazan, dev ve aşçı birlikte",
+   "SCENE_100 KAM_KADRAJ: Dev ve çocuklar birlikte",
+   "SCENE_104 KAM_KADRAJ: Kamera çocukların önünden kayar"
+  ]
+ },
+ "zaman": "2026-12-31 22:27:03"
 }

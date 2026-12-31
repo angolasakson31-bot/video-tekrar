@@ -37,6 +37,10 @@ def seslendir(P):
     for s in S["scenes"]:
         for m in [x for x in s["narration"] if x] if isinstance(s["narration"],list) else [s["narration"]]:
             if m: J.append([os.path.join(K,ozet(m,ref)),m])
+    if S.get("ses_kaydi"): # hazir kayit (ses_bol.py ile bolunmus, or. Google sesi): yeniden seslendirme yok
+        sf=P.y("audio","secim.json"); sec=oku(sf) if os.path.exists(sf) else {}; ek=[m for _,m in J if not sec.get(m) or not os.path.exists(os.path.join(K,sec[m]))]
+        if ek: raise RuntimeError(f"hazir kayitta eksik {len(ek)} cumle, once ses_bol.py calistir: {ek[0]}")
+        return f"hazir kayit {S['ses_kaydi']}: {len(sec)} cumle"
     import librosa; from faster_whisper import WhisperModel; W=None; pf=os.path.join(K,"puan.json"); pu=oku(pf) if os.path.exists(pf) else {}; en=lambda kok:max((x for x in pu if x.startswith(os.path.basename(kok)+"_")),key=lambda x:pu[x]["puan"],default=None)
     for toh in("1,2","3,4","5,6,7"): # iyi kayit cikinca durur, yalniz zayif cumle icin yeni deneme yapar
         ek=[[k,m] for k,m in J if not en(k) or pu[en(k)]["puan"]<1.05]
@@ -60,6 +64,7 @@ def zamanla(P):
         for m in (s["narration"] if isinstance(s["narration"],list) else [s["narration"]]):
             if not m: continue
             y=librosa.load(P.y("audio","kayit",sec[m]),sr=SR)[0]; iv=librosa.effects.split(y,top_db=38,frame_length=2048,hop_length=256); a=max(0,iv[0][0]-int(.03*SR)); e=min(len(y),iv[-1][1]+int(.09*SR)); y=y[a:e]
+            if S.get("hece_hizi"): hiz=float(np.clip((S["hece_hizi"]/(max(1,len(re.findall("[aeıioöuü]",low(m))))/(len(y)/SR)))**.75,.92,1.5)) # cumleler arasi tempo farkini yumusat
             tmp=P.y("audio","_a.wav"); sf.write(tmp,y,SR); kos("ffmpeg","-v","error","-y","-i",tmp,"-af",f"atempo={hiz}",tmp+"b.wav"); y=sf.read(tmp+"b.wav")[0]; os.remove(tmp); os.remove(tmp+"b.wav"); y=y/np.sqrt(np.mean(y[np.abs(y)>.01]**2))*.11; q=min(len(y),480); y[:q]*=np.linspace(0,1,q); y[-q:]*=np.linspace(1,0,q); d=len(y)/SR; dv=s.get("dev_sesi"); w_=pu[sec[m]]["kelime"]
             if dv:
                 i0=0 if dv is True else int(max(0,(next(q[1] for q in w_ if low(dv) in low(q[0]))-a/SR)/hiz-.05)*SR); k_=librosa.effects.pitch_shift(y[i0:],sr=SR,n_steps=-5); k_=k_+.35*np.concatenate([np.zeros(int(.09*SR)),k_])[:len(k_)]; z_=min(480,len(k_)); k_[:z_]*=np.linspace(0,1,z_); k_=k_/np.sqrt(np.mean(k_[np.abs(k_)>.01]**2))*.13; y=np.concatenate([y[:i0],k_])
@@ -142,7 +147,7 @@ def ciz(P):
 def kurgula(P):
     F=oku(P.y("scene_data","film.json")); S=oku(P.y("scene_data","scenes.json")); g=S.get("mix",{}); l=P.y("renders","liste.txt"); open(l,"w").write("".join(f"file '{s['id']}.mp4'\n" for s in F["sahneler"])); os.makedirs(P.y("final_video"),exist_ok=True); c=P.y("final_video","video.mp4")
     kos("ffmpeg","-v","error","-y","-f","concat","-safe",0,"-i",l,"-i",P.y("audio","anlatim.wav"),"-i",P.y("audio","muzik.wav"),"-i",P.y("audio","efekt.wav"),"-filter_complex",f"""[0:v]ass={P.y('subtitles','altyazi.ass')}:fontsdir={yol('fonts')},format=yuv420p[v];
-[1:a]aformat=channel_layouts=stereo,highpass=f=80,equalizer=f=3200:t=q:w=1.2:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2,asplit=2[s][k];[2:a]aformat=channel_layouts=stereo,volume={g.get('music',.3)}[m];[m][k]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=450[md];[3:a]aformat=channel_layouts=stereo,volume={g.get('sfx',.55)}[f];[s][md][f]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]""","-map","[v]","-map","[a]","-r",FPS,"-c:v","libx264","-preset","medium","-crf",19,"-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-ar",48000,"-movflags","+faststart","-t",f"{F['sure']:.4f}",c); return os.path.relpath(c,KOK)
+[1:a]aformat=channel_layouts=stereo,highpass=f=80,equalizer=f=3200:t=q:w=1.2:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2,asplit=2[s][k];[2:a]aformat=channel_layouts=stereo,volume={g.get('music',.3)}[m];[m][k]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=450[md];[3:a]aformat=channel_layouts=stereo,volume={g.get('sfx',.55)}[f];[s][md][f]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]""","-map","[v]","-map","[a]","-r",FPS,"-c:v","libx264","-preset","medium","-crf",19,*(["-maxrate",str(int(700e6/F["sure"])),"-bufsize",str(int(1400e6/F["sure"]))] if F["sure"]>90 else []),"-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-ar",48000,"-movflags","+faststart","-t",f"{F['sure']:.4f}",c); return os.path.relpath(c,KOK)
 def uret(ad,oniz=False,kalite=True):
     V.esitle(True); P=Proje(ad); sc=P.y("scene_data","scenes.json"); print(ad); kod=lambda f:open(f).read()
     P.asama("plan",[sc],lambda:plan_kontrol(P)); N=[[s["narration"]] for s in oku(sc)["scenes"]]

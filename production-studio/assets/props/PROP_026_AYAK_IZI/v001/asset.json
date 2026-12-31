@@ -1,0 +1,17 @@
+{
+ "id": "PROP_026",
+ "ad": "Devin ayak izi",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Devin ayak izi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller3.js)",
+ "uretim_tarifi": {
+  "builder": "ayakIzi",
+  "params": {}
+ },
+ "builder": "ayakIzi",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}
