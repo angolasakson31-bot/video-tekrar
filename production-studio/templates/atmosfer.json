@@ -283,5 +283,247 @@
    "#ff5a4a",
    1.6
   ]
+ },
+ "aksam": {
+  "gokUst": "#2b2a6e",
+  "gokAlt": "#f08a5a",
+  "yildiz": 0.4,
+  "cisim": [
+   0.12,
+   0.06,
+   -1
+  ],
+  "cisimRenk": "#ffe0b0",
+  "bulut": "#ffc3ac",
+  "bulutIsik": "#9a5a78",
+  "sis": [
+   60,
+   260
+  ],
+  "hemi": [
+   "#b9a8ff",
+   "#7a4a58",
+   1.5
+  ],
+  "ana": [
+   "#ff9e62",
+   2.3,
+   [
+    -0.7,
+    0.4,
+    -0.45
+   ]
+  ],
+  "dolgu": [
+   "#ffe0cc",
+   0.9
+  ],
+  "deniz": [
+   "#3a4588",
+   "#8d7cc0"
+  ],
+  "pencere": 2.2,
+  "poz": 1.2,
+  "doy": 1.12,
+  "vinyet": 0.2,
+  "parlama": 0.25,
+  "kontur": [
+   "#ffb070",
+   1.2
+  ]
+ },
+ "korku": {
+  "gokUst": "#04101c",
+  "gokAlt": "#2f5a66",
+  "yildiz": 0.25,
+  "cisim": [
+   0.12,
+   0.3,
+   1
+  ],
+  "cisimRenk": "#d8f5e8",
+  "bulut": "#2b4652",
+  "bulutIsik": "#0e222b",
+  "sis": [
+   16,
+   120
+  ],
+  "hemi": [
+   "#6fa8b8",
+   "#1c2c3c",
+   1.05
+  ],
+  "ana": [
+   "#a8e4e0",
+   1.9,
+   [
+    0.35,
+    0.6,
+    0.75
+   ]
+  ],
+  "dolgu": [
+   "#5f86a8",
+   0.75
+  ],
+  "deniz": [
+   "#04141f",
+   "#2a5a68"
+  ],
+  "pencere": 0,
+  "poz": 1.28,
+  "doy": 1.05,
+  "vinyet": 0.5,
+  "parlama": 0.42,
+  "kontur": [
+   "#9ff0e0",
+   2.2
+  ]
+ },
+ "firtina": {
+  "gokUst": "#0a1226",
+  "gokAlt": "#3d567c",
+  "yildiz": 0,
+  "cisim": [
+   0,
+   -0.5,
+   -1
+  ],
+  "cisimRenk": "#223",
+  "bulut": "#3a4868",
+  "bulutIsik": "#141c30",
+  "sis": [
+   26,
+   190
+  ],
+  "hemi": [
+   "#8fa9d8",
+   "#2b3450",
+   1.35
+  ],
+  "ana": [
+   "#c4d6ff",
+   1.7,
+   [
+    -0.4,
+    0.7,
+    -0.5
+   ]
+  ],
+  "dolgu": [
+   "#a8bce0",
+   1.1
+  ],
+  "deniz": [
+   "#071a38",
+   "#2f6088"
+  ],
+  "pencere": 1.2,
+  "poz": 1.25,
+  "doy": 1.05,
+  "vinyet": 0.42,
+  "parlama": 0.34,
+  "kontur": [
+   "#a8c8ff",
+   1.9
+  ],
+  "dalga": 2.1,
+  "dalgaHiz": 1.5
+ },
+ "oda_gece": {
+  "gokUst": "#0a1430",
+  "gokAlt": "#3a5a86",
+  "yildiz": 1,
+  "cisim": [
+   -0.35,
+   0.42,
+   -1
+  ],
+  "cisimRenk": "#e8efff",
+  "bulut": "#9fb0ea",
+  "bulutIsik": "#36418c",
+  "sis": [
+   40,
+   200
+  ],
+  "hemi": [
+   "#8aa0dc",
+   "#4a3a52",
+   1.05
+  ],
+  "ana": [
+   "#a9c8ff",
+   3.2,
+   [
+    -0.25,
+    0.55,
+    1
+   ]
+  ],
+  "dolgu": [
+   "#ffcf9a",
+   0.55
+  ],
+  "deniz": [
+   "#12297a",
+   "#3a63c4"
+  ],
+  "pencere": 0,
+  "poz": 1.25,
+  "doy": 1.1,
+  "vinyet": 0.46,
+  "parlama": 0.34,
+  "kontur": [
+   "#7fa8ff",
+   0.6
+  ]
+ },
+ "oda_lamba": {
+  "gokUst": "#18246e",
+  "gokAlt": "#5a78d2",
+  "yildiz": 1,
+  "cisim": [
+   -0.35,
+   0.42,
+   -1
+  ],
+  "cisimRenk": "#e8efff",
+  "bulut": "#9fb0ea",
+  "bulutIsik": "#36418c",
+  "sis": [
+   60,
+   330
+  ],
+  "hemi": [
+   "#ffdcb0",
+   "#6a4a4a",
+   1.35
+  ],
+  "ana": [
+   "#a9c8ff",
+   1.6,
+   [
+    -0.25,
+    0.55,
+    1
+   ]
+  ],
+  "dolgu": [
+   "#ffd09a",
+   1.5
+  ],
+  "deniz": [
+   "#12297a",
+   "#3a63c4"
+  ],
+  "pencere": 1.8,
+  "poz": 1.2,
+  "doy": 1.1,
+  "vinyet": 0.34,
+  "parlama": 0.34,
+  "kontur": [
+   "#ffc890",
+   0.7
+  ]
  }
 }

@@ -80,6 +80,7 @@ export function karakter(o) {
   if (o.sapka === 'kaptan') { const b = kumas(o.sapkaR || '#26365f'); mesh(new T.CylinderGeometry(.92, .78, .5, 24), b, 0, 1.52, 0, bas); mesh(new T.CylinderGeometry(.79, .79, .24, 24), mat('#e6b94d'), 0, 1.24, 0, bas); mesh(rbox(1.2, .09, .55, .04), mat('#141821', { roughness: .3 }), 0, 1.16, .82, bas); }
   if (o.sapka === 'asci') { const w = mat('#fbf7ee'); mesh(new T.CylinderGeometry(.72, .72, .5, 20), w, 0, 1.45, 0, bas); for (let i = 0; i < 6; i++) mesh(new T.SphereGeometry(.42, 14, 10), w, Math.sin(i * 1.05) * .45, 1.88, Math.cos(i * 1.05) * .45, bas); }
   if (o.sapka === 'hasir') { const b = mat('#dcb35c', { bumpMap: kumasBump, bumpScale: 3 }); mesh(new T.CylinderGeometry(1.35, 1.42, .1, 28), b, 0, 1.24, 0, bas); mesh(new T.CylinderGeometry(.66, .8, .52, 24), b, 0, 1.52, 0, bas); mesh(new T.CylinderGeometry(.81, .82, .16, 24), mat('#b03a32'), 0, 1.35, 0, bas); }
+  if (o.atki) { const b = kumas(o.atki); mesh(rbox(1.62, .5, 1.42, .2), b, 0, 1.98, .02, govde); const u = mesh(rbox(.44, 1.35, .2, .07), b, -.42, 1.3, .66, govde); u.rotation.z = -.06; }
   if (o.biyik) { for (const s of [-1, 1]) { const m = mesh(rbox(.46, .2, .16, .08), S, .19 * s, .355, .7, bas); m.rotation.z = -.25 * s; } }
   r.ifade = k => { yuz.material = yuzler[k + r.gz]; };
   r.sifirla = () => { g.position.set(0, 0, 0); g.rotation.set(0, 0, 0); g.scale.setScalar(o.boy || 1); g.visible = false; for (const p of [govde, bas, r.solK, r.sagK, r.solB, r.sagB]) p.rotation.set(0, 0, 0); govde.position.y = 2; r.ifade('normal'); };

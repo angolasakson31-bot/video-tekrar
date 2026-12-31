@@ -30,4 +30,7 @@ Tam örnek: `projects/PROJECT_002_PAMUK/script/sahneler.py` (çekim listesini `s
 - `sars:[{at,guc,sonum|surekli}]` sarsıntı, `el` elde kamera, `golge` büyük nesnede 34–46.
 - Oyunculuk: `face` liste olabilir (dönüş), `titre`, `faz`; yüzler ayrıca aglayan hapsu gidik sus. Her planda ön, orta ve arkada bir şey olsun, ayakta boş duran kalmasın.
 - Canlı nesne: `p:{...}` durum değeri (`keys` içinde de). Dev kedi PROP_005: bas goz bx by gul agiz kabar kulak uza egil egim mir kiz gizliKunye.
-- Atmosfer ayrıca: meydan_gunduz ani kabus. Bilerek yapılan kural dışı kadraj: sahneye `niyet:{KOD:"gerekçe"}`.
+- Uzun ve ürkütücü film örneği (3 dk, 75 plan): `projects/PROJECT_003_UZUN_DEV/script/sahneler.py`. Dev PROP_013: `bebek` 1 iken ürkütücü, 1.9 iken sevecen; `egil` gövdeyi eğince kolu öne almak için `rx` = eğim + istenen açı. Dev evin içine bakacaksa y yaklaşık -18, z 16.
+- Oda ENV_003/004/005: kamera -z tarafında, pencere z=6.6, zemin y=2; perde PROP_015-017 (`ac aralik golge gx gs esin`). Kamera +z yönüne baktığında ekranın sağı -x'tir.
+- Sahne alanları: `yagmur:true`, `simsek:[{at}]`, `pencereSon:[{at,k}]` (evlerin ışığı söner), `isikGuc`, `dev_sesi:true|"kelime"` (kalın ses), karakterde `yuk`/`yukAt` (zeminden yükseklik).
+- Atmosfer ayrıca: meydan_gunduz ani kabus aksam korku firtina oda_gece oda_lamba. Bilerek yapılan kural dışı kadraj: sahneye `niyet:{KOD:"gerekçe"}`.

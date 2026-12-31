@@ -1,0 +1,17 @@
+{
+ "id": "PROP_019",
+ "ad": "Kayık",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Kayık",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller3.js)",
+ "uretim_tarifi": {
+  "builder": "kayik",
+  "params": {}
+ },
+ "builder": "kayik",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

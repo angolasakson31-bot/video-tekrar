@@ -1,0 +1,14 @@
+{
+ "id": "SFX_025",
+ "ad": "Saat tik takı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Saat tik takı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_025_TIK"
+ },
+ "dosya": "assets/audio/SFX_025_TIK.wav"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "CHAR_012",
+ "ad": "Turuncu kazaklı çocuk",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Turuncu kazaklı çocuk",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#ef8a3a",
+   "alt": "#3f5a4a",
+   "tip": "cizgili",
+   "detay2": "#fff0d0",
+   "sac": "#20140f",
+   "stil": "kisa",
+   "ten": "#c98a62",
+   "boy": 0.74
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#ef8a3a",
+  "alt": "#3f5a4a",
+  "tip": "cizgili",
+  "detay2": "#fff0d0",
+  "sac": "#20140f",
+  "stil": "kisa",
+  "ten": "#c98a62",
+  "boy": 0.74
+ }
+}

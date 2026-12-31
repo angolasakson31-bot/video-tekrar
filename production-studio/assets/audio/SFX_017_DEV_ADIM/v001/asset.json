@@ -1,0 +1,14 @@
+{
+ "id": "SFX_017",
+ "ad": "Devin ağır adımı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Devin ağır adımı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_017_DEV_ADIM"
+ },
+ "dosya": "assets/audio/SFX_017_DEV_ADIM.wav"
+}

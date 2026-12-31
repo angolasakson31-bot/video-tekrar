@@ -3,7 +3,7 @@
 import sys,subprocess,shutil,time as Z,numpy as np
 from difflib import SequenceMatcher as SM
 from ortak import *; import varlik as V
-PY=sys.executable; ENG=[yol("engine",x) for x in("modeller.js","studyo.js","kamera.js","modeller2.js")]; SR=48000; ON=.12
+PY=sys.executable; ENG=[yol("engine",x) for x in("modeller.js","studyo.js","kamera.js","modeller2.js","modeller3.js")]; SR=48000; ON=.12
 kos=lambda *a,**k:subprocess.run([str(x) for x in a],check=True,**k)
 class Proje:
     def __init__(s,ad): s.ad=ad; s.d=proje(ad); s.y=lambda *a:os.path.join(s.d,*a); s.c=db()
@@ -60,7 +60,10 @@ def zamanla(P):
         for m in (s["narration"] if isinstance(s["narration"],list) else [s["narration"]]):
             if not m: continue
             y=librosa.load(P.y("audio","kayit",sec[m]),sr=SR)[0]; iv=librosa.effects.split(y,top_db=38,frame_length=2048,hop_length=256); a=max(0,iv[0][0]-int(.03*SR)); e=min(len(y),iv[-1][1]+int(.09*SR)); y=y[a:e]
-            tmp=P.y("audio","_a.wav"); sf.write(tmp,y,SR); kos("ffmpeg","-v","error","-y","-i",tmp,"-af",f"atempo={hiz}",tmp+"b.wav"); y=sf.read(tmp+"b.wav")[0]; os.remove(tmp); os.remove(tmp+"b.wav"); y=y/np.sqrt(np.mean(y[np.abs(y)>.01]**2))*.11; q=min(len(y),480); y[:q]*=np.linspace(0,1,q); y[-q:]*=np.linspace(1,0,q); d=len(y)/SR; par.append((t,y))
+            tmp=P.y("audio","_a.wav"); sf.write(tmp,y,SR); kos("ffmpeg","-v","error","-y","-i",tmp,"-af",f"atempo={hiz}",tmp+"b.wav"); y=sf.read(tmp+"b.wav")[0]; os.remove(tmp); os.remove(tmp+"b.wav"); y=y/np.sqrt(np.mean(y[np.abs(y)>.01]**2))*.11; q=min(len(y),480); y[:q]*=np.linspace(0,1,q); y[-q:]*=np.linspace(1,0,q); d=len(y)/SR; dv=s.get("dev_sesi"); w_=pu[sec[m]]["kelime"]
+            if dv:
+                i0=0 if dv is True else int(max(0,(next(q[1] for q in w_ if low(dv) in low(q[0]))-a/SR)/hiz-.05)*SR); k_=librosa.effects.pitch_shift(y[i0:],sr=SR,n_steps=-5); k_=k_+.35*np.concatenate([np.zeros(int(.09*SR)),k_])[:len(k_)]; z_=min(480,len(k_)); k_[:z_]*=np.linspace(0,1,z_); k_=k_/np.sqrt(np.mean(k_[np.abs(k_)>.01]**2))*.13; y=np.concatenate([y[:i0],k_])
+            par.append((t,y))
             w=pu[sec[m]]["kelime"]; B="".join(low(x) for x in m.split()); tc=[]
             for x in w: n=max(1,len(low(x[0]))); tc+=[(x[1]+(x[2]-x[1])*i/n,x[1]+(x[2]-x[1])*(i+1)/n) for i in range(n)]
             p=0; f=lambda x:t+min(d,max(0,(x-a/SR)/hiz))
@@ -72,6 +75,8 @@ def zamanla(P):
             c["faces"]=[dict(face=q["face"],t0=f(q.get("at",0))) for q in c.get("faces",[])]
             if isinstance(c.get("face"),list): [q.update(t0=f(q.get("at",0))) for q in c["face"]]
             if "go" in c: c["go"]=[f(x)/(son-bas) for x in c["go"]]
+            if "yukAt" in c: c["yukAt"]=[f(x) for x in c["yukAt"]]
+        for q in r.get("simsek",[])+r.get("pencereSon",[]): q["t0"]=f(q.get("at",0))
         for q in r["camera"].get("keys",[]): q["t0"]=f(q.get("at",0))
         for q in r["camera"].get("sars",[]): q["t0"]=f(q.get("at",0))
         r["camera"]["sure"]=round(son-bas,3)

@@ -1,0 +1,38 @@
+{
+ "id": "CHAR_010",
+ "ad": "Defne",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Defne",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#e2453c",
+   "alt": "#3a4a78",
+   "tip": "mont",
+   "detay": "#ffd45e",
+   "detay2": "#fff1d8",
+   "sac": "#2a1812",
+   "stil": "uzun",
+   "ten": "#eebf97",
+   "boy": 0.7,
+   "ayk": "#f2c230"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#e2453c",
+  "alt": "#3a4a78",
+  "tip": "mont",
+  "detay": "#ffd45e",
+  "detay2": "#fff1d8",
+  "sac": "#2a1812",
+  "stil": "uzun",
+  "ten": "#eebf97",
+  "boy": 0.7,
+  "ayk": "#f2c230"
+ }
+}

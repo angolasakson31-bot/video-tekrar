@@ -1,0 +1,17 @@
+{
+ "id": "PROP_014",
+ "ad": "Uzun Dev'in avucu",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Uzun Dev'in avucu",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller3.js)",
+ "uretim_tarifi": {
+  "builder": "devAvuc",
+  "params": {}
+ },
+ "builder": "devAvuc",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

@@ -1,0 +1,14 @@
+{
+ "id": "MUS_005",
+ "ad": "Bozuk müzik kutusu",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Bozuk müzik kutusu",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "MUS_005_KORKU"
+ },
+ "dosya": "assets/audio/MUS_005_KORKU.wav"
+}

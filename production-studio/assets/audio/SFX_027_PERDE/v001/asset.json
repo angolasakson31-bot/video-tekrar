@@ -1,0 +1,14 @@
+{
+ "id": "SFX_027",
+ "ad": "Perde çekilmesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Perde çekilmesi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_027_PERDE"
+ },
+ "dosya": "assets/audio/SFX_027_PERDE.wav"
+}

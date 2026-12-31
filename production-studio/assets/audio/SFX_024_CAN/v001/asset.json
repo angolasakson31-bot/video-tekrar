@@ -1,0 +1,14 @@
+{
+ "id": "SFX_024",
+ "ad": "Saat çanı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Saat çanı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_024_CAN"
+ },
+ "dosya": "assets/audio/SFX_024_CAN.wav"
+}

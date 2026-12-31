@@ -1,0 +1,14 @@
+{
+ "id": "SFX_020",
+ "ad": "Bardak şıngırtısı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Bardak şıngırtısı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_020_BARDAK"
+ },
+ "dosya": "assets/audio/SFX_020_BARDAK.wav"
+}

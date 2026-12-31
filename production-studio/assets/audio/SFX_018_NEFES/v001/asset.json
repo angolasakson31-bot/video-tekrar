@@ -1,0 +1,14 @@
+{
+ "id": "SFX_018",
+ "ad": "Devin nefesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Devin nefesi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_018_NEFES"
+ },
+ "dosya": "assets/audio/SFX_018_NEFES.wav"
+}

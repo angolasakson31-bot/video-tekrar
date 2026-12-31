@@ -1,0 +1,62 @@
+{
+ "id": "ANIM_039_CLOSE_CURTAIN",
+ "ad": "Perde çekme",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Perde çekme",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "anahtar kare (JSON)",
+ "dur": 0.9,
+ "keys": [
+  {
+   "t": 0,
+   "solK": [
+    -1.6,
+    0,
+    1
+   ],
+   "sagK": [
+    -1.6,
+    0,
+    -1
+   ]
+  },
+  {
+   "t": 0.6,
+   "solK": [
+    -1.7,
+    0,
+    -0.25
+   ],
+   "sagK": [
+    -1.7,
+    0,
+    0.25
+   ],
+   "govde": [
+    0.06,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 1,
+   "solK": [
+    -1.7,
+    0,
+    -0.3
+   ],
+   "sagK": [
+    -1.7,
+    0,
+    0.3
+   ],
+   "govde": [
+    0.04,
+    0,
+    0
+   ]
+  }
+ ]
+}

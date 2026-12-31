@@ -1,0 +1,14 @@
+{
+ "id": "SFX_026",
+ "ad": "Kalp atışı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kalp atışı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_026_KALP"
+ },
+ "dosya": "assets/audio/SFX_026_KALP.wav"
+}

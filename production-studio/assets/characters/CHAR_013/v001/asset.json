@@ -1,0 +1,38 @@
+{
+ "id": "CHAR_013",
+ "ad": "Yeşil bereli kız",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Yeşil bereli kız",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#58a86a",
+   "alt": "#6b4a7a",
+   "tip": "yelek",
+   "detay": "#3c7a4c",
+   "sac": "#a8622d",
+   "stil": "uzun",
+   "sapka": "bere",
+   "sapkaR": "#f0b93e",
+   "ten": "#f2c79c",
+   "boy": 0.72
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#58a86a",
+  "alt": "#6b4a7a",
+  "tip": "yelek",
+  "detay": "#3c7a4c",
+  "sac": "#a8622d",
+  "stil": "uzun",
+  "sapka": "bere",
+  "sapkaR": "#f0b93e",
+  "ten": "#f2c79c",
+  "boy": 0.72
+ }
+}

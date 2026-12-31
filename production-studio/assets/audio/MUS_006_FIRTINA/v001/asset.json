@@ -1,0 +1,14 @@
+{
+ "id": "MUS_006",
+ "ad": "Fırtına takibi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Fırtına takibi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "MUS_006_FIRTINA"
+ },
+ "dosya": "assets/audio/MUS_006_FIRTINA.wav"
+}

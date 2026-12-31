@@ -1,0 +1,21 @@
+{
+ "id": "ENV_003_ODA",
+ "ad": "Çocuk odası",
+ "kategori": "environments",
+ "surum": 1,
+ "aciklama": "Ev içi. Kamera -z tarafında durur, pencere arka duvarda (x 0, y 8.3, z 6.6). Dışarıdaki dev: pos [0,-22,16], rot 180.",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller3.js)",
+ "uretim_tarifi": {
+  "builder": "oda",
+  "params": {
+   "zemin": 2
+  }
+ },
+ "builder": "oda",
+ "params": {
+  "zemin": 2
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

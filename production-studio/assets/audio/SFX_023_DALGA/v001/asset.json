@@ -1,0 +1,14 @@
+{
+ "id": "SFX_023",
+ "ad": "Dev dalganın yıkılması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Dev dalganın yıkılması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_023_DALGA"
+ },
+ "dosya": "assets/audio/SFX_023_DALGA.wav"
+}

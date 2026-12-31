@@ -1,0 +1,27 @@
+{
+ "id": "PROP_023",
+ "ad": "Su sıçraması",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Su sıçraması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller3.js)",
+ "uretim_tarifi": {
+  "builder": "toz",
+  "params": {
+   "n": 90,
+   "renk": "#d6efff",
+   "hiz": 15,
+   "omur": 2
+  }
+ },
+ "builder": "toz",
+ "params": {
+  "n": 90,
+  "renk": "#d6efff",
+  "hiz": 15,
+  "omur": 2
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

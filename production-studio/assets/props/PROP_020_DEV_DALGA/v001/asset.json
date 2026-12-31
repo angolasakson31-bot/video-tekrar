@@ -1,0 +1,17 @@
+{
+ "id": "PROP_020",
+ "ad": "Dev dalga",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Dev dalga",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller3.js)",
+ "uretim_tarifi": {
+  "builder": "devDalga",
+  "params": {}
+ },
+ "builder": "devDalga",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

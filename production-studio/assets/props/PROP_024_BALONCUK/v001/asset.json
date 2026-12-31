@@ -1,0 +1,27 @@
+{
+ "id": "PROP_024",
+ "ad": "Küçük su damlası",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Küçük su damlası",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller3.js)",
+ "uretim_tarifi": {
+  "builder": "toz",
+  "params": {
+   "n": 30,
+   "renk": "#d6efff",
+   "hiz": 6,
+   "omur": 1.3
+  }
+ },
+ "builder": "toz",
+ "params": {
+  "n": 30,
+  "renk": "#d6efff",
+  "hiz": 6,
+  "omur": 1.3
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

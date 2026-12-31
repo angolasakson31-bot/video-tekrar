@@ -1,0 +1,21 @@
+{
+ "id": "PROP_016",
+ "ad": "Yeşil perde",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Yeşil perde",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller3.js)",
+ "uretim_tarifi": {
+  "builder": "perde",
+  "params": {
+   "renk": "#4a8f6a"
+  }
+ },
+ "builder": "perde",
+ "params": {
+  "renk": "#4a8f6a"
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

@@ -1,0 +1,40 @@
+{
+ "id": "CHAR_011",
+ "ad": "Can",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Can",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#3f6fa8",
+   "alt": "#2b3550",
+   "tip": "mont",
+   "detay": "#9cc3e6",
+   "detay2": "#dbe8f2",
+   "sac": "#4a2c1c",
+   "stil": "dagin",
+   "ten": "#e6cbb4",
+   "boy": 0.74,
+   "ayk": "#5a3a28",
+   "atki": "#b8322f"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#3f6fa8",
+  "alt": "#2b3550",
+  "tip": "mont",
+  "detay": "#9cc3e6",
+  "detay2": "#dbe8f2",
+  "sac": "#4a2c1c",
+  "stil": "dagin",
+  "ten": "#e6cbb4",
+  "boy": 0.74,
+  "ayk": "#5a3a28",
+  "atki": "#b8322f"
+ }
+}

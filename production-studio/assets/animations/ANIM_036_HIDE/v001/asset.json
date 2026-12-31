@@ -1,0 +1,84 @@
+{
+ "id": "ANIM_036_HIDE",
+ "ad": "Çömelip saklanma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Çömelip saklanma",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "anahtar kare (JSON)",
+ "dur": 0.5,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 0.3,
+   "solK": [
+    -2.7,
+    0,
+    -0.35
+   ],
+   "sagK": [
+    -2.7,
+    0,
+    0.35
+   ],
+   "govde": [
+    0.5,
+    0,
+    0
+   ],
+   "bas": [
+    0.35,
+    0,
+    0
+   ],
+   "y": -0.55,
+   "solB": [
+    -1,
+    0,
+    0
+   ],
+   "sagB": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 1,
+   "solK": [
+    -2.8,
+    0,
+    -0.35
+   ],
+   "sagK": [
+    -2.8,
+    0,
+    0.35
+   ],
+   "govde": [
+    0.55,
+    0,
+    0
+   ],
+   "bas": [
+    0.4,
+    0,
+    0
+   ],
+   "y": -0.6,
+   "solB": [
+    -1.05,
+    0,
+    0
+   ],
+   "sagB": [
+    -1.05,
+    0,
+    0
+   ]
+  }
+ ]
+}

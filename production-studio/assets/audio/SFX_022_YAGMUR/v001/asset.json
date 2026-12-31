@@ -1,0 +1,14 @@
+{
+ "id": "SFX_022",
+ "ad": "Yağmur",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Yağmur",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_022_YAGMUR"
+ },
+ "dosya": "assets/audio/SFX_022_YAGMUR.wav"
+}

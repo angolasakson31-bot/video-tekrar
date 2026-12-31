@@ -1,0 +1,14 @@
+{
+ "id": "SFX_021",
+ "ad": "Gök gürültüsü",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Gök gürültüsü",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_021_GOK"
+ },
+ "dosya": "assets/audio/SFX_021_GOK.wav"
+}

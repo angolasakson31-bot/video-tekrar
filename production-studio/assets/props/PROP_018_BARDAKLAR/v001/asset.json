@@ -1,0 +1,17 @@
+{
+ "id": "PROP_018",
+ "ad": "Bardaklar",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Bardaklar",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller3.js)",
+ "uretim_tarifi": {
+  "builder": "bardaklar",
+  "params": {}
+ },
+ "builder": "bardaklar",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

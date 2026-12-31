@@ -1,0 +1,37 @@
+{
+ "id": "ENV_005_ODA_BOS",
+ "ad": "Defne'nin odası (yatak boş)",
+ "kategori": "environments",
+ "surum": 1,
+ "aciklama": "Ev içi. Kamera -z tarafında durur, pencere arka duvarda (x 0, y 8.3, z 6.6). Dışarıdaki dev: pos [0,-22,16], rot 180.",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller3.js)",
+ "uretim_tarifi": {
+  "builder": "oda",
+  "params": {
+   "zemin": 2,
+   "duvar": [
+    "#8a5f88",
+    "#9b7099"
+   ],
+   "yorgan": "#e08aa8",
+   "hali": "#f0d9a0",
+   "bos": 1,
+   "yatakX": -1.2
+  }
+ },
+ "builder": "oda",
+ "params": {
+  "zemin": 2,
+  "duvar": [
+   "#8a5f88",
+   "#9b7099"
+  ],
+  "yorgan": "#e08aa8",
+  "hali": "#f0d9a0",
+  "bos": 1,
+  "yatakX": -1.2
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

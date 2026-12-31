@@ -1,0 +1,49 @@
+{
+ "id": "ANIM_038_HOLD_FRONT",
+ "ad": "Önünde bir şey tutma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Önünde bir şey tutma",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "anahtar kare (JSON)",
+ "dur": 2,
+ "keys": [
+  {
+   "t": 0,
+   "solK": [
+    -1.15,
+    0,
+    -0.5
+   ],
+   "sagK": [
+    -1.15,
+    0,
+    0.5
+   ],
+   "bas": [
+    0.12,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 1,
+   "solK": [
+    -1.2,
+    0,
+    -0.5
+   ],
+   "sagK": [
+    -1.2,
+    0,
+    0.5
+   ],
+   "bas": [
+    0.05,
+    0,
+    0
+   ]
+  }
+ ]
+}

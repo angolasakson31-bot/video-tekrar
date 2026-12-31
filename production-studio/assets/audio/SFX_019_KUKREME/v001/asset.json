@@ -1,0 +1,14 @@
+{
+ "id": "SFX_019",
+ "ad": "Dev kükremesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Dev kükremesi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_019_KUKREME"
+ },
+ "dosya": "assets/audio/SFX_019_KUKREME.wav"
+}

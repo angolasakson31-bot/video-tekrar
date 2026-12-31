@@ -1,0 +1,10 @@
+{
+ "baslik": "Uzun Dev",
+ "kaynak_gerekli": false,
+ "ozgun": true,
+ "fikir": "Her gece dokuzda pencerelere bakan dev ve perdeyi açmama kuralı",
+ "yapi": ["tuhaf kural", "söylentiler ve korku", "kuralın bozulması", "dönüş: dev çocukları sayıyor", "tehlike: kayıp çocuk ve fırtına", "devin fedakârlığı", "sırrın açıklanması", "mutlu düzen", "ürpertici yeni soru"],
+ "karakterler": ["CHAR_001 Ege", "CHAR_002 Anneanne", "CHAR_010 Defne", "CHAR_011 Can", "PROP_013 Uzun Dev"],
+ "mekan": "ENV_002_PLAZA, ENV_003_ODA, ENV_004_ODA_SARI, ENV_005_ODA_BOS",
+ "sonuc": "Dev kaybolan oğlundan sonra çocukları koruyormuş; son gece on dört saydı, çünkü Can geri döndü."
+}

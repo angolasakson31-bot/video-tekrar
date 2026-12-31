@@ -1,0 +1,14 @@
+{
+ "id": "SFX_028",
+ "ad": "Gerilim çığlığı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Gerilim çığlığı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket3.py)",
+ "tarif": {
+  "islev": "SFX_028_CIZIK"
+ },
+ "dosya": "assets/audio/SFX_028_CIZIK.wav"
+}
