@@ -213,12 +213,15 @@
     "golge": 44,
     "dof": 0.1
    },
-   "transition": "cut"
+   "transition": "cut",
+   "niyet": {
+    "KAM_KADRAJ": "Kalabalık, tek özne yok"
+   }
   },
   {
    "id": "SCENE_002",
    "purpose": "Işıklar tek tek söner",
-   "narration": "Işıklar söner.",
+   "narration": "Bütün ışıklar söner.",
    "location": "ENV_002_PLAZA",
    "atmosphere": "gece",
    "characters": [],
@@ -432,7 +435,10 @@
     "dof": 0.4
    },
    "transition": "cut",
-   "hold": 0.1
+   "hold": 0.1,
+   "niyet": {
+    "GOR_NESNE": "Fener yalnızca ışık kaynağı, kadraj dışında"
+   }
   },
   {
    "id": "SCENE_004",
@@ -554,7 +560,7 @@
   {
    "id": "SCENE_005",
    "purpose": "Devin çizmesi: yalnızca ayak",
-   "narration": "Önce yer titrer.",
+   "narration": "Önce yerler titrer.",
    "location": "ENV_002_PLAZA",
    "atmosphere": "korku",
    "characters": [],
@@ -839,7 +845,10 @@
      "gain": 0.55
     }
    ],
-   "step": 0
+   "step": 0,
+   "niyet": {
+    "GOR_NESNE": "Fener yalnızca ışık kaynağı, kadraj dışında"
+   }
   },
   {
    "id": "SCENE_007",
@@ -1128,7 +1137,10 @@
      "gain": 0.18
     }
    ],
-   "hold": 0.35
+   "hold": 0.35,
+   "niyet": {
+    "KAM_KADRAJ": "Çizmeden yüze tırmanış, yüz sonda açılır"
+   }
   },
   {
    "id": "SCENE_009",
@@ -1362,9 +1374,9 @@
      {
       "at": 0,
       "pos": [
-       24,
-       12,
-       -16
+       22,
+       14,
+       -20
       ],
       "look": [
        15,
@@ -1377,9 +1389,9 @@
      {
       "at": 1,
       "pos": [
-       25,
-       11,
-       -11
+       22,
+       15,
+       -15
       ],
       "look": [
        17,
@@ -1522,7 +1534,10 @@
      "until_end": true
     }
    ],
-   "hold": 0.1
+   "hold": 0.1,
+   "niyet": {
+    "KAM_ENGEL": "Sırttan"
+   }
   },
   {
    "id": "SCENE_012",
@@ -1888,7 +1903,10 @@
     }
    },
    "transition": "cut",
-   "hold": 0.25
+   "hold": 0.25,
+   "niyet": {
+    "GOR_NESNE": "Fener yalnızca ışık kaynağı, kadraj dışında"
+   }
   },
   {
    "id": "SCENE_015",
@@ -2019,7 +2037,10 @@
      "gain": 0.5
     }
    ],
-   "hold": 0.1
+   "hold": 0.1,
+   "niyet": {
+    "GOR_NESNE": "Fener yalnızca ışık kaynağı, kadraj dışında"
+   }
   },
   {
    "id": "SCENE_016",
@@ -2119,7 +2140,10 @@
     "subject": "CHAR_001",
     "dof": 0.6
    },
-   "transition": "cut"
+   "transition": "cut",
+   "niyet": {
+    "GOR_NESNE": "Fener yalnızca ışık kaynağı, kadraj dışında"
+   }
   },
   {
    "id": "SCENE_017",
@@ -2248,7 +2272,10 @@
      "sure": 0.16
     }
    },
-   "transition": "cut"
+   "transition": "cut",
+   "niyet": {
+    "GOR_NESNE": "Fener yalnızca ışık kaynağı, kadraj dışında"
+   }
   },
   {
    "id": "SCENE_018",
@@ -2388,7 +2415,10 @@
      "sure": 0.18
     }
    },
-   "transition": "cut"
+   "transition": "cut",
+   "niyet": {
+    "GOR_NESNE": "Fener yalnızca ışık kaynağı, kadraj dışında"
+   }
   },
   {
    "id": "SCENE_019",
@@ -2572,24 +2602,7 @@
      "titre": 0.02
     }
    ],
-   "props": [
-    {
-     "id": "PROP_015",
-     "pos": [
-      0,
-      0,
-      0
-     ],
-     "rot": [
-      0,
-      0,
-      0
-     ],
-     "p": {
-      "ac": 0
-     }
-    }
-   ],
+   "props": [],
    "camera": {
     "shot": "MS",
     "angle": "eye",
@@ -2635,7 +2648,7 @@
   {
    "id": "SCENE_021",
    "purpose": "Kırılma gecesi",
-   "narration": "Ta ki o geceye kadar.",
+   "narration": "Ama bir gece, her şey değişti.",
    "location": "ENV_002_PLAZA",
    "atmosphere": "firtina",
    "characters": [],
@@ -2726,9 +2739,9 @@
      {
       "at": 0,
       "pos": [
-       -12,
-       5,
-       -22
+       -5,
+       5.5,
+       -25.5
       ],
       "look": [
        -8,
@@ -2741,9 +2754,9 @@
      {
       "at": 1,
       "pos": [
-       -5,
-       6.5,
-       -24
+       0,
+       7,
+       -26
       ],
       "look": [
        4,
@@ -2788,7 +2801,7 @@
   {
    "id": "SCENE_023",
    "purpose": "Saat dokuz",
-   "narration": "Saat dokuz oldu.",
+   "narration": "Saat tam dokuz oldu.",
    "location": "ENV_003_ODA",
    "atmosphere": "oda_gece",
    "characters": [],
@@ -2807,22 +2820,6 @@
      ],
      "p": {
       "dk": 60
-     }
-    },
-    {
-     "id": "PROP_015",
-     "pos": [
-      0,
-      0,
-      0
-     ],
-     "rot": [
-      0,
-      0,
-      0
-     ],
-     "p": {
-      "ac": 0
      }
     }
    ],
@@ -2930,24 +2927,7 @@
      ]
     }
    ],
-   "props": [
-    {
-     "id": "PROP_015",
-     "pos": [
-      0,
-      0,
-      0
-     ],
-     "rot": [
-      0,
-      0,
-      0
-     ],
-     "p": {
-      "ac": 0
-     }
-    }
-   ],
+   "props": [],
    "camera": {
     "shot": "MCU",
     "angle": "eye",
@@ -3438,7 +3418,11 @@
       "roll": 0
      }
     ],
-    "subject": "CHAR_001",
+    "point": [
+     -0.4,
+     7.4,
+     5.8
+    ],
     "dof": 0.12,
     "sars": [
      {
@@ -3467,7 +3451,10 @@
      "until_end": true
     }
    ],
-   "hold": 0.35
+   "hold": 0.35,
+   "niyet": {
+    "KAM_KADRAJ": "Gölge ve arkadan görünüş"
+   }
   },
   {
    "id": "SCENE_028",
@@ -3594,7 +3581,10 @@
      "until_end": true
     }
    ],
-   "hold": 0.45
+   "hold": 0.45,
+   "niyet": {
+    "KAM_KADRAJ": "Özne perdedeki gölge"
+   }
   },
   {
    "id": "SCENE_029",
@@ -3684,7 +3674,11 @@
       "roll": 0
      }
     ],
-    "subject": "CHAR_001",
+    "point": [
+     -0.4,
+     6.7,
+     4.8
+    ],
     "dof": 0.4
    },
    "transition": "cut",
@@ -3696,7 +3690,10 @@
      "until_end": true
     }
    ],
-   "hold": 0.2
+   "hold": 0.2,
+   "niyet": {
+    "KAM_KADRAJ": "Arkadan görünüş, özne perde"
+   }
   },
   {
    "id": "SCENE_030",
@@ -3846,7 +3843,10 @@
      "until_end": true
     }
    ],
-   "hold": 0.2
+   "hold": 0.2,
+   "niyet": {
+    "KAM_KADRAJ": "Özne aralıktaki göz"
+   }
   },
   {
    "id": "SCENE_031",
@@ -3946,7 +3946,10 @@
      "gain": 0.35
     }
    ],
-   "hold": 0.2
+   "hold": 0.2,
+   "niyet": {
+    "GOR_NESNE": "Fener yalnızca ışık kaynağı, kadraj dışında"
+   }
   },
   {
    "id": "SCENE_032",
@@ -4020,22 +4023,6 @@
        }
       }
      ]
-    },
-    {
-     "id": "PROP_015",
-     "pos": [
-      0,
-      0,
-      0
-     ],
-     "rot": [
-      0,
-      0,
-      0
-     ],
-     "p": {
-      "ac": 0.95
-     }
     }
    ],
    "camera": {
@@ -4212,7 +4199,11 @@
       "roll": 0
      }
     ],
-    "subject": "CHAR_001",
+    "point": [
+     0,
+     7.8,
+     8
+    ],
     "dof": 0.12
    },
    "transition": "cut",
@@ -4233,7 +4224,10 @@
      "gain": 0.5
     }
    ],
-   "hold": 0.3
+   "hold": 0.3,
+   "niyet": {
+    "KAM_KADRAJ": "Omuz üstünden çekim"
+   }
   },
   {
    "id": "SCENE_034",
@@ -4309,22 +4303,6 @@
        }
       }
      ]
-    },
-    {
-     "id": "PROP_015",
-     "pos": [
-      0,
-      0,
-      0
-     ],
-     "rot": [
-      0,
-      0,
-      0
-     ],
-     "p": {
-      "ac": 1
-     }
     }
    ],
    "camera": {
@@ -4383,7 +4361,7 @@
   {
    "id": "SCENE_035",
    "purpose": "On bir",
-   "narration": "Ve fısıldadı: On bir.",
+   "narration": "Sonra fısıldadı: On bir.",
    "location": "ENV_003_ODA",
    "atmosphere": "oda_gece",
    "characters": [],
@@ -4462,22 +4440,6 @@
        }
       }
      ]
-    },
-    {
-     "id": "PROP_015",
-     "pos": [
-      0,
-      0,
-      0
-     ],
-     "rot": [
-      0,
-      0,
-      0
-     ],
-     "p": {
-      "ac": 1
-     }
     }
    ],
    "camera": {
@@ -4706,7 +4668,7 @@
   {
    "id": "SCENE_037",
    "purpose": "On iki",
-   "narration": "On iki.",
+   "narration": "Burada, on iki.",
    "location": "ENV_004_ODA_SARI",
    "atmosphere": "oda_gece",
    "characters": [
@@ -4860,7 +4822,11 @@
       "roll": 0
      }
     ],
-    "subject": "CHAR_013",
+    "point": [
+     -0.2,
+     7.2,
+     8
+    ],
     "dof": 0.12,
     "giris": {
      "tip": "savur",
@@ -4870,7 +4836,10 @@
    },
    "transition": "cut",
    "dev_sesi": true,
-   "hold": 0.45
+   "hold": 0.45,
+   "niyet": {
+    "KAM_KADRAJ": "Omuz üstünden çekim"
+   }
   },
   {
    "id": "SCENE_038",
@@ -4967,7 +4936,7 @@
   {
    "id": "SCENE_039",
    "purpose": "Yanlış anlaşılma",
-   "narration": "Dev bizi yemiyordu.",
+   "narration": "Dev bizi yemek istemiyordu.",
    "location": "ENV_002_PLAZA",
    "atmosphere": "gece",
    "characters": [],
@@ -5329,28 +5298,6 @@
    "characters": [],
    "props": [
     {
-     "id": "PROP_013",
-     "pos": [
-      0.8,
-      -18.4,
-      16.4
-     ],
-     "rot": [
-      0,
-      180,
-      0
-     ],
-     "scale": 1,
-     "p": {
-      "goz": 1,
-      "bebek": 1.3,
-      "par": 1.1,
-      "kas": -0.2,
-      "gul": -0.3,
-      "egil": 0
-     }
-    },
-    {
      "id": "PROP_017",
      "pos": [
       0,
@@ -5488,22 +5435,6 @@
        }
       }
      ]
-    },
-    {
-     "id": "PROP_017",
-     "pos": [
-      0,
-      0,
-      0
-     ],
-     "rot": [
-      0,
-      0,
-      0
-     ],
-     "p": {
-      "ac": 1
-     }
     }
    ],
    "camera": {
@@ -6130,7 +6061,10 @@
      "gain": 0.22,
      "until_end": true
     }
-   ]
+   ],
+   "niyet": {
+    "KAM_KADRAJ": "Kaçışan kalabalık"
+   }
   },
   {
    "id": "SCENE_048",
@@ -6511,7 +6445,7 @@
       "roll": -2
      }
     ],
-    "subject": "PROP_019",
+    "subject": "CHAR_010",
     "golge": 40,
     "dof": 0.04
    },
@@ -7196,7 +7130,7 @@
   {
    "id": "SCENE_055",
    "purpose": "Sessizlik",
-   "narration": "Her yer sustu.",
+   "narration": "Sonra her şey sustu.",
    "location": "ENV_002_PLAZA",
    "atmosphere": "gece",
    "characters": [
@@ -7537,7 +7471,10 @@
      "gain": 0.4
     }
    ],
-   "hold": 0.3
+   "hold": 0.3,
+   "niyet": {
+    "KAM_KADRAJ": "El sudan kadraja girer"
+   }
   },
   {
    "id": "SCENE_058",
@@ -7833,7 +7770,10 @@
     "dof": 0.08
    },
    "transition": "cut",
-   "hold": 0.25
+   "hold": 0.25,
+   "niyet": {
+    "KAM_ENGEL": "Sarılma"
+   }
   },
   {
    "id": "SCENE_060",
@@ -8268,7 +8208,11 @@
      "gain": 0.3
     }
    ],
-   "hold": 0.4
+   "hold": 0.4,
+   "niyet": {
+    "KAM_KADRAJ": "Özne fotoğraf",
+    "KAM_ENGEL": "Özne fotoğraf"
+   }
   },
   {
    "id": "SCENE_063",
@@ -8802,11 +8746,18 @@
       "roll": 0
      }
     ],
-    "subject": "CHAR_012",
+    "point": [
+     -2,
+     7,
+     6
+    ],
     "dof": 0.1
    },
    "transition": "cut",
-   "hold": 0.4
+   "hold": 0.4,
+   "niyet": {
+    "KAM_KADRAJ": "Özne penceredeki dev"
+   }
   },
   {
    "id": "SCENE_068",
@@ -9112,7 +9063,10 @@
      "gain": 0.5
     }
    ],
-   "hold": 0.2
+   "hold": 0.2,
+   "niyet": {
+    "GOR_NESNE": "Fener yalnızca ışık kaynağı, kadraj dışında"
+   }
   },
   {
    "id": "SCENE_070",
@@ -9320,7 +9274,10 @@
     "dof": 0.05
    },
    "transition": "cut",
-   "hold": 0.15
+   "hold": 0.15,
+   "niyet": {
+    "KAM_KADRAJ": "Dev ve çocuklar birlikte"
+   }
   },
   {
    "id": "SCENE_071",
@@ -9958,7 +9915,10 @@
     }
    },
    "transition": "cut",
-   "hold": 0.25
+   "hold": 0.25,
+   "niyet": {
+    "KAM_KADRAJ": "Kamera çocukların önünden kayar"
+   }
   },
   {
    "id": "SCENE_075",
@@ -10093,7 +10053,10 @@
      "at": 0.55,
      "gain": 0.4
     }
-   ]
+   ],
+   "niyet": {
+    "GOR_NESNE": "Kısa su damlası"
+   }
   }
  ]
 }
