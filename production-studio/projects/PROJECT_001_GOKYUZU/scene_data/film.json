@@ -1,0 +1,2146 @@
+{
+ "fps": 30,
+ "sure": 17.5,
+ "sahneler": [
+  {
+   "id": "SCENE_001",
+   "purpose": "Kuralı ve dünyayı tanıt",
+   "narration": "Bu kasabada gökyüzüne bakmak yasak.",
+   "location": "ENV_001_HARBOR_TOWN",
+   "atmosphere": "gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      4,
+      9
+     ],
+     "end": [
+      -1.5,
+      9
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_001_WALK",
+       "t0": 0.0,
+       "t1": 2.6,
+       "tut": false
+      },
+      {
+       "anim": "ANIM_014_LOOK_DOWN",
+       "hold": true,
+       "t0": 0.0,
+       "t1": 2.6,
+       "tut": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "uzgun",
+       "t0": 0.0
+      }
+     ]
+    },
+    {
+     "id": "CHAR_002",
+     "start": [
+      8.5,
+      12
+     ],
+     "end": [
+      3.5,
+      12
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_001_WALK",
+       "t0": 0.0,
+       "t1": 2.6,
+       "tut": false
+      },
+      {
+       "anim": "ANIM_014_LOOK_DOWN",
+       "hold": true,
+       "t0": 0.0,
+       "t1": 2.6,
+       "tut": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "uzgun",
+       "t0": 0.0
+      }
+     ]
+    },
+    {
+     "id": "CHAR_004",
+     "start": [
+      2.5,
+      13.5
+     ],
+     "end": [
+      -3,
+      13.5
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_001_WALK",
+       "t0": 0.0,
+       "t1": 2.6,
+       "tut": false
+      },
+      {
+       "anim": "ANIM_014_LOOK_DOWN",
+       "hold": true,
+       "t0": 0.0,
+       "t1": 2.6,
+       "tut": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "uzgun",
+       "t0": 0.0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "high",
+    "move": "crane_down",
+    "azimuth": -70
+   },
+   "transition": "cut",
+   "bas": 0,
+   "bit": 2.6,
+   "k0": 0,
+   "k1": 78,
+   "kelimeler": [
+    [
+     "Bu",
+     0.12,
+     0.287
+    ],
+    [
+     "kasabada",
+     0.287,
+     0.839
+    ],
+    [
+     "gökyüzüne",
+     0.839,
+     1.449
+    ],
+    [
+     "bakmak",
+     1.449,
+     1.849
+    ],
+    [
+     "yasak.",
+     1.849,
+     2.287
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "SFX_001",
+     "t0": 0.935,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 1.87,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 1.1,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 2.201,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 1.087,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 2.175,
+     "gain": 0.16,
+     "oto": true
+    }
+   ]
+  },
+  {
+   "id": "SCENE_002",
+   "purpose": "Kuralın gündelik hâli",
+   "narration": "Burada herkes yere bakarak yürür.",
+   "location": "ENV_001_HARBOR_TOWN",
+   "atmosphere": "gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      3.6,
+      10.5
+     ],
+     "end": [
+      -1.9,
+      10.5
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_001_WALK",
+       "t0": 0.0,
+       "t1": 2.2,
+       "tut": false
+      },
+      {
+       "anim": "ANIM_014_LOOK_DOWN",
+       "hold": true,
+       "t0": 0.0,
+       "t1": 2.2,
+       "tut": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "uzgun",
+       "t0": 0.0
+      }
+     ]
+    },
+    {
+     "id": "CHAR_005",
+     "start": [
+      8.6,
+      13.8
+     ],
+     "end": [
+      3.6,
+      13.8
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_001_WALK",
+       "t0": 0.0,
+       "t1": 2.2,
+       "tut": false
+      },
+      {
+       "anim": "ANIM_014_LOOK_DOWN",
+       "hold": true,
+       "t0": 0.0,
+       "t1": 2.2,
+       "tut": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "uzgun",
+       "t0": 0.0
+      }
+     ]
+    },
+    {
+     "id": "CHAR_003",
+     "start": [
+      0.8,
+      14
+     ],
+     "end": [
+      -4.2,
+      14
+     ],
+     "actions": [
+      {
+       "anim": "ANIM_001_WALK",
+       "t0": 0.0,
+       "t1": 2.2,
+       "tut": false
+      },
+      {
+       "anim": "ANIM_014_LOOK_DOWN",
+       "hold": true,
+       "t0": 0.0,
+       "t1": 2.2,
+       "tut": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "uzgun",
+       "t0": 0.0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "MWS",
+    "angle": "side",
+    "move": "track",
+    "azimuth": -60
+   },
+   "transition": "cut",
+   "bas": 2.6,
+   "bit": 4.8,
+   "k0": 78,
+   "k1": 144,
+   "kelimeler": [
+    [
+     "Burada",
+     2.592,
+     2.935
+    ],
+    [
+     "herkes",
+     2.935,
+     3.392
+    ],
+    [
+     "yere",
+     3.392,
+     3.621
+    ],
+    [
+     "bakarak",
+     3.621,
+     4.072
+    ],
+    [
+     "yürür.",
+     4.072,
+     4.459
+    ]
+   ],
+   "sfx": [
+    {
+     "id": "SFX_001",
+     "t0": 3.391,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 4.182,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 3.612,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 4.624,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 3.612,
+     "gain": 0.16,
+     "oto": true
+    },
+    {
+     "id": "SFX_001",
+     "t0": 4.624,
+     "gain": 0.16,
+     "oto": true
+    }
+   ]
+  },
+  {
+   "id": "SCENE_003",
+   "purpose": "Merak",
+   "narration": "Nedenini sordum, kimse söylemedi.",
+   "location": "ENV_001_HARBOR_TOWN",
+   "atmosphere": "gunduz",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      -2,
+      9
+     ],
+     "face": 180,
+     "talk": true,
+     "actions": [
+      {
+       "anim": "ANIM_011_TALK",
+       "until": "@kimse",
+       "t0": 0.0,
+       "t1": 1.184,
+       "tut": false
+      },
+      {
+       "anim": "ANIM_016_SHRUG",
+       "at": "@kimse",
+       "t0": 1.184,
+       "t1": 2.733,
+       "tut": false
+      }
+     ],
+     "faces": [
+      {
+       "face": "normal",
+       "t0": 0.0
+      },
+      {
+       "face": "uzgun",
+       "t0": 1.184
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "MS",
+    "move": "push_in",
+    "azimuth": 12
+   },
+   "transition": "cut",
+   "bas": 4.8,
+   "bit": 7.533333333333333,
+   "k0": 144,
+   "k1": 226,
+   "kelimeler": [
+    [
+     "Nedenini",
+     4.803,
+     5.279
+    ],
+    [
+     "sordum,",
+     5.279,
+     5.755
+    ],
+    [
+     "kimse",
+     5.984,
+     6.555
+    ],
+    [
+     "söylemedi.",
+     6.555,
+     7.146
+    ]
+   ]
+  },
+  {
+   "id": "SCENE_004",
+   "purpose": "Gerilim: ses",
+   "narration": "Ama dün gece, yukarıdan bir ses geldi.",
+   "hold": 0.3,
+   "location": "ENV_001_HARBOR_TOWN",
+   "atmosphere": "gece",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      0,
+      8
+     ],
+     "face": 180,
+     "actions": [
+      {
+       "anim": "ANIM_006_LOOK_AROUND",
+       "at": "@yukarıdan",
+       "t0": 0.716,
+       "t1": 2.933,
+       "tut": false
+      }
+     ],
+     "faces": [
+      {
+       "face": "uzgun",
+       "t0": 0.0
+      },
+      {
+       "face": "korku",
+       "t0": 0.716
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX_006",
+     "at": "@yukarıdan-0.2",
+     "gain": 0.7,
+     "t0": 8.049
+    }
+   ],
+   "camera": {
+    "shot": "FS",
+    "move": "orbit"
+   },
+   "transition": "cut",
+   "bas": 7.533333333333333,
+   "bit": 10.466666666666667,
+   "k0": 226,
+   "k1": 314,
+   "kelimeler": [
+    [
+     "Ama",
+     7.524,
+     7.715
+    ],
+    [
+     "dün",
+     7.715,
+     8.02
+    ],
+    [
+     "gece,",
+     8.02,
+     8.249
+    ],
+    [
+     "yukarıdan",
+     8.249,
+     8.934
+    ],
+    [
+     "bir",
+     8.934,
+     9.182
+    ],
+    [
+     "ses",
+     9.182,
+     9.449
+    ],
+    [
+     "geldi.",
+     9.449,
+     9.792
+    ]
+   ]
+  },
+  {
+   "id": "SCENE_005",
+   "purpose": "Yasağın bozulması",
+   "narration": [
+    "Dayanamadım.",
+    "Kafamı kaldırdım."
+   ],
+   "hold": 0.25,
+   "location": "ENV_001_HARBOR_TOWN",
+   "atmosphere": "gece",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      0,
+      8
+     ],
+     "face": 180,
+     "actions": [
+      {
+       "anim": "ANIM_014_LOOK_DOWN",
+       "until": "@kafamı",
+       "t0": 0.0,
+       "t1": 1.165,
+       "tut": false
+      },
+      {
+       "anim": "ANIM_015_LOOK_UP",
+       "at": "@kafamı",
+       "hold": true,
+       "t0": 1.165,
+       "t1": 2.8,
+       "tut": true
+      }
+     ],
+     "faces": [
+      {
+       "face": "uzgun",
+       "t0": 0.0
+      },
+      {
+       "face": "hayran",
+       "t0": 1.55
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX_005",
+     "at": "@kaldırdım",
+     "gain": 0.45,
+     "t0": 12.017
+    }
+   ],
+   "camera": {
+    "shot": "MCU",
+    "move": "push_in",
+    "azimuth": -14
+   },
+   "transition": "cut",
+   "bas": 10.466666666666667,
+   "bit": 13.266666666666667,
+   "k0": 314,
+   "k1": 398,
+   "kelimeler": [
+    [
+     "Dayanamadım.",
+     10.465,
+     11.227
+    ],
+    [
+     "Kafamı",
+     11.632,
+     12.017
+    ],
+    [
+     "kaldırdım.",
+     12.017,
+     12.722
+    ]
+   ]
+  },
+  {
+   "id": "SCENE_006",
+   "purpose": "Ters köşe ve merak",
+   "narration": "Yukarıdan biri, bana el sallıyordu.",
+   "location": "ENV_001_HARBOR_TOWN",
+   "atmosphere": "gece",
+   "characters": [
+    {
+     "id": "CHAR_001",
+     "start": [
+      -1.2,
+      -5
+     ],
+     "face": 180,
+     "actions": [
+      {
+       "anim": "ANIM_015_LOOK_UP",
+       "hold": true,
+       "at": -0.6,
+       "t0": -2.54,
+       "t1": 4.233,
+       "tut": true
+      },
+      {
+       "anim": "ANIM_017_WAVE",
+       "at": "@sallıyordu",
+       "hold": true,
+       "t0": 1.728,
+       "t1": 4.233,
+       "tut": true
+      }
+     ],
+     "faces": []
+    }
+   ],
+   "props": [
+    {
+     "id": "PROP_002_GIANT_HAND",
+     "pos": [
+      9,
+      41,
+      -61
+     ],
+     "rot": [
+      -85,
+      0,
+      0
+     ],
+     "scale": 2.5,
+     "sway": [
+      5.5,
+      0.26
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX_006",
+     "at": 0.05,
+     "gain": 0.6,
+     "t0": 13.479
+    },
+    {
+     "id": "SFX_009",
+     "at": "@sallıyordu",
+     "gain": 0.35,
+     "t0": 14.995
+    }
+   ],
+   "camera": {
+    "shot": "WS",
+    "angle": "low",
+    "move": "pull_back",
+    "azimuth": 180,
+    "elevation": -9,
+    "fov": 62,
+    "guc": 0.55,
+    "headroom": -0.24,
+    "height": 11
+   },
+   "transition": "cut",
+   "light": [
+    0.45,
+    0.55,
+    0.9
+   ],
+   "bas": 13.266666666666667,
+   "bit": 17.5,
+   "k0": 398,
+   "k1": 525,
+   "kelimeler": [
+    [
+     "Yukarıdan",
+     13.276,
+     13.871
+    ],
+    [
+     "biri,",
+     13.871,
+     14.176
+    ],
+    [
+     "bana",
+     14.176,
+     14.709
+    ],
+    [
+     "el",
+     14.709,
+     14.995
+    ],
+    [
+     "sallıyordu.",
+     14.995,
+     15.604
+    ]
+   ]
+  }
+ ],
+ "varlik": {
+  "CHAR_003": {
+   "id": "CHAR_003",
+   "ad": "Aşçı",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Beyaz önlük, aşçı şapkası, bıyık.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#f4f0e6",
+     "alt": "#6b6f7d",
+     "tip": "onluk",
+     "detay2": "#fffaf0",
+     "sapka": "asci",
+     "sac": "#2b1b14",
+     "stil": "kisa",
+     "biyik": 1,
+     "ten": "#e0a77d"
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#f4f0e6",
+    "alt": "#6b6f7d",
+    "tip": "onluk",
+    "detay2": "#fffaf0",
+    "sapka": "asci",
+    "sac": "#2b1b14",
+    "stil": "kisa",
+    "biyik": 1,
+    "ten": "#e0a77d"
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "boy_birim": 5.4,
+   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+   "ifadeler": [
+    "normal",
+    "mutlu",
+    "kizgin",
+    "bagiran",
+    "korku",
+    "uzgun",
+    "hayran",
+    "sinsi",
+    "kirp"
+   ]
+  },
+  "CHAR_001": {
+   "id": "CHAR_001",
+   "ad": "Ege",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Anlatıcı çocuk. Sarı mont, kıvırcık kahverengi saç, kırmızı ayakkabı.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#f5b82e",
+     "alt": "#2f5597",
+     "tip": "mont",
+     "detay": "#ffe08a",
+     "detay2": "#e9f1f7",
+     "sac": "#5a3220",
+     "stil": "dagin",
+     "ten": "#f2c79c",
+     "boy": 0.86,
+     "ayk": "#c8433a"
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#f5b82e",
+    "alt": "#2f5597",
+    "tip": "mont",
+    "detay": "#ffe08a",
+    "detay2": "#e9f1f7",
+    "sac": "#5a3220",
+    "stil": "dagin",
+    "ten": "#f2c79c",
+    "boy": 0.86,
+    "ayk": "#c8433a"
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "boy_birim": 4.64,
+   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+   "ifadeler": [
+    "normal",
+    "mutlu",
+    "kizgin",
+    "bagiran",
+    "korku",
+    "uzgun",
+    "hayran",
+    "sinsi",
+    "kirp"
+   ]
+  },
+  "PROP_002_GIANT_HAND": {
+   "id": "PROP_002_GIANT_HAND",
+   "ad": "Dev eli",
+   "kategori": "props",
+   "surum": 1,
+   "aciklama": "Yosunlu taş devin sağ eli ve kolu.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "dev_el",
+    "params": {}
+   },
+   "builder": "dev_el",
+   "params": {},
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün"
+  },
+  "CHAR_002": {
+   "id": "CHAR_002",
+   "ad": "Anneanne",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Mor hırkalı, gözlüklü, topuzlu gri saç.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#7b4fa3",
+     "alt": "#5a3b78",
+     "tip": "hirka",
+     "detay": "#8f5fb8",
+     "detay2": "#f3e6cc",
+     "sac": "#d9dbe4",
+     "stil": "topuz",
+     "gozluk": 1,
+     "ten": "#efc3a0",
+     "boy": 0.92
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#7b4fa3",
+    "alt": "#5a3b78",
+    "tip": "hirka",
+    "detay": "#8f5fb8",
+    "detay2": "#f3e6cc",
+    "sac": "#d9dbe4",
+    "stil": "topuz",
+    "gozluk": 1,
+    "ten": "#efc3a0",
+    "boy": 0.92
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "boy_birim": 4.97,
+   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+   "ifadeler": [
+    "normal",
+    "mutlu",
+    "kizgin",
+    "bagiran",
+    "korku",
+    "uzgun",
+    "hayran",
+    "sinsi",
+    "kirp"
+   ]
+  },
+  "CHAR_004": {
+   "id": "CHAR_004",
+   "ad": "Kaptan",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Lacivert mont, kaptan şapkası, beyaz bıyık.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#26365f",
+     "alt": "#1d2740",
+     "tip": "mont",
+     "detay": "#e6b94d",
+     "detay2": "#f5f5f5",
+     "sapka": "kaptan",
+     "sac": "#c9c9c9",
+     "stil": "kisa",
+     "biyik": 1
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#26365f",
+    "alt": "#1d2740",
+    "tip": "mont",
+    "detay": "#e6b94d",
+    "detay2": "#f5f5f5",
+    "sapka": "kaptan",
+    "sac": "#c9c9c9",
+    "stil": "kisa",
+    "biyik": 1
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "boy_birim": 5.4,
+   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+   "ifadeler": [
+    "normal",
+    "mutlu",
+    "kizgin",
+    "bagiran",
+    "korku",
+    "uzgun",
+    "hayran",
+    "sinsi",
+    "kirp"
+   ]
+  },
+  "ENV_001_HARBOR_TOWN": {
+   "id": "ENV_001_HARBOR_TOWN",
+   "ad": "Liman kasabası",
+   "kategori": "environments",
+   "surum": 1,
+   "aciklama": "Taş rıhtım, renkli evler, ahşap iskele, deniz feneri, ip ışıkları.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "kasaba",
+    "params": {
+     "zemin": 2
+    }
+   },
+   "builder": "kasaba",
+   "params": {
+    "zemin": 2
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "yerlesim": {
+    "yon": "Deniz -z, evler +z. Birim: karakter boyu yaklaşık 4,6.",
+    "noktalar": {
+     "meydan": [
+      0,
+      9
+     ],
+     "iskele_basi": [
+      0,
+      -1
+     ],
+     "iskele_ucu": [
+      0,
+      -28
+     ],
+     "evlerin_onu": [
+      0,
+      15
+     ],
+     "deniz_feneri": [
+      38,
+      3
+     ],
+     "isik_ipi_z": 8,
+     "variller": [
+      -9,
+      4
+     ]
+    },
+    "yurunebilir": {
+     "x": [
+      -18,
+      18
+     ],
+     "z": [
+      1.5,
+      15.5
+     ]
+    }
+   },
+   "kamera_noktalari": {
+    "genel": {
+     "point": [
+      0,
+      7,
+      12
+     ],
+     "azimuth": 180,
+     "aciklama": "Denizden evlere bakış"
+    },
+    "deniz": {
+     "point": [
+      0,
+      5,
+      -10
+     ],
+     "azimuth": 0,
+     "aciklama": "Evlerden denize bakış"
+    }
+   }
+  },
+  "CHAR_005": {
+   "id": "CHAR_005",
+   "ad": "Kırmızı yelekli kız",
+   "kategori": "characters",
+   "surum": 1,
+   "aciklama": "Uzun siyah saç, kırmızı yelek.",
+   "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+   "uretim_tarifi": {
+    "builder": "karakter",
+    "params": {
+     "ust": "#c8433a",
+     "alt": "#3b4a68",
+     "tip": "yelek",
+     "detay": "#7a2d2a",
+     "sac": "#20140f",
+     "stil": "uzun",
+     "ten": "#d99b72"
+    }
+   },
+   "builder": "karakter",
+   "params": {
+    "ust": "#c8433a",
+    "alt": "#3b4a68",
+    "tip": "yelek",
+    "detay": "#7a2d2a",
+    "sac": "#20140f",
+    "stil": "uzun",
+    "ten": "#d99b72"
+   },
+   "seed": null,
+   "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+   "kaynak": "özgün",
+   "boy_birim": 5.4,
+   "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+   "ifadeler": [
+    "normal",
+    "mutlu",
+    "kizgin",
+    "bagiran",
+    "korku",
+    "uzgun",
+    "hayran",
+    "sinsi",
+    "kirp"
+   ]
+  }
+ },
+ "anim": {
+  "ANIM_011_TALK": {
+   "id": "ANIM_011_TALK",
+   "ad": "Konuşma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Konuşma",
+   "yontem": "anahtar kare (JSON)",
+   "kaynak": "özgün",
+   "seed": null,
+   "dur": 1.7,
+   "keys": [
+    {
+     "t": 0
+    },
+    {
+     "t": 0.2,
+     "solK": [
+      -0.7,
+      0,
+      0.15
+     ],
+     "bas": [
+      0.06,
+      0.1,
+      0
+     ]
+    },
+    {
+     "t": 0.45,
+     "solK": [
+      -0.5,
+      0,
+      0.1
+     ],
+     "sagK": [
+      -0.75,
+      0,
+      -0.12
+     ],
+     "bas": [
+      -0.05,
+      -0.08,
+      0.04
+     ]
+    },
+    {
+     "t": 0.7,
+     "sagK": [
+      -0.6,
+      0,
+      -0.1
+     ],
+     "bas": [
+      0.07,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1
+    }
+   ],
+   "loop": true
+  },
+  "ANIM_016_SHRUG": {
+   "id": "ANIM_016_SHRUG",
+   "ad": "Omuz silkme",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Omuz silkme",
+   "yontem": "anahtar kare (JSON)",
+   "kaynak": "özgün",
+   "seed": null,
+   "dur": 1.0,
+   "keys": [
+    {
+     "t": 0
+    },
+    {
+     "t": 0.35,
+     "solK": [
+      -0.75,
+      0,
+      0.75
+     ],
+     "sagK": [
+      -0.75,
+      0,
+      -0.75
+     ],
+     "bas": [
+      0,
+      0,
+      0.16
+     ],
+     "y": 0.08
+    },
+    {
+     "t": 0.7,
+     "solK": [
+      -0.7,
+      0,
+      0.7
+     ],
+     "sagK": [
+      -0.7,
+      0,
+      -0.7
+     ],
+     "bas": [
+      0,
+      0,
+      0.14
+     ],
+     "y": 0.06
+    },
+    {
+     "t": 1
+    }
+   ]
+  },
+  "ANIM_001_WALK": {
+   "id": "ANIM_001_WALK",
+   "ad": "Yürüme",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Yürüme",
+   "yontem": "anahtar kare (JSON)",
+   "kaynak": "özgün",
+   "seed": null,
+   "dur": 1,
+   "keys": [
+    {
+     "t": 0,
+     "solB": [
+      0.62,
+      0,
+      0
+     ],
+     "sagB": [
+      -0.62,
+      0,
+      0
+     ],
+     "solK": [
+      -0.62,
+      0,
+      0
+     ],
+     "sagK": [
+      0.62,
+      0,
+      0
+     ],
+     "y": -0.02
+    },
+    {
+     "t": 0.25,
+     "y": 0.1
+    },
+    {
+     "t": 0.5,
+     "solB": [
+      -0.62,
+      0,
+      0
+     ],
+     "sagB": [
+      0.62,
+      0,
+      0
+     ],
+     "solK": [
+      0.62,
+      0,
+      0
+     ],
+     "sagK": [
+      -0.62,
+      0,
+      0
+     ],
+     "y": -0.02
+    },
+    {
+     "t": 0.75,
+     "y": 0.1
+    },
+    {
+     "t": 1,
+     "solB": [
+      0.62,
+      0,
+      0
+     ],
+     "sagB": [
+      -0.62,
+      0,
+      0
+     ],
+     "solK": [
+      -0.62,
+      0,
+      0
+     ],
+     "sagK": [
+      0.62,
+      0,
+      0
+     ],
+     "y": -0.02
+    }
+   ],
+   "loop": true,
+   "byDistance": true,
+   "stride": 4.6
+  },
+  "ANIM_017_WAVE": {
+   "id": "ANIM_017_WAVE",
+   "ad": "El sallama",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "El sallama",
+   "yontem": "anahtar kare (JSON)",
+   "kaynak": "özgün",
+   "seed": null,
+   "dur": 0.8,
+   "keys": [
+    {
+     "t": 0,
+     "sagK": [
+      -0.2,
+      0,
+      -2.5
+     ]
+    },
+    {
+     "t": 0.5,
+     "sagK": [
+      -0.2,
+      0,
+      -3.05
+     ]
+    },
+    {
+     "t": 1,
+     "sagK": [
+      -0.2,
+      0,
+      -2.5
+     ]
+    }
+   ],
+   "loop": true
+  },
+  "ANIM_014_LOOK_DOWN": {
+   "id": "ANIM_014_LOOK_DOWN",
+   "ad": "Yere bakma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Yere bakma",
+   "yontem": "anahtar kare (JSON)",
+   "kaynak": "özgün",
+   "seed": null,
+   "dur": 0.4,
+   "keys": [
+    {
+     "t": 0
+    },
+    {
+     "t": 1,
+     "bas": [
+      0.5,
+      0,
+      0
+     ],
+     "govde": [
+      0.08,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "ANIM_006_LOOK_AROUND": {
+   "id": "ANIM_006_LOOK_AROUND",
+   "ad": "Etrafına bakma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Etrafına bakma",
+   "yontem": "anahtar kare (JSON)",
+   "kaynak": "özgün",
+   "seed": null,
+   "dur": 2.2,
+   "keys": [
+    {
+     "t": 0
+    },
+    {
+     "t": 0.25,
+     "bas": [
+      0,
+      0.8,
+      0
+     ],
+     "govde": [
+      0,
+      0.2,
+      0
+     ]
+    },
+    {
+     "t": 0.4,
+     "bas": [
+      0,
+      0.8,
+      0
+     ],
+     "govde": [
+      0,
+      0.2,
+      0
+     ]
+    },
+    {
+     "t": 0.7,
+     "bas": [
+      0,
+      -0.8,
+      0
+     ],
+     "govde": [
+      0,
+      -0.2,
+      0
+     ]
+    },
+    {
+     "t": 0.85,
+     "bas": [
+      0,
+      -0.8,
+      0
+     ],
+     "govde": [
+      0,
+      -0.2,
+      0
+     ]
+    },
+    {
+     "t": 1
+    }
+   ]
+  },
+  "ANIM_015_LOOK_UP": {
+   "id": "ANIM_015_LOOK_UP",
+   "ad": "Yukarı bakma",
+   "kategori": "animations",
+   "surum": 1,
+   "aciklama": "Yukarı bakma",
+   "yontem": "anahtar kare (JSON)",
+   "kaynak": "özgün",
+   "seed": null,
+   "dur": 1.1,
+   "keys": [
+    {
+     "t": 0,
+     "bas": [
+      0.45,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 0.3,
+     "bas": [
+      0.3,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1,
+     "bas": [
+      -0.5,
+      0,
+      0
+     ],
+     "govde": [
+      -0.12,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ },
+ "atmosfer": {
+  "gunduz": {
+   "gokUst": "#3f86d8",
+   "gokAlt": "#a9d6f2",
+   "yildiz": 0,
+   "cisim": [
+    0.6,
+    0.75,
+    0.4
+   ],
+   "cisimRenk": "#fff3d0",
+   "bulut": "#ffffff",
+   "bulutIsik": "#7f98b8",
+   "sis": [
+    70,
+    420
+   ],
+   "hemi": [
+    "#cfe4ff",
+    "#b79a86",
+    1.7
+   ],
+   "ana": [
+    "#fff0d2",
+    2.7,
+    [
+     0.55,
+     0.8,
+     -0.5
+    ]
+   ],
+   "dolgu": [
+    "#ffe6d0",
+    0.75
+   ],
+   "deniz": [
+    "#1a63a8",
+    "#3f9ed0"
+   ],
+   "pencere": 0.12,
+   "poz": 1.2,
+   "doy": 1.14,
+   "vinyet": 0.12,
+   "parlama": 0.1
+  },
+  "gece": {
+   "gokUst": "#18246e",
+   "gokAlt": "#5a78d2",
+   "yildiz": 1,
+   "cisim": [
+    -0.35,
+    0.42,
+    -1
+   ],
+   "cisimRenk": "#e8efff",
+   "bulut": "#9fb0ea",
+   "bulutIsik": "#36418c",
+   "sis": [
+    60,
+    330
+   ],
+   "hemi": [
+    "#9db4ff",
+    "#5a4a78",
+    1.7
+   ],
+   "ana": [
+    "#bccbff",
+    2.0,
+    [
+     -0.55,
+     0.75,
+     -0.35
+    ]
+   ],
+   "dolgu": [
+    "#ffd6b0",
+    1.0
+   ],
+   "deniz": [
+    "#12297a",
+    "#3a63c4"
+   ],
+   "pencere": 1.7,
+   "poz": 1.2,
+   "doy": 1.1,
+   "vinyet": 0.26,
+   "parlama": 0.34
+  },
+  "safak": {
+   "gokUst": "#5b62b8",
+   "gokAlt": "#ffb08a",
+   "yildiz": 0.25,
+   "cisim": [
+    0.12,
+    0.06,
+    -1
+   ],
+   "cisimRenk": "#ffe0b0",
+   "bulut": "#ffc3ac",
+   "bulutIsik": "#9a5a78",
+   "sis": [
+    70,
+    380
+   ],
+   "hemi": [
+    "#ffd2c2",
+    "#7a5f80",
+    1.6
+   ],
+   "ana": [
+    "#ffc08a",
+    2.4,
+    [
+     0.35,
+     0.5,
+     -0.7
+    ]
+   ],
+   "dolgu": [
+    "#ffe0cc",
+    0.9
+   ],
+   "deniz": [
+    "#3a4588",
+    "#8d7cc0"
+   ],
+   "pencere": 0.9,
+   "poz": 1.02,
+   "doy": 1.12,
+   "vinyet": 0.2,
+   "parlama": 0.25
+  }
+ },
+ "zarf": [
+  0.0,
+  0.0,
+  0.0,
+  0.02,
+  0.11,
+  0.25,
+  0.53,
+  0.74,
+  0.47,
+  0.18,
+  0.45,
+  0.91,
+  0.86,
+  0.49,
+  0.4,
+  0.65,
+  0.87,
+  0.74,
+  0.6,
+  0.87,
+  1.0,
+  0.87,
+  0.62,
+  0.95,
+  1.0,
+  1.0,
+  0.6,
+  0.33,
+  0.45,
+  0.8,
+  0.88,
+  0.54,
+  0.17,
+  0.17,
+  0.54,
+  0.87,
+  0.74,
+  0.41,
+  0.38,
+  0.56,
+  0.63,
+  0.69,
+  0.95,
+  0.98,
+  0.57,
+  0.42,
+  0.76,
+  0.78,
+  0.43,
+  0.14,
+  0.12,
+  0.36,
+  0.61,
+  0.67,
+  0.46,
+  0.17,
+  0.13,
+  0.37,
+  0.56,
+  0.5,
+  0.32,
+  0.21,
+  0.2,
+  0.3,
+  0.36,
+  0.25,
+  0.08,
+  0.01,
+  0.01,
+  0.02,
+  0.01,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.01,
+  0.08,
+  0.18,
+  0.39,
+  0.8,
+  0.98,
+  0.95,
+  1.0,
+  1.0,
+  1.0,
+  0.8,
+  0.56,
+  0.71,
+  0.76,
+  0.58,
+  0.56,
+  0.69,
+  0.69,
+  0.43,
+  0.15,
+  0.06,
+  0.26,
+  0.67,
+  0.85,
+  0.61,
+  0.31,
+  0.19,
+  0.18,
+  0.26,
+  0.54,
+  0.88,
+  1.0,
+  0.96,
+  0.86,
+  0.9,
+  0.7,
+  0.47,
+  0.67,
+  0.76,
+  0.4,
+  0.12,
+  0.24,
+  0.57,
+  0.79,
+  0.83,
+  0.64,
+  0.28,
+  0.07,
+  0.06,
+  0.16,
+  0.38,
+  0.59,
+  0.68,
+  0.59,
+  0.48,
+  0.51,
+  0.46,
+  0.26,
+  0.11,
+  0.04,
+  0.01,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.09,
+  0.36,
+  0.7,
+  0.82,
+  0.59,
+  0.32,
+  0.53,
+  0.91,
+  0.96,
+  0.93,
+  0.97,
+  0.94,
+  0.89,
+  0.87,
+  0.86,
+  0.72,
+  0.47,
+  0.29,
+  0.27,
+  0.37,
+  0.64,
+  0.96,
+  1.0,
+  0.88,
+  0.6,
+  0.31,
+  0.32,
+  0.63,
+  0.85,
+  0.82,
+  0.71,
+  0.59,
+  0.41,
+  0.22,
+  0.07,
+  0.01,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.01,
+  0.04,
+  0.18,
+  0.5,
+  0.77,
+  0.79,
+  0.7,
+  0.55,
+  0.36,
+  0.27,
+  0.46,
+  0.78,
+  0.71,
+  0.39,
+  0.23,
+  0.32,
+  0.69,
+  1.0,
+  1.0,
+  1.0,
+  0.91,
+  0.82,
+  0.88,
+  0.92,
+  0.78,
+  0.7,
+  0.73,
+  0.72,
+  0.54,
+  0.27,
+  0.16,
+  0.26,
+  0.32,
+  0.25,
+  0.13,
+  0.03,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.04,
+  0.41,
+  0.96,
+  1.0,
+  0.91,
+  0.98,
+  1.0,
+  0.89,
+  0.49,
+  0.32,
+  0.54,
+  0.8,
+  0.91,
+  0.95,
+  0.8,
+  0.54,
+  0.56,
+  0.72,
+  0.63,
+  0.4,
+  0.32,
+  0.52,
+  0.81,
+  0.8,
+  0.48,
+  0.2,
+  0.16,
+  0.28,
+  0.61,
+  0.94,
+  0.73,
+  0.26,
+  0.29,
+  0.75,
+  1.0,
+  0.84,
+  0.61,
+  0.59,
+  0.49,
+  0.48,
+  0.85,
+  1.0,
+  0.94,
+  0.83,
+  0.81,
+  0.64,
+  0.5,
+  0.59,
+  0.67,
+  0.62,
+  0.48,
+  0.33,
+  0.23,
+  0.24,
+  0.53,
+  0.93,
+  0.97,
+  0.69,
+  0.38,
+  0.21,
+  0.17,
+  0.35,
+  0.74,
+  0.88,
+  0.7,
+  0.5,
+  0.35,
+  0.2,
+  0.2,
+  0.36,
+  0.38,
+  0.22,
+  0.07,
+  0.01,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.04,
+  0.11,
+  0.21,
+  0.6,
+  1.0,
+  1.0,
+  0.9,
+  0.8,
+  0.79,
+  0.77,
+  0.76,
+  0.81,
+  0.89,
+  0.87,
+  0.73,
+  0.67,
+  0.77,
+  0.81,
+  0.59,
+  0.29,
+  0.25,
+  0.45,
+  0.58,
+  0.55,
+  0.47,
+  0.35,
+  0.18,
+  0.05,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.02,
+  0.33,
+  0.83,
+  0.79,
+  0.3,
+  0.27,
+  0.71,
+  0.89,
+  0.78,
+  0.73,
+  0.74,
+  0.59,
+  0.29,
+  0.11,
+  0.22,
+  0.61,
+  1.0,
+  1.0,
+  1.0,
+  0.97,
+  0.6,
+  0.34,
+  0.43,
+  0.66,
+  0.69,
+  0.5,
+  0.25,
+  0.19,
+  0.42,
+  0.65,
+  0.66,
+  0.56,
+  0.43,
+  0.23,
+  0.06,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.03,
+  0.15,
+  0.32,
+  0.46,
+  0.39,
+  0.19,
+  0.22,
+  0.58,
+  0.84,
+  0.74,
+  0.61,
+  0.61,
+  0.46,
+  0.44,
+  0.84,
+  1.0,
+  0.91,
+  0.73,
+  0.64,
+  0.56,
+  0.38,
+  0.36,
+  0.59,
+  0.7,
+  0.55,
+  0.4,
+  0.52,
+  0.72,
+  0.68,
+  0.39,
+  0.12,
+  0.01,
+  0.0,
+  0.0,
+  0.0,
+  0.05,
+  0.15,
+  0.38,
+  0.86,
+  1.0,
+  1.0,
+  0.8,
+  0.73,
+  0.74,
+  0.74,
+  0.83,
+  0.94,
+  0.9,
+  0.7,
+  0.46,
+  0.26,
+  0.17,
+  0.25,
+  0.6,
+  1.0,
+  1.0,
+  0.99,
+  0.75,
+  0.53,
+  0.5,
+  0.64,
+  0.73,
+  0.76,
+  0.85,
+  1.0,
+  1.0,
+  0.89,
+  0.56,
+  0.28,
+  0.31,
+  0.56,
+  0.62,
+  0.39,
+  0.14,
+  0.02,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ]
+}

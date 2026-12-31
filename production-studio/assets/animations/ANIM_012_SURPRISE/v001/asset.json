@@ -1,0 +1,63 @@
+{
+ "id": "ANIM_012_SURPRISE",
+ "ad": "Şaşırma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Şaşırma",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 0.45,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 0.45,
+   "govde": [
+    -0.22,
+    0,
+    0
+   ],
+   "bas": [
+    -0.16,
+    0,
+    0
+   ],
+   "solK": [
+    -0.6,
+    0,
+    0.95
+   ],
+   "sagK": [
+    -0.6,
+    0,
+    -0.95
+   ],
+   "y": 0.28
+  },
+  {
+   "t": 1,
+   "govde": [
+    -0.12,
+    0,
+    0
+   ],
+   "bas": [
+    -0.1,
+    0,
+    0
+   ],
+   "solK": [
+    -0.35,
+    0,
+    0.6
+   ],
+   "sagK": [
+    -0.35,
+    0,
+    -0.6
+   ]
+  }
+ ]
+}

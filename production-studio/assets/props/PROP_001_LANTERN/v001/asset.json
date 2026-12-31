@@ -1,0 +1,17 @@
+{
+ "id": "PROP_001_LANTERN",
+ "ad": "Fener",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Demir çerçeveli, ışık veren fener.",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "fener",
+  "params": {}
+ },
+ "builder": "fener",
+ "params": {},
+ "seed": null,
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+ "kaynak": "özgün"
+}

@@ -1,0 +1,9 @@
+node_modules/
+.models/
+.venv/
+__pycache__/
+*.tmp
+projects/*/renders/
+projects/*/audio/kayit/
+projects/*/audio/*.wav
+renders/

@@ -1,0 +1,14 @@
+{
+ "id": "SFX_005",
+ "ad": "Derin vuruş",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Derin vuruş",
+ "yontem": "numpy ses sentezi (pipeline/ses_kutup.py)",
+ "tarif": {
+  "islev": "SFX_005_DERIN_VURUS"
+ },
+ "seed": 5,
+ "dosya": "assets/audio/SFX_005_DERIN_VURUS.wav",
+ "kaynak": "özgün"
+}

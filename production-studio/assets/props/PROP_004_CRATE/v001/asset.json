@@ -1,0 +1,17 @@
+{
+ "id": "PROP_004_CRATE",
+ "ad": "Sandık",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Ahşap açık kasa.",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "sandik",
+  "params": {}
+ },
+ "builder": "sandik",
+ "params": {},
+ "seed": null,
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+ "kaynak": "özgün"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ANIM_007_POINT",
+ "ad": "İşaret etme",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "İşaret etme",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 0.5,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 0.6,
+   "sagK": [
+    -1.75,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 1,
+   "sagK": [
+    -1.6,
+    0,
+    0
+   ]
+  }
+ ]
+}

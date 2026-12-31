@@ -1,0 +1,52 @@
+{
+ "id": "CHAR_001",
+ "ad": "Ege",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Anlatıcı çocuk. Sarı mont, kıvırcık kahverengi saç, kırmızı ayakkabı.",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#f5b82e",
+   "alt": "#2f5597",
+   "tip": "mont",
+   "detay": "#ffe08a",
+   "detay2": "#e9f1f7",
+   "sac": "#5a3220",
+   "stil": "dagin",
+   "ten": "#f2c79c",
+   "boy": 0.86,
+   "ayk": "#c8433a"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#f5b82e",
+  "alt": "#2f5597",
+  "tip": "mont",
+  "detay": "#ffe08a",
+  "detay2": "#e9f1f7",
+  "sac": "#5a3220",
+  "stil": "dagin",
+  "ten": "#f2c79c",
+  "boy": 0.86,
+  "ayk": "#c8433a"
+ },
+ "seed": null,
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+ "kaynak": "özgün",
+ "boy_birim": 4.64,
+ "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+ "ifadeler": [
+  "normal",
+  "mutlu",
+  "kizgin",
+  "bagiran",
+  "korku",
+  "uzgun",
+  "hayran",
+  "sinsi",
+  "kirp"
+ ]
+}

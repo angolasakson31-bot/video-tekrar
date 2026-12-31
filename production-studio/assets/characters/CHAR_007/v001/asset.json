@@ -1,0 +1,46 @@
+{
+ "id": "CHAR_007",
+ "ad": "Hasır şapkalı",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Turuncu yelek, hasır şapka.",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#e57f3c",
+   "alt": "#2f4b46",
+   "tip": "yelek",
+   "detay": "#5c4630",
+   "sapka": "hasir",
+   "sac": "#8a5a2d",
+   "stil": "uzun"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#e57f3c",
+  "alt": "#2f4b46",
+  "tip": "yelek",
+  "detay": "#5c4630",
+  "sapka": "hasir",
+  "sac": "#8a5a2d",
+  "stil": "uzun"
+ },
+ "seed": null,
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+ "kaynak": "özgün",
+ "boy_birim": 5.4,
+ "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+ "ifadeler": [
+  "normal",
+  "mutlu",
+  "kizgin",
+  "bagiran",
+  "korku",
+  "uzgun",
+  "hayran",
+  "sinsi",
+  "kirp"
+ ]
+}

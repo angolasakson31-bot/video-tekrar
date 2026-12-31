@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: A,Montserrat Black,80,&H00FFFFFF,&H00FFFFFF,&H00100A08,&H90000000,0,0,0,0,100,100,0,0,1,9,4,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:00.29,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BU{\c&HFFFFFF&} KASABADA
+Dialogue: 0,0:00:00.29,0:00:00.84,A,,0,0,0,,{\pos(540,1335)}BU {\c&H1FD8FF&}KASABADA{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.84,0:00:01.45,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}GÖKYÜZÜNE{\c&HFFFFFF&} BAKMAK
+Dialogue: 0,0:00:01.45,0:00:01.85,A,,0,0,0,,{\pos(540,1335)}GÖKYÜZÜNE {\c&H1FD8FF&}BAKMAK{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.85,0:00:02.54,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}YASAK{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.59,0:00:02.94,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BURADA{\c&HFFFFFF&} HERKES YERE
+Dialogue: 0,0:00:02.94,0:00:03.39,A,,0,0,0,,{\pos(540,1335)}BURADA {\c&H1FD8FF&}HERKES{\c&HFFFFFF&} YERE
+Dialogue: 0,0:00:03.39,0:00:03.62,A,,0,0,0,,{\pos(540,1335)}BURADA HERKES {\c&H1FD8FF&}YERE{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.62,0:00:04.07,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BAKARAK{\c&HFFFFFF&} YÜRÜR
+Dialogue: 0,0:00:04.07,0:00:04.71,A,,0,0,0,,{\pos(540,1335)}BAKARAK {\c&H1FD8FF&}YÜRÜR{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.80,0:00:05.28,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}NEDENİNİ{\c&HFFFFFF&} SORDUM
+Dialogue: 0,0:00:05.28,0:00:05.98,A,,0,0,0,,{\pos(540,1335)}NEDENİNİ {\c&H1FD8FF&}SORDUM{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.98,0:00:06.55,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}KİMSE{\c&HFFFFFF&} SÖYLEMEDİ
+Dialogue: 0,0:00:06.55,0:00:07.40,A,,0,0,0,,{\pos(540,1335)}KİMSE {\c&H1FD8FF&}SÖYLEMEDİ{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.52,0:00:07.71,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}AMA{\c&HFFFFFF&} DÜN GECE
+Dialogue: 0,0:00:07.71,0:00:08.02,A,,0,0,0,,{\pos(540,1335)}AMA {\c&H1FD8FF&}DÜN{\c&HFFFFFF&} GECE
+Dialogue: 0,0:00:08.02,0:00:08.25,A,,0,0,0,,{\pos(540,1335)}AMA DÜN {\c&H1FD8FF&}GECE{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.25,0:00:08.93,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}YUKARIDAN{\c&HFFFFFF&} BİR SES
+Dialogue: 0,0:00:08.93,0:00:09.18,A,,0,0,0,,{\pos(540,1335)}YUKARIDAN {\c&H1FD8FF&}BİR{\c&HFFFFFF&} SES
+Dialogue: 0,0:00:09.18,0:00:09.45,A,,0,0,0,,{\pos(540,1335)}YUKARIDAN BİR {\c&H1FD8FF&}SES{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.45,0:00:10.04,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}GELDİ{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.46,0:00:11.48,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}DAYANAMADIM{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.63,0:00:12.02,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}KAFAMI{\c&HFFFFFF&} KALDIRDIM
+Dialogue: 0,0:00:12.02,0:00:12.97,A,,0,0,0,,{\pos(540,1335)}KAFAMI {\c&H1FD8FF&}KALDIRDIM{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.28,0:00:13.87,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}YUKARIDAN{\c&HFFFFFF&} BİRİ
+Dialogue: 0,0:00:13.87,0:00:14.18,A,,0,0,0,,{\pos(540,1335)}YUKARIDAN {\c&H1FD8FF&}BİRİ{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.18,0:00:14.71,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BANA{\c&HFFFFFF&} EL
+Dialogue: 0,0:00:14.71,0:00:14.99,A,,0,0,0,,{\pos(540,1335)}BANA {\c&H1FD8FF&}EL{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.99,0:00:15.85,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}SALLIYORDU{\c&HFFFFFF&}

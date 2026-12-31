@@ -1,0 +1,134 @@
+{
+ "gunduz": {
+  "gokUst": "#3f86d8",
+  "gokAlt": "#a9d6f2",
+  "yildiz": 0,
+  "cisim": [
+   0.6,
+   0.75,
+   0.4
+  ],
+  "cisimRenk": "#fff3d0",
+  "bulut": "#ffffff",
+  "bulutIsik": "#7f98b8",
+  "sis": [
+   70,
+   420
+  ],
+  "hemi": [
+   "#cfe4ff",
+   "#b79a86",
+   1.7
+  ],
+  "ana": [
+   "#fff0d2",
+   2.7,
+   [
+    0.55,
+    0.8,
+    -0.5
+   ]
+  ],
+  "dolgu": [
+   "#ffe6d0",
+   0.75
+  ],
+  "deniz": [
+   "#1a63a8",
+   "#3f9ed0"
+  ],
+  "pencere": 0.12,
+  "poz": 1.2,
+  "doy": 1.14,
+  "vinyet": 0.12,
+  "parlama": 0.1
+ },
+ "gece": {
+  "gokUst": "#18246e",
+  "gokAlt": "#5a78d2",
+  "yildiz": 1,
+  "cisim": [
+   -0.35,
+   0.42,
+   -1
+  ],
+  "cisimRenk": "#e8efff",
+  "bulut": "#9fb0ea",
+  "bulutIsik": "#36418c",
+  "sis": [
+   60,
+   330
+  ],
+  "hemi": [
+   "#9db4ff",
+   "#5a4a78",
+   1.7
+  ],
+  "ana": [
+   "#bccbff",
+   2.0,
+   [
+    -0.55,
+    0.75,
+    -0.35
+   ]
+  ],
+  "dolgu": [
+   "#ffd6b0",
+   1.0
+  ],
+  "deniz": [
+   "#12297a",
+   "#3a63c4"
+  ],
+  "pencere": 1.7,
+  "poz": 1.2,
+  "doy": 1.1,
+  "vinyet": 0.26,
+  "parlama": 0.34
+ },
+ "safak": {
+  "gokUst": "#5b62b8",
+  "gokAlt": "#ffb08a",
+  "yildiz": 0.25,
+  "cisim": [
+   0.12,
+   0.06,
+   -1
+  ],
+  "cisimRenk": "#ffe0b0",
+  "bulut": "#ffc3ac",
+  "bulutIsik": "#9a5a78",
+  "sis": [
+   70,
+   380
+  ],
+  "hemi": [
+   "#ffd2c2",
+   "#7a5f80",
+   1.6
+  ],
+  "ana": [
+   "#ffc08a",
+   2.4,
+   [
+    0.35,
+    0.5,
+    -0.7
+   ]
+  ],
+  "dolgu": [
+   "#ffe0cc",
+   0.9
+  ],
+  "deniz": [
+   "#3a4588",
+   "#8d7cc0"
+  ],
+  "pencere": 0.9,
+  "poz": 1.02,
+  "doy": 1.12,
+  "vinyet": 0.2,
+  "parlama": 0.25
+ }
+}

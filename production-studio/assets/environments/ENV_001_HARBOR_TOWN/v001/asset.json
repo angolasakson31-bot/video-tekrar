@@ -1,0 +1,81 @@
+{
+ "id": "ENV_001_HARBOR_TOWN",
+ "ad": "Liman kasabası",
+ "kategori": "environments",
+ "surum": 1,
+ "aciklama": "Taş rıhtım, renkli evler, ahşap iskele, deniz feneri, ip ışıkları.",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "kasaba",
+  "params": {
+   "zemin": 2
+  }
+ },
+ "builder": "kasaba",
+ "params": {
+  "zemin": 2
+ },
+ "seed": null,
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+ "kaynak": "özgün",
+ "yerlesim": {
+  "yon": "Deniz -z, evler +z. Birim: karakter boyu yaklaşık 4,6.",
+  "noktalar": {
+   "meydan": [
+    0,
+    9
+   ],
+   "iskele_basi": [
+    0,
+    -1
+   ],
+   "iskele_ucu": [
+    0,
+    -28
+   ],
+   "evlerin_onu": [
+    0,
+    15
+   ],
+   "deniz_feneri": [
+    38,
+    3
+   ],
+   "isik_ipi_z": 8,
+   "variller": [
+    -9,
+    4
+   ]
+  },
+  "yurunebilir": {
+   "x": [
+    -18,
+    18
+   ],
+   "z": [
+    1.5,
+    15.5
+   ]
+  }
+ },
+ "kamera_noktalari": {
+  "genel": {
+   "point": [
+    0,
+    7,
+    12
+   ],
+   "azimuth": 180,
+   "aciklama": "Denizden evlere bakış"
+  },
+  "deniz": {
+   "point": [
+    0,
+    5,
+    -10
+   ],
+   "azimuth": 0,
+   "aciklama": "Evlerden denize bakış"
+  }
+ }
+}

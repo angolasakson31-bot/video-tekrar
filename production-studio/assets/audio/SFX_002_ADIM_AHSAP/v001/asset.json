@@ -1,0 +1,14 @@
+{
+ "id": "SFX_002",
+ "ad": "Ahşapta ayak sesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Ahşapta ayak sesi",
+ "yontem": "numpy ses sentezi (pipeline/ses_kutup.py)",
+ "tarif": {
+  "islev": "SFX_002_ADIM_AHSAP"
+ },
+ "seed": 5,
+ "dosya": "assets/audio/SFX_002_ADIM_AHSAP.wav",
+ "kaynak": "özgün"
+}

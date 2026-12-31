@@ -1,0 +1,48 @@
+{
+ "id": "CHAR_006",
+ "ad": "Denizci",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Çizgili kazak, kırmızı bere.",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#3f8f86",
+   "alt": "#4a3a2c",
+   "tip": "cizgili",
+   "detay2": "#f2ead6",
+   "sapka": "bere",
+   "sapkaR": "#c4473a",
+   "sac": "#6b3d22",
+   "stil": "kisa"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#3f8f86",
+  "alt": "#4a3a2c",
+  "tip": "cizgili",
+  "detay2": "#f2ead6",
+  "sapka": "bere",
+  "sapkaR": "#c4473a",
+  "sac": "#6b3d22",
+  "stil": "kisa"
+ },
+ "seed": null,
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+ "kaynak": "özgün",
+ "boy_birim": 5.4,
+ "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+ "ifadeler": [
+  "normal",
+  "mutlu",
+  "kizgin",
+  "bagiran",
+  "korku",
+  "uzgun",
+  "hayran",
+  "sinsi",
+  "kirp"
+ ]
+}

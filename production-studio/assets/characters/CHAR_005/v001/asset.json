@@ -1,0 +1,46 @@
+{
+ "id": "CHAR_005",
+ "ad": "Kırmızı yelekli kız",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Uzun siyah saç, kırmızı yelek.",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#c8433a",
+   "alt": "#3b4a68",
+   "tip": "yelek",
+   "detay": "#7a2d2a",
+   "sac": "#20140f",
+   "stil": "uzun",
+   "ten": "#d99b72"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#c8433a",
+  "alt": "#3b4a68",
+  "tip": "yelek",
+  "detay": "#7a2d2a",
+  "sac": "#20140f",
+  "stil": "uzun",
+  "ten": "#d99b72"
+ },
+ "seed": null,
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+ "kaynak": "özgün",
+ "boy_birim": 5.4,
+ "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+ "ifadeler": [
+  "normal",
+  "mutlu",
+  "kizgin",
+  "bagiran",
+  "korku",
+  "uzgun",
+  "hayran",
+  "sinsi",
+  "kirp"
+ ]
+}

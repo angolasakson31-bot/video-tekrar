@@ -1,0 +1,14 @@
+{
+ "id": "MUS_001",
+ "ad": "Müzik döngüsü: gizem",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Müzik döngüsü: gizem",
+ "yontem": "numpy ses sentezi (pipeline/ses_kutup.py)",
+ "tarif": {
+  "islev": "MUS_001_GIZEM"
+ },
+ "seed": 5,
+ "dosya": "assets/audio/MUS_001_GIZEM.wav",
+ "kaynak": "özgün"
+}

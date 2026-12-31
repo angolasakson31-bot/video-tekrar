@@ -1,0 +1,14 @@
+{
+ "id": "SFX_007",
+ "ad": "Kapı açılırken gıcırtı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kapı açılırken gıcırtı",
+ "yontem": "numpy ses sentezi (pipeline/ses_kutup.py)",
+ "tarif": {
+  "islev": "SFX_007_KAPI_GICIRTI"
+ },
+ "seed": 5,
+ "dosya": "assets/audio/SFX_007_KAPI_GICIRTI.wav",
+ "kaynak": "özgün"
+}

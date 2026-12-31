@@ -1,0 +1,52 @@
+{
+ "id": "CHAR_002",
+ "ad": "Anneanne",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Mor hırkalı, gözlüklü, topuzlu gri saç.",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#7b4fa3",
+   "alt": "#5a3b78",
+   "tip": "hirka",
+   "detay": "#8f5fb8",
+   "detay2": "#f3e6cc",
+   "sac": "#d9dbe4",
+   "stil": "topuz",
+   "gozluk": 1,
+   "ten": "#efc3a0",
+   "boy": 0.92
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#7b4fa3",
+  "alt": "#5a3b78",
+  "tip": "hirka",
+  "detay": "#8f5fb8",
+  "detay2": "#f3e6cc",
+  "sac": "#d9dbe4",
+  "stil": "topuz",
+  "gozluk": 1,
+  "ten": "#efc3a0",
+  "boy": 0.92
+ },
+ "seed": null,
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+ "kaynak": "özgün",
+ "boy_birim": 4.97,
+ "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+ "ifadeler": [
+  "normal",
+  "mutlu",
+  "kizgin",
+  "bagiran",
+  "korku",
+  "uzgun",
+  "hayran",
+  "sinsi",
+  "kirp"
+ ]
+}

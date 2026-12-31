@@ -1,0 +1,17 @@
+{
+ "id": "PROP_002_GIANT_HAND",
+ "ad": "Dev eli",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Yosunlu taş devin sağ eli ve kolu.",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "dev_el",
+  "params": {}
+ },
+ "builder": "dev_el",
+ "params": {},
+ "seed": null,
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+ "kaynak": "özgün"
+}

@@ -1,0 +1,4 @@
+{"baslik":"Gökyüzüne bakmak yasak","tur":"kurgu, gizem ve duygusal ters köşe","kaynak_gerekli":false,"anlatici":"CHAR_001 (Ege, birinci tekil)",
+"karakterler":["CHAR_001"],"mekanlar":["ENV_001_HARBOR_TOWN"],"nesneler":["PROP_002_GIANT_HAND"],
+"zaman_cizgisi":["gündüz: kural ve merak","aynı günün gecesi: ses ve keşif"],
+"gerilim_noktalari":["SCENE_004: gökten ses"],"duygusal_nokta":"SCENE_006: el sallama","sonuc":"Prototip merakta biter, devamı tam videoda."}

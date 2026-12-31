@@ -1,0 +1,34 @@
+{
+ "id": "ANIM_018_COVER_EYES",
+ "ad": "Elleriyle gözünü kapama",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Elleriyle gözünü kapama",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 0.5,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 1,
+   "solK": [
+    -2.35,
+    0,
+    -0.42
+   ],
+   "sagK": [
+    -2.35,
+    0,
+    0.42
+   ],
+   "bas": [
+    0.2,
+    0,
+    0
+   ]
+  }
+ ]
+}

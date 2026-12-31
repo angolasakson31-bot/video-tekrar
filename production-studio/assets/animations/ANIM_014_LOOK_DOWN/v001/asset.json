@@ -1,0 +1,29 @@
+{
+ "id": "ANIM_014_LOOK_DOWN",
+ "ad": "Yere bakma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Yere bakma",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 0.4,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 1,
+   "bas": [
+    0.5,
+    0,
+    0
+   ],
+   "govde": [
+    0.08,
+    0,
+    0
+   ]
+  }
+ ]
+}

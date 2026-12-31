@@ -1,0 +1,14 @@
+{
+ "id": "SFX_009",
+ "ad": "Işıltı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Işıltı",
+ "yontem": "numpy ses sentezi (pipeline/ses_kutup.py)",
+ "tarif": {
+  "islev": "SFX_009_ISILTI"
+ },
+ "seed": 5,
+ "dosya": "assets/audio/SFX_009_ISILTI.wav",
+ "kaynak": "özgün"
+}

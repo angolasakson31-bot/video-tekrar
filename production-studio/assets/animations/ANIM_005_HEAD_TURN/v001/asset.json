@@ -1,0 +1,29 @@
+{
+ "id": "ANIM_005_HEAD_TURN",
+ "ad": "Baş çevirme",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Baş çevirme",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 0.5,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 1,
+   "bas": [
+    0,
+    0.75,
+    0
+   ],
+   "govde": [
+    0,
+    0.12,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "ANIM_013_STEP_BACK",
+ "ad": "Geri çekilme",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Geri çekilme",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 0.9,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 0.4,
+   "govde": [
+    -0.2,
+    0,
+    0
+   ],
+   "solB": [
+    0.4,
+    0,
+    0
+   ],
+   "z": -0.5
+  },
+  {
+   "t": 1,
+   "govde": [
+    -0.1,
+    0,
+    0
+   ],
+   "solK": [
+    -0.5,
+    0,
+    0.3
+   ],
+   "sagK": [
+    -0.5,
+    0,
+    -0.3
+   ],
+   "z": -1
+  }
+ ]
+}

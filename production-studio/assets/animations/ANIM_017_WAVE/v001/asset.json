@@ -1,0 +1,38 @@
+{
+ "id": "ANIM_017_WAVE",
+ "ad": "El sallama",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "El sallama",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 0.8,
+ "keys": [
+  {
+   "t": 0,
+   "sagK": [
+    -0.2,
+    0,
+    -2.5
+   ]
+  },
+  {
+   "t": 0.5,
+   "sagK": [
+    -0.2,
+    0,
+    -3.05
+   ]
+  },
+  {
+   "t": 1,
+   "sagK": [
+    -0.2,
+    0,
+    -2.5
+   ]
+  }
+ ],
+ "loop": true
+}

@@ -1,0 +1,15 @@
+{
+ "proje": "PROJECT_001_GOKYUZU",
+ "tur": 0,
+ "on_kontrol": true,
+ "karar": "PASS",
+ "puan": {
+  "senaryo": 100,
+  "kamera": 100,
+  "gorsel": 100
+ },
+ "hatalar": [],
+ "yeniden_cizilecek": [],
+ "kanit": {},
+ "zaman": "2026-12-31 15:03:39"
+}

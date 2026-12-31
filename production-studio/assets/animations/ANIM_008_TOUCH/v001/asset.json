@@ -1,0 +1,42 @@
+{
+ "id": "ANIM_008_TOUCH",
+ "ad": "Nesneye dokunma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Nesneye dokunma",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 0.9,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 0.6,
+   "sagK": [
+    -1.35,
+    0,
+    0.1
+   ],
+   "govde": [
+    0.18,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 1,
+   "sagK": [
+    -1.25,
+    0,
+    0.1
+   ],
+   "govde": [
+    0.2,
+    0,
+    0
+   ]
+  }
+ ]
+}

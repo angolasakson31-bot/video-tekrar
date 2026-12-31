@@ -1,0 +1,57 @@
+{
+ "id": "ANIM_016_SHRUG",
+ "ad": "Omuz silkme",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Omuz silkme",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 1.0,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 0.35,
+   "solK": [
+    -0.75,
+    0,
+    0.75
+   ],
+   "sagK": [
+    -0.75,
+    0,
+    -0.75
+   ],
+   "bas": [
+    0,
+    0,
+    0.16
+   ],
+   "y": 0.08
+  },
+  {
+   "t": 0.7,
+   "solK": [
+    -0.7,
+    0,
+    0.7
+   ],
+   "sagK": [
+    -0.7,
+    0,
+    -0.7
+   ],
+   "bas": [
+    0,
+    0,
+    0.14
+   ],
+   "y": 0.06
+  },
+  {
+   "t": 1
+  }
+ ]
+}

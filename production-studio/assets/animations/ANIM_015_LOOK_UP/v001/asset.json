@@ -1,0 +1,42 @@
+{
+ "id": "ANIM_015_LOOK_UP",
+ "ad": "Yukarı bakma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Yukarı bakma",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 1.1,
+ "keys": [
+  {
+   "t": 0,
+   "bas": [
+    0.45,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.3,
+   "bas": [
+    0.3,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 1,
+   "bas": [
+    -0.5,
+    0,
+    0
+   ],
+   "govde": [
+    -0.12,
+    0,
+    0
+   ]
+  }
+ ]
+}

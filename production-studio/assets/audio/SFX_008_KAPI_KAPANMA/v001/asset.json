@@ -1,0 +1,14 @@
+{
+ "id": "SFX_008",
+ "ad": "Kapı kapanması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kapı kapanması",
+ "yontem": "numpy ses sentezi (pipeline/ses_kutup.py)",
+ "tarif": {
+  "islev": "SFX_008_KAPI_KAPANMA"
+ },
+ "seed": 5,
+ "dosya": "assets/audio/SFX_008_KAPI_KAPANMA.wav",
+ "kaynak": "özgün"
+}

@@ -1,0 +1,24 @@
+---
+name: studyo
+description: Kullanıcı yeni bir hikâye verdiğinde veya var olan hikâye videosunda değişiklik istediğinde kullan. production-studio ile hikâyeyi dikey 3D videoya çevirir.
+---
+# Stüdyo: yeni hikâye
+
+Kod yazma, motoru okuma. Yalnızca JSON yaz ve komut çalıştır. `PY=production-studio/.venv/bin/python` (yoksa önce `production-studio/kurulum.sh`).
+
+1. `$PY production-studio/pipeline/studyo.py yeni PROJECT_00N_AD`. Hikâyeyi `source_story/` içine koy.
+2. `script/senaryo.json`: karakterler, mekânlar, zaman çizgisi, nesneler, gerilim ve duygu noktaları, sonuç, `kaynak_gerekli`. Gerçek olaysa kaynakları `research/` içine yaz, bilinmeyeni uydurma.
+3. Varlık ara: `$PY production-studio/pipeline/varlik.py ara` listeyi verir. Var olanı kullan. Kıyafet ya da renk değişecekse `varlik.py surum`. Yeni varlık yalnızca kütüphanede karşılığı yoksa.
+4. `scene_data/scenes.json` yaz. Tam örnek: `templates/scenes.ornek.json`.
+5. `$PY production-studio/pipeline/studyo.py uret PROJE --onizleme`, `renders/onizleme.jpg` dosyasına bak, sahneleri düzelt.
+6. `$PY production-studio/pipeline/studyo.py uret PROJE` (arka planda). Yarıda kalırsa aynı komut devam eder.
+7. `kalite-kontrol` ajanını çalıştır. CRITICAL veya MAJOR bulursa yalnızca ilgili sahneyi düzeltip 6'yı tekrarla, en fazla 3 tur.
+8. Videoyu ve `quality_reports/rapor.md` özetini kullanıcıya göster. Yayınlama. Onay gelirse `studyo.py onayla PROJE`.
+
+## Sahne kuralları
+- Hikâye: tuhaf kural, kuralın bozulması, korkulanın iyi çıkması, duygusal son. Şablona zorlama. Kısa, somut, çocuk ağzından cümleler. Sahne 2–4 saniye.
+- Zaman: `at`, `until`, `go` değerleri 0-1 oran ya da `"@kelime+0.2"` (o kelime söylenince).
+- Kamera: `shot` EWS WS FS MWS MS MCU CU ECU; `angle` eye low high birds top dutch side threequarter; `move` static push_in dolly_in pull_back dolly_out slow_zoom orbit pan tilt_up tilt_down crane_up crane_down track follow; `azimuth` 0 yüzün önü, 90 yan, 180 arka; `guc` 0-1 hareket miktarı; `height`, `headroom`, `elevation`, `dof`, `subject`, `point`, `ease` isteğe bağlı.
+- Duygu yakın plan, mekân geniş plan, yürüyüş track, gerilim orbit veya push_in, sakin an static. Yürüyüş yönü ardışık sahnelerde ekranda aynı kalsın.
+- Yüzler: normal mutlu kizgin bagiran korku uzgun hayran sinsi kirp. Konuşan karaktere `"talk":true`.
+- Atmosfer: gunduz gece safak. Zemin düzeni ve yürünebilir alan mekânın `asset.json` dosyasında.

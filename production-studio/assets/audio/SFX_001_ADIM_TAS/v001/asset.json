@@ -1,0 +1,14 @@
+{
+ "id": "SFX_001",
+ "ad": "Taş zeminde ayak sesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Taş zeminde ayak sesi",
+ "yontem": "numpy ses sentezi (pipeline/ses_kutup.py)",
+ "tarif": {
+  "islev": "SFX_001_ADIM_TAS"
+ },
+ "seed": 5,
+ "dosya": "assets/audio/SFX_001_ADIM_TAS.wav",
+ "kaynak": "özgün"
+}

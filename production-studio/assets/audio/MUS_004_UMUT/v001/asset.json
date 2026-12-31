@@ -1,0 +1,14 @@
+{
+ "id": "MUS_004",
+ "ad": "Müzik döngüsü: umut",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Müzik döngüsü: umut",
+ "yontem": "numpy ses sentezi (pipeline/ses_kutup.py)",
+ "tarif": {
+  "islev": "MUS_004_UMUT"
+ },
+ "seed": 5,
+ "dosya": "assets/audio/MUS_004_UMUT.wav",
+ "kaynak": "özgün"
+}

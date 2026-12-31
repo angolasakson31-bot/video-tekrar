@@ -1,0 +1,49 @@
+{
+ "id": "ANIM_003_SIT",
+ "ad": "Oturma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Oturma",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 0.8,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 0.4,
+   "govde": [
+    0.3,
+    0,
+    0
+   ],
+   "y": -0.6
+  },
+  {
+   "t": 1,
+   "solB": [
+    -1.5,
+    0,
+    0
+   ],
+   "sagB": [
+    -1.5,
+    0,
+    0
+   ],
+   "solK": [
+    -0.5,
+    0,
+    0
+   ],
+   "sagK": [
+    -0.5,
+    0,
+    0
+   ],
+   "y": -1.45
+  }
+ ]
+}

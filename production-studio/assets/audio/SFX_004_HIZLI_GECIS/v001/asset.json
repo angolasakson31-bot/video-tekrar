@@ -1,0 +1,14 @@
+{
+ "id": "SFX_004",
+ "ad": "Hızlı hareket, vuş",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Hızlı hareket, vuş",
+ "yontem": "numpy ses sentezi (pipeline/ses_kutup.py)",
+ "tarif": {
+  "islev": "SFX_004_HIZLI_GECIS"
+ },
+ "seed": 5,
+ "dosya": "assets/audio/SFX_004_HIZLI_GECIS.wav",
+ "kaynak": "özgün"
+}

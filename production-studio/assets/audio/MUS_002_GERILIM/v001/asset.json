@@ -1,0 +1,14 @@
+{
+ "id": "MUS_002",
+ "ad": "Müzik döngüsü: gerilim",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Müzik döngüsü: gerilim",
+ "yontem": "numpy ses sentezi (pipeline/ses_kutup.py)",
+ "tarif": {
+  "islev": "MUS_002_GERILIM"
+ },
+ "seed": 5,
+ "dosya": "assets/audio/MUS_002_GERILIM.wav",
+ "kaynak": "özgün"
+}

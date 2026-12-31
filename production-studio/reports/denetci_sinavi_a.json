@@ -1,0 +1,26 @@
+[
+ {
+  "yakalandi": true,
+  "kod": "KAM_DUVAR",
+  "sahne": "SCENE_003",
+  "hata": "kamera duvarın içinde"
+ },
+ {
+  "yakalandi": true,
+  "kod": "KAM_KADRAJ",
+  "sahne": "SCENE_001",
+  "hata": "karakter kadrajdan çıkıyor"
+ },
+ {
+  "yakalandi": true,
+  "kod": "VAR_FARK",
+  "sahne": "",
+  "hata": "karakter kütüphanedekinden farklı"
+ },
+ {
+  "yakalandi": true,
+  "kod": "SEN_TEKRAR",
+  "sahne": "SCENE_005",
+  "hata": "tekrarlanan cümle"
+ }
+]

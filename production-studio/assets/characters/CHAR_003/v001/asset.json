@@ -1,0 +1,50 @@
+{
+ "id": "CHAR_003",
+ "ad": "Aşçı",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Beyaz önlük, aşçı şapkası, bıyık.",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#f4f0e6",
+   "alt": "#6b6f7d",
+   "tip": "onluk",
+   "detay2": "#fffaf0",
+   "sapka": "asci",
+   "sac": "#2b1b14",
+   "stil": "kisa",
+   "biyik": 1,
+   "ten": "#e0a77d"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#f4f0e6",
+  "alt": "#6b6f7d",
+  "tip": "onluk",
+  "detay2": "#fffaf0",
+  "sapka": "asci",
+  "sac": "#2b1b14",
+  "stil": "kisa",
+  "biyik": 1,
+  "ten": "#e0a77d"
+ },
+ "seed": null,
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz. Aynı params her zaman aynı modeli verir.",
+ "kaynak": "özgün",
+ "boy_birim": 5.4,
+ "oranlar": "gövde 2x2x1, kafa 1.36, kol ve bacak 2 birim",
+ "ifadeler": [
+  "normal",
+  "mutlu",
+  "kizgin",
+  "bagiran",
+  "korku",
+  "uzgun",
+  "hayran",
+  "sinsi",
+  "kirp"
+ ]
+}

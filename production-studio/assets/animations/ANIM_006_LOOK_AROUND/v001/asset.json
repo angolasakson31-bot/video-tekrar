@@ -1,0 +1,71 @@
+{
+ "id": "ANIM_006_LOOK_AROUND",
+ "ad": "Etrafına bakma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Etrafına bakma",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 2.2,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 0.25,
+   "bas": [
+    0,
+    0.8,
+    0
+   ],
+   "govde": [
+    0,
+    0.2,
+    0
+   ]
+  },
+  {
+   "t": 0.4,
+   "bas": [
+    0,
+    0.8,
+    0
+   ],
+   "govde": [
+    0,
+    0.2,
+    0
+   ]
+  },
+  {
+   "t": 0.7,
+   "bas": [
+    0,
+    -0.8,
+    0
+   ],
+   "govde": [
+    0,
+    -0.2,
+    0
+   ]
+  },
+  {
+   "t": 0.85,
+   "bas": [
+    0,
+    -0.8,
+    0
+   ],
+   "govde": [
+    0,
+    -0.2,
+    0
+   ]
+  },
+  {
+   "t": 1
+  }
+ ]
+}

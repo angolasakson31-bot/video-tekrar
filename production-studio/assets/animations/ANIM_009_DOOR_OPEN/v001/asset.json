@@ -1,0 +1,45 @@
+{
+ "id": "ANIM_009_DOOR_OPEN",
+ "ad": "Kapı açma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Kapı açma",
+ "yontem": "anahtar kare (JSON)",
+ "kaynak": "özgün",
+ "seed": null,
+ "dur": 1.1,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 0.35,
+   "sagK": [
+    -1.4,
+    0,
+    0
+   ],
+   "govde": [
+    0.1,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 0.8,
+   "sagK": [
+    -1.1,
+    0,
+    -0.8
+   ],
+   "govde": [
+    0,
+    -0.3,
+    0
+   ]
+  },
+  {
+   "t": 1
+  }
+ ]
+}

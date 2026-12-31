@@ -1,0 +1,12 @@
+{
+ "id": "VOICE_001",
+ "ad": "Anlatıcı sesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Tutarlı anlatıcı sesi için örnek kayıt. Sentetik ses, gerçek bir kişiye ait değil.",
+ "yontem": "Chatterbox Multilingual referans kaydı",
+ "tarif": {},
+ "seed": null,
+ "dosya": "assets/audio/VOICE_001_anlatici.wav",
+ "kaynak": "sentetik"
+}

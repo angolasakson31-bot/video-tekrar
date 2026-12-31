@@ -1,0 +1,14 @@
+{
+ "id": "SFX_003",
+ "ad": "Rüzgâr ortam sesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Rüzgâr ortam sesi",
+ "yontem": "numpy ses sentezi (pipeline/ses_kutup.py)",
+ "tarif": {
+  "islev": "SFX_003_RUZGAR"
+ },
+ "seed": 5,
+ "dosya": "assets/audio/SFX_003_RUZGAR.wav",
+ "kaynak": "özgün"
+}
