@@ -13,7 +13,7 @@ def bak(d,f,bek):
 F=oku(A+"/scene_data/film.json"); ids=[s["id"] for s in F["sahneler"]]; fp=30
 # 1) veri hatalari (cizimsiz)
 if G=="a":
-    a=kopya("a"); f=json.loads(json.dumps(F)); f["sahneler"][2]["camera"].update(azimuth=180,shot="EWS",angle="eye",move="static",elevation=0); f["sahneler"][0]["camera"].update(move="static",shot="MCU",angle="eye"); f["sahneler"][4]["narration"]=f["sahneler"][1]["narration"]; c=next(k for k in f["varlik"] if k.startswith("CHAR")); f["varlik"][c]["params"]["ust"]="#00ff00"; json.dump(f,open(a+"/scene_data/film.json","w"))
+    a=kopya("a"); f=json.loads(json.dumps(F)); sab=lambda k,p,l:k.update(move="path",keys=[dict(at=q,t0=q,pos=p,look=l,fov=40,roll=0) for q in(0,1)],giris=None,cikis=None,sars=[],pesinde=False); q=f["sahneler"][0]["characters"][0]["start"]; sab(f["sahneler"][2]["camera"],[*oku(yol("quality-control","sinav_duvar.json"))[F["sahneler"][2]["location"]]],[0,6,-10]); sab(f["sahneler"][0]["camera"],[q[0],7,q[1]-9],[q[0],7,q[1]-60]); f["sahneler"][0]["camera"]["subject"]=f["sahneler"][0]["characters"][0]["id"]; f["sahneler"][4]["narration"]=f["sahneler"][1]["narration"]; c=next(k for k in f["varlik"] if k.startswith("CHAR")); f["varlik"][c]["params"]["ust"]="#00ff00"; json.dump(f,open(a+"/scene_data/film.json","w"))
 # 2) video hatalari: 1. sahne siyah, 3. sahne yanlis renk, 4. sahne donuk, 5. sahne sessiz, altyazi 1,2 sn gec
 if G=="b":
     b=kopya("b"); z=[(s["bas"],s["bit"]) for s in F["sahneler"]]; V=A+"/final_video/video.mp4"; k0,k1=F["sahneler"][3]["k0"],F["sahneler"][3]["k1"]
@@ -23,6 +23,6 @@ if G=="b":
 if G=="c":
     c_=kopya("c"); subprocess.run(["ffmpeg","-v","error","-y","-i",A+"/final_video/video.mp4","-t",str(F["sahneler"][-2]["bit"]),"-c","copy",c_+"/final_video/video.mp4"],check=True)
 if G=="a": basla(a,"--on").wait(); bak(a,"on_kontrol.json",[("KAM_DUVAR",ids[2],"kamera duvarın içinde"),("KAM_KADRAJ",ids[0],"karakter kadrajdan çıkıyor"),("VAR_FARK","","karakter kütüphanedekinden farklı"),("SEN_TEKRAR",ids[4],"tekrarlanan cümle")])
-if G=="b": basla(b).wait(); bak(b,"rapor.json",[("TEK_SIYAH",ids[0],"siyah ekran"),("GOR_RENK",ids[2],"videoda yanlış renkli karakter"),("TEK_DONUK",ids[3],"donan görüntü"),("SES_EKSIK","","kesilen anlatım"),("ALT_KAYMA","","1,2 sn kayan altyazı")])
+if G=="b": basla(b).wait(); bak(b,"rapor.json",[("TEK_SIYAH",ids[0],"siyah ekran"),("GOR_RENK",ids[2],"videoda yanlış renkli karakter"),("TEK_DONUK",ids[3],"donan görüntü"),("SES_CUMLE",ids[4],"kesilen anlatım"),("ALT_KAYMA","","1,2 sn kayan altyazı")])
 if G=="c": basla(c_).wait(); bak(c_,"rapor.json",[("TEK_KARE","","eksik sahne")])
 shutil.rmtree(D); [print("  YAKALADI " if o else "  KACIRDI  ",k,s,"-",ac) for o,k,s,ac in son]; n=sum(x[0] for x in son); print(f"grup {G}: {n}/{len(son)} hata yakalandi"); yaz(yol("reports",f"denetci_sinavi_{G}.json"),[dict(yakalandi=o,kod=k,sahne=s,hata=ac) for o,k,s,ac in son]); sys.exit(n<len(son))
