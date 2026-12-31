@@ -6201,7 +6201,7 @@
     "subject": "CHAR_001",
     "pesinde": true,
     "golge": 26,
-    "dof": 0.25,
+    "dof": 0.08,
     "sars": [
      {
       "at": 0,
@@ -7173,7 +7173,7 @@
     "sars": [
      {
       "at": "@yıkıldı",
-      "guc": 2.6,
+      "guc": 1.4,
       "sonum": 2
      }
     ],
