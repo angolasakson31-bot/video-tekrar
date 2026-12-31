@@ -73,7 +73,9 @@ if not ON:
             k=s["k0"]
             if k<len(d) and d[k-1]<3*np.median(d): e("TEK_KESME",s["id"],"teknik","MAJOR","Sahne geçişi planlanan karede değil.","Sahne yeniden çizilmeli.")
         # B) gorsel: videodaki piksel rengi, kutuphanedeki modelin rengiyle uyusuyor mu
-        KANIT["renk"]={}
+        KANIT["renk"]={}; AT=oku(yol("templates","atmosfer.json")); lin=lambda h:np.array([int(h[i:i+2],16)/255 for i in(5,3,1)])**2.2 # BGR
+        def isikli(m,a): # modelin rengi, sahnenin ISIGI altinda nasil gorunmeli (isik sablondan gelir, videodan degil)
+            I=lin(a["hemi"][0])*a["hemi"][2]*.5+lin(a["hemi"][1])*a["hemi"][2]*.25+lin(a["ana"][0])*a["ana"][1]*.5; g=I/I.max()*np.array((a.get("tint") or [1,1,1])[::-1]); return np.uint8(np.clip((m/255.)**2.2*g,0,1)**(1/2.2)*255)
         for si,(s,o) in enumerate(zip(SA,G)):
             uy=top=0
             for q,r in enumerate(o):
@@ -81,7 +83,7 @@ if not ON:
                 if f is None: continue
                 for x,y,c,_ in r["renk"]:
                     if .64<y<.76: continue # altyazi bandi
-                    m=np.uint8([[[c&255,c>>8&255,c>>16&255]]]); hm=cv2.cvtColor(m,cv2.COLOR_BGR2HSV)[0,0]; px=cv2.cvtColor(f[max(0,int(y*960)-3):int(y*960)+4,max(0,int(x*540)-3):int(x*540)+4],cv2.COLOR_BGR2HSV).reshape(-1,3); hp=np.median(px,0)
+                    m=isikli(np.uint8([[[c&255,c>>8&255,c>>16&255]]]),AT[s["atmosphere"]]); hm=cv2.cvtColor(m,cv2.COLOR_BGR2HSV)[0,0]; px=cv2.cvtColor(f[max(0,int(y*960)-3):int(y*960)+4,max(0,int(x*540)-3):int(x*540)+4],cv2.COLOR_BGR2HSV).reshape(-1,3); hp=np.median(px,0)
                     if hm[1]<90 or hm[2]<60: continue
                     top+=1; fk=abs(int(hm[0])-int(hp[0])); uy+=min(fk,180-fk)<=16
             KANIT["renk"][s["id"]]=dict(ornek=top,uyum=round(uy/top,2) if top else None)
@@ -116,6 +118,8 @@ if not ON:
         # D) ses
         wav=Q+"/_s.wav"; sh("ffmpeg","-v","error","-y","-i",V,"-ac",1,"-ar",16000,wav); import soundfile as sf; y=sf.read(wav)[0] if os.path.exists(wav) else np.zeros(1); lg=sh("ffmpeg","-hide_banner","-i",V,"-vn","-af","ebur128=peak=true","-f","null","-").stderr; I=float((re.findall(r"I:\s+(-?[\d.]+) LUFS",lg) or [-70])[-1]); T=float((re.findall(r"Peak:\s+(-?[\d.]+) dBFS",lg) or [0])[-1])
         from faster_whisper import WhisperModel; W2=[w for z in WhisperModel(os.environ.get("STUDIO_MODELS",yol(".models"))+"/asr",compute_type="int8",cpu_threads=4).transcribe(y.astype(np.float32),language="tr",beam_size=5,word_timestamps=True)[0] for w in z.words]; os.remove(wav)
+        an_,fs_=sf.read(P+"/audio/anlatim.wav"); dby=lambda w:20*np.log10(float(np.sqrt(np.mean(an_[int(w.start*fs_):max(int(w.end*fs_),int(w.start*fs_)+400)]**2)+1e-12))); uyd=[w.word for w in W2 if dby(w)<-50]; W2=[w for w in W2 if dby(w)>=-50] # anlatim kanali o an sessizse kelimeyi tanima modeli uydurmustur
+        if uyd: KANIT["uydurma_kelime"]=uyd
         met=" ".join(low(w.word) for w in W2); bek=" ".join(low(k[0]) for s in SA for k in s["kelimeler"]); b=SM(None,met,bek,autojunk=False).ratio()
         # altyazi: ass dosyasindaki sari kelimenin baslangici ile videodan duyulan kelimenin baslangici
         sn_=lambda t:sum(float(x)*m for x,m in zip(t.split(":"),(3600,60,1))); al=[(low(re.search(r"1FD8FF&\}([^{]+)",l)[1]),sn_(l.split(",")[1])) for l in open(P+"/subtitles/altyazi.ass",encoding="utf8") if l.startswith("Dialogue")]; du=[(low(w.word),w.start) for w in W2]

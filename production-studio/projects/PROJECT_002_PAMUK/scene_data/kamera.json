@@ -1,0 +1,1028 @@
+[
+ {
+  "id": "SCENE_001",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 3.2,
+  "hiz": 14.84,
+  "baslangic": {
+   "konum": [
+    -15,
+    36,
+    -66
+   ],
+   "hedef": [
+    3,
+    14,
+    20
+   ],
+   "fov": 44,
+   "odak": 90.58
+  },
+  "bitis": {
+   "konum": [
+    1,
+    8.2,
+    -31
+   ],
+   "hedef": [
+    0,
+    9,
+    8
+   ],
+   "fov": 40,
+   "odak": 39.02
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_002",
+  "olcek": "MCU",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 1.7,
+  "hiz": 1.29,
+  "baslangic": {
+   "konum": [
+    -0.6,
+    6.6,
+    -21.6
+   ],
+   "hedef": [
+    0.9,
+    5.7,
+    -14
+   ],
+   "fov": 34,
+   "odak": 7.8
+  },
+  "bitis": {
+   "konum": [
+    0.6,
+    6.2,
+    -19.8
+   ],
+   "hedef": [
+    1,
+    5.75,
+    -14
+   ],
+   "fov": 34,
+   "odak": 5.83
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_003",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2,
+  "hiz": 5.51,
+  "baslangic": {
+   "konum": [
+    11.5,
+    2.8,
+    -18
+   ],
+   "hedef": [
+    9.4,
+    3,
+    -10
+   ],
+   "fov": 42,
+   "odak": 8.27
+  },
+  "bitis": {
+   "konum": [
+    1.7,
+    6.4,
+    -21.5
+   ],
+   "hedef": [
+    3.7,
+    5.3,
+    -10
+   ],
+   "fov": 42,
+   "odak": 11.72
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_004",
+  "olcek": "MS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2.567,
+  "hiz": 2.74,
+  "baslangic": {
+   "konum": [
+    -6.5,
+    7.2,
+    -15
+   ],
+   "hedef": [
+    -12,
+    5.2,
+    -7
+   ],
+   "fov": 38,
+   "odak": 9.91
+  },
+  "bitis": {
+   "konum": [
+    -13.2,
+    8.4,
+    -16.8
+   ],
+   "hedef": [
+    -13,
+    5.6,
+    -7
+   ],
+   "fov": 36,
+   "odak": 10.19
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_005",
+  "olcek": "MCU",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2.133,
+  "hiz": 1.73,
+  "baslangic": {
+   "konum": [
+    3,
+    5.6,
+    -26.5
+   ],
+   "hedef": [
+    8,
+    6.2,
+    -16
+   ],
+   "fov": 42,
+   "odak": 11.65
+  },
+  "bitis": {
+   "konum": [
+    5.9,
+    6.5,
+    -24.4
+   ],
+   "hedef": [
+    8,
+    6.3,
+    -16
+   ],
+   "fov": 35,
+   "odak": 8.66
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_006",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2.5,
+  "hiz": 3.41,
+  "baslangic": {
+   "konum": [
+    7,
+    3,
+    -25
+   ],
+   "hedef": [
+    0,
+    13,
+    6
+   ],
+   "fov": 58,
+   "odak": 33.32
+  },
+  "bitis": {
+   "konum": [
+    1.5,
+    3.4,
+    -18.5
+   ],
+   "hedef": [
+    0,
+    16,
+    6
+   ],
+   "fov": 62,
+   "odak": 27.59
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_007",
+  "olcek": "CU",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2.267,
+  "hiz": 1.63,
+  "baslangic": {
+   "konum": [
+    2.6,
+    6.5,
+    -14
+   ],
+   "hedef": [
+    1,
+    6,
+    -6
+   ],
+   "fov": 38,
+   "odak": 8.17
+  },
+  "bitis": {
+   "konum": [
+    1.2,
+    6.1,
+    -10.6
+   ],
+   "hedef": [
+    1,
+    5.95,
+    -6
+   ],
+   "fov": 44,
+   "odak": 4.61
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_008",
+  "olcek": "MS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2.467,
+  "hiz": 4.11,
+  "baslangic": {
+   "konum": [
+    7.5,
+    6.6,
+    -19
+   ],
+   "hedef": [
+    1,
+    5.8,
+    -6
+   ],
+   "fov": 38,
+   "odak": 14.56
+  },
+  "bitis": {
+   "konum": [
+    1.7,
+    6.1,
+    -10.7
+   ],
+   "hedef": [
+    1,
+    6.05,
+    -6
+   ],
+   "fov": 38,
+   "odak": 4.75
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_009",
+  "olcek": "MWS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 1,
+  "hiz": 8.79,
+  "baslangic": {
+   "konum": [
+    1.2,
+    5.8,
+    -10.4
+   ],
+   "hedef": [
+    1,
+    5.9,
+    -6
+   ],
+   "fov": 44,
+   "odak": 4.41
+  },
+  "bitis": {
+   "konum": [
+    1,
+    7.6,
+    -19
+   ],
+   "hedef": [
+    1,
+    5.6,
+    -5
+   ],
+   "fov": 58,
+   "odak": 14.14
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_010",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 1.4,
+  "hiz": 4.17,
+  "baslangic": {
+   "konum": [
+    12.5,
+    5.6,
+    -15.5
+   ],
+   "hedef": [
+    1,
+    5.2,
+    -5
+   ],
+   "fov": 40,
+   "odak": 15.58
+  },
+  "bitis": {
+   "konum": [
+    7.5,
+    6,
+    -18.5
+   ],
+   "hedef": [
+    0.5,
+    5.3,
+    -5
+   ],
+   "fov": 38,
+   "odak": 15.22
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_011",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 1.367,
+  "hiz": 1.83,
+  "baslangic": {
+   "konum": [
+    5,
+    7,
+    -24
+   ],
+   "hedef": [
+    0,
+    19,
+    8
+   ],
+   "fov": 46,
+   "odak": 34.54
+  },
+  "bitis": {
+   "konum": [
+    3.5,
+    7,
+    -22
+   ],
+   "hedef": [
+    0,
+    37,
+    2
+   ],
+   "fov": 50,
+   "odak": 38.58
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_012",
+  "olcek": "CU",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2,
+  "hiz": 2.91,
+  "baslangic": {
+   "konum": [
+    7.5,
+    9.2,
+    -12.5
+   ],
+   "hedef": [
+    3.6,
+    9.9,
+    5
+   ],
+   "fov": 34,
+   "odak": 17.94
+  },
+  "bitis": {
+   "konum": [
+    4.8,
+    10,
+    -7.4
+   ],
+   "hedef": [
+    3.75,
+    10.2,
+    5
+   ],
+   "fov": 30,
+   "odak": 12.45
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_013",
+  "olcek": "MWS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2.233,
+  "hiz": 3.76,
+  "baslangic": {
+   "konum": [
+    1,
+    5.2,
+    -22
+   ],
+   "hedef": [
+    1,
+    6.6,
+    -6
+   ],
+   "fov": 46,
+   "odak": 16.06
+  },
+  "bitis": {
+   "konum": [
+    1,
+    5.4,
+    -13.6
+   ],
+   "hedef": [
+    1,
+    7.6,
+    -5
+   ],
+   "fov": 40,
+   "odak": 8.88
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_014",
+  "olcek": "MWS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 1.733,
+  "hiz": 4.92,
+  "baslangic": {
+   "konum": [
+    23,
+    10,
+    -19
+   ],
+   "hedef": [
+    0,
+    8.4,
+    -6.4
+   ],
+   "fov": 38,
+   "odak": 26.27
+  },
+  "bitis": {
+   "konum": [
+    16.5,
+    6.8,
+    -14.5
+   ],
+   "hedef": [
+    0,
+    6.9,
+    -7
+   ],
+   "fov": 36,
+   "odak": 18.12
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_015",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 3.067,
+  "hiz": 5.5,
+  "baslangic": {
+   "konum": [
+    7,
+    10,
+    -22
+   ],
+   "hedef": [
+    0,
+    18,
+    6
+   ],
+   "fov": 40,
+   "odak": 29.95
+  },
+  "bitis": {
+   "konum": [
+    0.7,
+    7.8,
+    -6.5
+   ],
+   "hedef": [
+    0,
+    8.1,
+    10.3
+   ],
+   "fov": 32,
+   "odak": 16.82
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_016",
+  "olcek": "FS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 1.967,
+  "hiz": 3.43,
+  "baslangic": {
+   "konum": [
+    4.5,
+    19,
+    -3
+   ],
+   "hedef": [
+    0,
+    5,
+    -11
+   ],
+   "fov": 38,
+   "odak": 16.74
+  },
+  "bitis": {
+   "konum": [
+    1.6,
+    13.5,
+    -5.6
+   ],
+   "hedef": [
+    0,
+    5.6,
+    -11
+   ],
+   "fov": 34,
+   "odak": 9.7
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_017",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2,
+  "hiz": 2.59,
+  "baslangic": {
+   "konum": [
+    -14.5,
+    5.6,
+    -18
+   ],
+   "hedef": [
+    4,
+    9.5,
+    4
+   ],
+   "fov": 54,
+   "odak": 29.01
+  },
+  "bitis": {
+   "konum": [
+    -9.4,
+    6.2,
+    -18.6
+   ],
+   "hedef": [
+    1.5,
+    11,
+    4
+   ],
+   "fov": 52,
+   "odak": 25.55
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_018",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2.233,
+  "hiz": 5.96,
+  "baslangic": {
+   "konum": [
+    8,
+    13.5,
+    -21
+   ],
+   "hedef": [
+    0,
+    18,
+    6
+   ],
+   "fov": 36,
+   "odak": 28.52
+  },
+  "bitis": {
+   "konum": [
+    -5,
+    15.5,
+    -19
+   ],
+   "hedef": [
+    0,
+    18.6,
+    6
+   ],
+   "fov": 34,
+   "odak": 25.68
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_019",
+  "olcek": "CU",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 1.8,
+  "hiz": 0.45,
+  "baslangic": {
+   "konum": [
+    -6.4,
+    3.6,
+    -20
+   ],
+   "hedef": [
+    -3.2,
+    3.9,
+    -14
+   ],
+   "fov": 34,
+   "odak": 6.81
+  },
+  "bitis": {
+   "konum": [
+    -5.8,
+    3.1,
+    -19.8
+   ],
+   "hedef": [
+    -4.25,
+    2.5,
+    -14
+   ],
+   "fov": 38,
+   "odak": 6.03
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_020",
+  "olcek": "CU",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2.133,
+  "hiz": 1.73,
+  "baslangic": {
+   "konum": [
+    1.4,
+    6.9,
+    -3.6
+   ],
+   "hedef": [
+    -2.2,
+    6,
+    -12
+   ],
+   "fov": 36,
+   "odak": 9.18
+  },
+  "bitis": {
+   "konum": [
+    -1.2,
+    6.5,
+    -6.2
+   ],
+   "hedef": [
+    -2.2,
+    6.05,
+    -12
+   ],
+   "fov": 34,
+   "odak": 5.9
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_021",
+  "olcek": "MWS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2.5,
+  "hiz": 1.51,
+  "baslangic": {
+   "konum": [
+    -5.2,
+    4.9,
+    -18.4
+   ],
+   "hedef": [
+    0.3,
+    3.9,
+    -12
+   ],
+   "fov": 34,
+   "odak": 8.5
+  },
+  "bitis": {
+   "konum": [
+    -2,
+    4.9,
+    -20.4
+   ],
+   "hedef": [
+    0.3,
+    4.3,
+    -12
+   ],
+   "fov": 34,
+   "odak": 8.73
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_022",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 1.333,
+  "hiz": 0.58,
+  "baslangic": {
+   "konum": [
+    1.24,
+    2.95,
+    -16.27
+   ],
+   "hedef": [
+    0,
+    3.28,
+    -10.76
+   ],
+   "fov": 40,
+   "odak": 5.66
+  },
+  "bitis": {
+   "konum": [
+    0.85,
+    2.9,
+    -15.61
+   ],
+   "hedef": [
+    0,
+    3.28,
+    -10.76
+   ],
+   "fov": 40,
+   "odak": 4.93
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_023",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 1.6,
+  "hiz": 5.9,
+  "baslangic": {
+   "konum": [
+    9,
+    11.5,
+    -35
+   ],
+   "hedef": [
+    0,
+    15.5,
+    16
+   ],
+   "fov": 40,
+   "odak": 51.94
+  },
+  "bitis": {
+   "konum": [
+    4,
+    11,
+    -27
+   ],
+   "hedef": [
+    0,
+    15.5,
+    16
+   ],
+   "fov": 40,
+   "odak": 43.42
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_024",
+  "olcek": "MWS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 3.533,
+  "hiz": 2.15,
+  "baslangic": {
+   "konum": [
+    -19,
+    10,
+    -20
+   ],
+   "hedef": [
+    0,
+    8,
+    -5.4
+   ],
+   "fov": 38,
+   "odak": 24.04
+  },
+  "bitis": {
+   "konum": [
+    -13,
+    6.9,
+    -16.5
+   ],
+   "hedef": [
+    0,
+    6.9,
+    -6.7
+   ],
+   "fov": 34,
+   "odak": 16.28
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_025",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 2.833,
+  "hiz": 5.56,
+  "baslangic": {
+   "konum": [
+    9.5,
+    4.6,
+    -25
+   ],
+   "hedef": [
+    0,
+    7,
+    -10
+   ],
+   "fov": 52,
+   "odak": 17.92
+  },
+  "bitis": {
+   "konum": [
+    -6,
+    7.4,
+    -24.6
+   ],
+   "hedef": [
+    0,
+    8.8,
+    -5
+   ],
+   "fov": 54,
+   "odak": 20.55
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_026",
+  "olcek": "WS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 3.467,
+  "hiz": 0.93,
+  "baslangic": {
+   "konum": [
+    7,
+    5.2,
+    -24.6
+   ],
+   "hedef": [
+    1,
+    12.5,
+    2
+   ],
+   "fov": 50,
+   "odak": 28.23
+  },
+  "bitis": {
+   "konum": [
+    4.8,
+    6,
+    -22.4
+   ],
+   "hedef": [
+    0.4,
+    14.5,
+    2
+   ],
+   "fov": 50,
+   "odak": 26.21
+  },
+  "gecis": "cut"
+ },
+ {
+  "id": "SCENE_027",
+  "olcek": "MWS",
+  "aci": "eye",
+  "hareket": "path",
+  "egri": "soft",
+  "sure": 4.633,
+  "hiz": 0.57,
+  "baslangic": {
+   "konum": [
+    4,
+    7.4,
+    -9
+   ],
+   "hedef": [
+    1,
+    9,
+    -60
+   ],
+   "fov": 40,
+   "odak": 51.11
+  },
+  "bitis": {
+   "konum": [
+    3.2,
+    7,
+    -11.5
+   ],
+   "hedef": [
+    0.4,
+    12,
+    -60
+   ],
+   "fov": 40,
+   "odak": 48.84
+  },
+  "gecis": "cut"
+ }
+]

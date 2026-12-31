@@ -1,0 +1,54 @@
+{
+ "video": "4b9aee3f96316495",
+ "bulgular": [
+  {
+   "sahne": "SCENE_025",
+   "kategori": "gorsel",
+   "onem": "CRITICAL",
+   "mesaj": "50.9-52.7 sn: çocuğun bacakları gövdesinden kopuk, arada zemin görünüyor. 51.5 sn'de sol kenardaki kaptanda da aynı boşluk var.",
+   "oneri": "ANIM_026_CHEER zıplamasında bacaklar gövdeyi izlemiyor; kök düzeltme animasyonda. scenes.json ile geçici çözüm: CHEER kullanan karakterlerde actions[].anim başka bir animasyonla değiştirilsin."
+  },
+  {
+   "sahne": "SCENE_024",
+   "kategori": "gorsel",
+   "onem": "MAJOR",
+   "mesaj": "48.2-50.7 sn: kedinin ağız çizgileri yüzeyden ayrılıp kalın kancalar gibi sarkıyor; 50.6 sn'de anneannenin eli burnun/ağzın üstüne biniyor, kapalı göz çizgisi topuzun arkasından çıkıyor. Kavuşma anı okunmuyor.",
+   "oneri": "PROP_005 keys: gul 1 yerine 0-0.3, uza 6.6/6.8 yerine daha küçük; kamera yandan değil yüzü gösterecek açıya alınsın."
+  },
+  {
+   "sahne": "SCENE_013",
+   "kategori": "senaryo",
+   "onem": "MAJOR",
+   "mesaj": "24.7-26.0 sn: 'Herkes kaçtı' denirken bakılan karelerde kaçan kimse yok, yalnız çocuk ve kedi görünüyor.",
+   "oneri": "Kaçanların end x değerleri kadraja (yaklaşık -4..6) çekilsin, go başlangıcı 0.1 sonrasına alınsın; ya da camera.keys[0].fov büyütülsün."
+  },
+  {
+   "sahne": "SCENE_002",
+   "kategori": "gorsel",
+   "onem": "MINOR",
+   "mesaj": "4.0-4.5 sn: sus işaretinde el ağza gitmiyor, omuz hizasında ve kadrajın solunda kalıyor; yüz şaşkın okunuyor.",
+   "oneri": "ANIM_025_HUSH el hedefi ağza alınsın veya camera.keys fov 34 yerine yaklaşık 40."
+  },
+  {
+   "sahne": "SCENE_007",
+   "kategori": "gorsel",
+   "onem": "MINOR",
+   "mesaj": "15.7-16.3 sn: 'burnum kaşındı' derken el burna ulaşmıyor, göğüs yanında duruyor.",
+   "oneri": "ANIM_020_ITCH el hedefi buruna alınsın."
+  },
+  {
+   "sahne": "SCENE_014",
+   "kategori": "kamera",
+   "onem": "MINOR",
+   "mesaj": "27.2 sn: sol alt köşede kesik tabela parçası ('SS!') ön planı kapatıyor.",
+   "oneri": "camera.keys[0].pos tabelayı kadraj dışı bırakacak kadar kaydırılsın."
+  },
+  {
+   "sahne": "SCENE_027",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "58.7-61.5 sn: 'miyavladı' denirken kara kedinin ağzı kapalı.",
+   "oneri": "PROP_007 @miyavladı anahtarına agiz değeri eklensin (model destekliyorsa)."
+  }
+ ]
+}
