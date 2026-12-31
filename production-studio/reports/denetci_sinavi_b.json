@@ -1,0 +1,32 @@
+[
+ {
+  "yakalandi": true,
+  "kod": "TEK_SIYAH",
+  "sahne": "SCENE_001",
+  "hata": "siyah ekran"
+ },
+ {
+  "yakalandi": true,
+  "kod": "GOR_RENK",
+  "sahne": "SCENE_003",
+  "hata": "videoda yanlış renkli karakter"
+ },
+ {
+  "yakalandi": true,
+  "kod": "TEK_DONUK",
+  "sahne": "SCENE_004",
+  "hata": "donan görüntü"
+ },
+ {
+  "yakalandi": true,
+  "kod": "SES_EKSIK",
+  "sahne": "",
+  "hata": "kesilen anlatım"
+ },
+ {
+  "yakalandi": true,
+  "kod": "ALT_KAYMA",
+  "sahne": "",
+  "hata": "1,2 sn kayan altyazı"
+ }
+]
