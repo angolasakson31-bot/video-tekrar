@@ -1,14 +1,14 @@
 # QUALITY REPORT: PROJECT_003_UZUN_DEV
 
-Genel durum: **CRITICAL** (tur 2, 2026-12-31 23:51:19)
+Genel durum: **CRITICAL** (tur 2, 2027-01-01 00:34:42)
 
 | Alan | Puan |
 |---|---|
 | Senaryo | 0 |
 | Görsel tutarlılık | 10 |
-| Kamera kalitesi | 80 |
+| Kamera kalitesi | 100 |
 | Ses kalitesi | 0 |
-| Teknik kalite | 80 |
+| Teknik kalite | 100 |
 
 ## Bulunan hatalar
 
@@ -40,29 +40,25 @@ Genel durum: **CRITICAL** (tur 2, 2026-12-31 23:51:19)
 - **MINOR** SCENE_090 `SEN_SURE` Sahne 1.2 saniye. 
 - **MINOR** SCENE_101 `SEN_HIZ` Konuşma hızı saniyede 5.1 kelime. 
 - **MINOR** SCENE_103 `SEN_HIZ` Konuşma hızı saniyede 4.8 kelime. 
-- **MAJOR** SCENE_037 `TEK_KESME` Sahne geçişi planlanan karede değil. Sahne yeniden çizilmeli.
-- **CRITICAL** SCENE_014 `GOR_RENK` Videodaki karakter renkleri kütüphanedeki modelle %3 uyuşuyor. Doğru karakterle yeniden çizilmeli.
-- **CRITICAL** SCENE_015 `GOR_RENK` Videodaki karakter renkleri kütüphanedeki modelle %1 uyuşuyor. Doğru karakterle yeniden çizilmeli.
-- **MAJOR** SCENE_067 `KAM_HAREKETSIZ` path planlandı ama videoda hareket ölçülemedi. Sahne yeniden çizilmeli.
-- **MAJOR** SCENE_003 `SES_CUMLE` Cümle anlaşılmıyor (%82): duyulan 'kimse konuşmaz çünkü'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_030 `SES_CUMLE` Cümle anlaşılmıyor (%75): duyulan 'saat tam  oldu yer'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_031 `SES_CUMLE` Cümle anlaşılmıyor (%84): duyulan 'yer titredi bir'. Bu cümle yeniden seslendirilmeli.
+- **CRITICAL** SCENE_014 `GOR_RENK` Videodaki karakter renkleri kütüphanedeki modelle %42 uyuşuyor. Doğru karakterle yeniden çizilmeli.
+- **CRITICAL** SCENE_015 `GOR_RENK` Videodaki karakter renkleri kütüphanedeki modelle %4 uyuşuyor. Doğru karakterle yeniden çizilmeli.
+- **MAJOR** SCENE_030 `SES_CUMLE` Cümle anlaşılmıyor (%84): duyulan 'saat tam  oldu'. Bu cümle yeniden seslendirilmeli.
 - **MAJOR** SCENE_032 `SES_CUMLE` Cümle anlaşılmıyor (%80): duyulan 'bir adım bir'. Bu cümle yeniden seslendirilmeli.
 - **MAJOR** SCENE_043 `SES_CUMLE` Cümle anlaşılmıyor (%37): duyulan 'sonra'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_045 `SES_CUMLE` Cümle anlaşılmıyor (%30): duyulan 'o zaman'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_046 `SES_CUMLE` Cümle anlaşılmıyor (%81): duyulan 'bir şey fark ettim'. Bu cümle yeniden seslendirilmeli.
+- **MAJOR** SCENE_045 `SES_CUMLE` Cümle anlaşılmıyor (%22): duyulan 'izlediğiniz için teşekkür ederim'. Bu cümle yeniden seslendirilmeli.
 - **MAJOR** SCENE_052 `SES_CUMLE` Cümle anlaşılmıyor (%84): duyulan 'yatak boştu bir'. Bu cümle yeniden seslendirilmeli.
+- **MAJOR** SCENE_060 `SES_CUMLE` Cümle anlaşılmıyor (%84): duyulan 'ama ben peçimden kuştu'. Bu cümle yeniden seslendirilmeli.
+- **MAJOR** SCENE_066 `SES_CUMLE` Cümle anlaşılmıyor (%65): duyulan 'şimdi daha atıp dağılıyordu'. Bu cümle yeniden seslendirilmeli.
 - **MAJOR** SCENE_068 `SES_CUMLE` Cümle anlaşılmıyor (%63): duyulan 'ne var hiç'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_069 `SES_CUMLE` Cümle anlaşılmıyor (%82): duyulan 'ucağı bir dalga yükseldi dev'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_071 `SES_CUMLE` Cümle anlaşılmıyor (%75): duyulan 'o da üstüne yıkıldı sonra'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_073 `SES_CUMLE` Cümle anlaşılmıyor (%75): duyulan 'dev yoktu defne'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_076 `SES_CUMLE` Cümle anlaşılmıyor (%83): duyulan 'bir dakika iki'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_077 `SES_CUMLE` Cümle anlaşılmıyor (%76): duyulan 'iki dakika sonra'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_094 `SES_CUMLE` Cümle anlaşılmıyor (%82): duyulan 'dev bizi korkutmuyormuş bizi'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_101 `SES_CUMLE` Cümle anlaşılmıyor (%24): duyulan '   ama'. Bu cümle yeniden seslendirilmeli.
-- **MAJOR** SCENE_105 `SES_CUMLE` Cümle anlaşılmıyor (%68): duyulan 'demin onlar dedi'. Bu cümle yeniden seslendirilmeli.
+- **MAJOR** SCENE_070 `SES_CUMLE` Cümle anlaşılmıyor (%75): duyulan 'defne bize girdi'. Bu cümle yeniden seslendirilmeli.
+- **MAJOR** SCENE_072 `SES_CUMLE` Cümle anlaşılmıyor (%71): duyulan 'hizler her şey sustu ne'. Bu cümle yeniden seslendirilmeli.
+- **MAJOR** SCENE_073 `SES_CUMLE` Cümle anlaşılmıyor (%60): duyulan 'ne yoktu defne'. Bu cümle yeniden seslendirilmeli.
+- **MAJOR** SCENE_081 `SES_CUMLE` Cümle anlaşılmıyor (%74): duyulan 'gülümsedi o ölmüş'. Bu cümle yeniden seslendirilmeli.
+- **MAJOR** SCENE_095 `SES_CUMLE` Cümle anlaşılmıyor (%75): duyulan 'bizi koruyormuş anneannem'. Bu cümle yeniden seslendirilmeli.
+- **MAJOR** SCENE_101 `SES_CUMLE` Cümle anlaşılmıyor (%45): duyulan 'on üç on üç on üç ama'. Bu cümle yeniden seslendirilmeli.
+- **MAJOR** SCENE_105 `SES_CUMLE` Cümle anlaşılmıyor (%52): duyulan 'benim onları değil'. Bu cümle yeniden seslendirilmeli.
 
-Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SCENE_031, SCENE_032, SCENE_037, SCENE_043, SCENE_045, SCENE_046, SCENE_052, SCENE_067, SCENE_068, SCENE_069, SCENE_071, SCENE_073, SCENE_076, SCENE_077, SCENE_094, SCENE_101, SCENE_105
+Yeniden render edilecek sahneler: SCENE_014, SCENE_015, SCENE_030, SCENE_032, SCENE_043, SCENE_045, SCENE_052, SCENE_060, SCENE_066, SCENE_068, SCENE_070, SCENE_072, SCENE_073, SCENE_081, SCENE_095, SCENE_101, SCENE_105
 
 ## Ölçümler
 
@@ -90,12 +86,14 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   "SCENE_041 KAM_KADRAJ: Çok yakın yüz",
   "SCENE_041 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
   "SCENE_046 KAM_KADRAJ: Omuz üstünden çekim",
+  "SCENE_055 GOR_NESNE PROP_027: Yarı saydam ıslak iz: ölçüm saydamı saymaz, karede gözle doğrulandı",
+  "SCENE_056 GOR_NESNE PROP_027: Yarı saydam ıslak iz: ölçüm saydamı saymaz, karede gözle doğrulandı",
   "SCENE_059 KAM_KADRAJ: Kaçışan kalabalık",
   "SCENE_062 KAM_KADRAJ: Özne yere basan çizme",
+  "SCENE_071 KAM_ENGEL: Sıçrayan su kısa süre öne geçer",
   "SCENE_078 KAM_KADRAJ: El sudan kadraja girer",
   "SCENE_080 KAM_ENGEL: Sarılma",
   "SCENE_093 KAM_KADRAJ: Özne penceredeki dev",
-  "SCENE_096 KAM_ENGEL: Dev elini uzatır, anneanne tutar",
   "SCENE_097 GOR_NESNE PROP_001_LANTERN: Fener yalnızca ışık kaynağı, kadraj dışında",
   "SCENE_098 KAM_KADRAJ: Kazan, dev ve aşçı birlikte",
   "SCENE_100 KAM_KADRAJ: Dev ve çocuklar birlikte",
@@ -125,8 +123,8 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
    "uyum": null
   },
   "SCENE_003": {
-   "ornek": 463,
-   "uyum": 0.74
+   "ornek": 405,
+   "uyum": 0.94
   },
   "SCENE_004": {
    "ornek": 0,
@@ -158,7 +156,7 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_011": {
    "ornek": 101,
-   "uyum": 0.76
+   "uyum": 0.84
   },
   "SCENE_012": {
    "ornek": 181,
@@ -166,27 +164,27 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_013": {
    "ornek": 493,
-   "uyum": 0.91
+   "uyum": 0.9
   },
   "SCENE_014": {
-   "ornek": 296,
-   "uyum": 0.03
+   "ornek": 496,
+   "uyum": 0.43
   },
   "SCENE_015": {
-   "ornek": 187,
-   "uyum": 0.01
+   "ornek": 189,
+   "uyum": 0.04
   },
   "SCENE_016": {
-   "ornek": 591,
+   "ornek": 775,
    "uyum": 0.99
   },
   "SCENE_017": {
-   "ornek": 267,
-   "uyum": 0.6
+   "ornek": 268,
+   "uyum": 0.94
   },
   "SCENE_018": {
-   "ornek": 407,
-   "uyum": 0.93
+   "ornek": 413,
+   "uyum": 0.94
   },
   "SCENE_019": {
    "ornek": 0,
@@ -194,34 +192,34 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_020": {
    "ornek": 253,
-   "uyum": 0.95
+   "uyum": 0.96
   },
   "SCENE_021": {
    "ornek": 279,
-   "uyum": 0.98
+   "uyum": 0.99
   },
   "SCENE_022": {
    "ornek": 913,
-   "uyum": 0.98
+   "uyum": 0.99
   },
   "SCENE_023": {
-   "ornek": 996,
-   "uyum": 0.96
+   "ornek": 839,
+   "uyum": 0.98
   },
   "SCENE_024": {
-   "ornek": 186,
-   "uyum": 0.77
+   "ornek": 298,
+   "uyum": 0.96
   },
   "SCENE_025": {
-   "ornek": 350,
+   "ornek": 386,
    "uyum": 0.97
   },
   "SCENE_026": {
-   "ornek": 287,
+   "ornek": 467,
    "uyum": 0.99
   },
   "SCENE_027": {
-   "ornek": 596,
+   "ornek": 719,
    "uyum": 0.99
   },
   "SCENE_028": {
@@ -237,8 +235,8 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
    "uyum": null
   },
   "SCENE_031": {
-   "ornek": 274,
-   "uyum": 0.69
+   "ornek": 354,
+   "uyum": 0.87
   },
   "SCENE_032": {
    "ornek": 0,
@@ -249,15 +247,15 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
    "uyum": null
   },
   "SCENE_034": {
-   "ornek": 78,
-   "uyum": 0.99
+   "ornek": 83,
+   "uyum": 0.96
   },
   "SCENE_035": {
    "ornek": 0,
    "uyum": null
   },
   "SCENE_036": {
-   "ornek": 27,
+   "ornek": 102,
    "uyum": 0.96
   },
   "SCENE_037": {
@@ -265,20 +263,20 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
    "uyum": null
   },
   "SCENE_038": {
-   "ornek": 409,
-   "uyum": 0.74
+   "ornek": 464,
+   "uyum": 0.97
   },
   "SCENE_039": {
    "ornek": 0,
    "uyum": null
   },
   "SCENE_040": {
-   "ornek": 131,
-   "uyum": 0.98
+   "ornek": 190,
+   "uyum": 0.95
   },
   "SCENE_041": {
-   "ornek": 332,
-   "uyum": 0.7
+   "ornek": 467,
+   "uyum": 0.97
   },
   "SCENE_042": {
    "ornek": 0,
@@ -294,19 +292,19 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_045": {
    "ornek": 170,
-   "uyum": 0.84
+   "uyum": 0.94
   },
   "SCENE_046": {
-   "ornek": 214,
-   "uyum": 1.0
+   "ornek": 346,
+   "uyum": 0.94
   },
   "SCENE_047": {
    "ornek": 0,
    "uyum": null
   },
   "SCENE_048": {
-   "ornek": 349,
-   "uyum": 0.7
+   "ornek": 532,
+   "uyum": 0.95
   },
   "SCENE_049": {
    "ornek": 0,
@@ -330,7 +328,7 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_054": {
    "ornek": 86,
-   "uyum": 0.95
+   "uyum": 0.94
   },
   "SCENE_055": {
    "ornek": 0,
@@ -354,7 +352,7 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_060": {
    "ornek": 72,
-   "uyum": 0.85
+   "uyum": 0.81
   },
   "SCENE_061": {
    "ornek": 48,
@@ -362,7 +360,7 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_062": {
    "ornek": 133,
-   "uyum": 0.85
+   "uyum": 0.84
   },
   "SCENE_063": {
    "ornek": 8,
@@ -374,7 +372,7 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_065": {
    "ornek": 26,
-   "uyum": 0.88
+   "uyum": 0.96
   },
   "SCENE_066": {
    "ornek": 329,
@@ -402,7 +400,7 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_072": {
    "ornek": 328,
-   "uyum": 0.85
+   "uyum": 0.88
   },
   "SCENE_073": {
    "ornek": 0,
@@ -413,7 +411,7 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
    "uyum": null
   },
   "SCENE_075": {
-   "ornek": 485,
+   "ornek": 423,
    "uyum": 0.94
   },
   "SCENE_076": {
@@ -421,31 +419,31 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
    "uyum": 0.76
   },
   "SCENE_077": {
-   "ornek": 554,
-   "uyum": 0.94
+   "ornek": 517,
+   "uyum": 0.95
   },
   "SCENE_078": {
-   "ornek": 1,
-   "uyum": 1.0
+   "ornek": 5,
+   "uyum": 0.8
   },
   "SCENE_079": {
-   "ornek": 97,
-   "uyum": 0.93
+   "ornek": 135,
+   "uyum": 0.97
   },
   "SCENE_080": {
-   "ornek": 57,
-   "uyum": 0.96
+   "ornek": 99,
+   "uyum": 0.95
   },
   "SCENE_081": {
    "ornek": 0,
    "uyum": null
   },
   "SCENE_082": {
-   "ornek": 341,
+   "ornek": 312,
    "uyum": 0.91
   },
   "SCENE_083": {
-   "ornek": 763,
+   "ornek": 654,
    "uyum": 0.99
   },
   "SCENE_084": {
@@ -457,7 +455,7 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
    "uyum": 0.98
   },
   "SCENE_086": {
-   "ornek": 498,
+   "ornek": 436,
    "uyum": 0.98
   },
   "SCENE_087": {
@@ -497,24 +495,24 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
    "uyum": null
   },
   "SCENE_096": {
-   "ornek": 28,
-   "uyum": 0.86
+   "ornek": 120,
+   "uyum": 0.92
   },
   "SCENE_097": {
-   "ornek": 290,
-   "uyum": 0.69
+   "ornek": 315,
+   "uyum": 0.71
   },
   "SCENE_098": {
-   "ornek": 26,
-   "uyum": 0.96
+   "ornek": 29,
+   "uyum": 0.93
   },
   "SCENE_099": {
    "ornek": 825,
    "uyum": 0.98
   },
   "SCENE_100": {
-   "ornek": 179,
-   "uyum": 0.92
+   "ornek": 172,
+   "uyum": 0.91
   },
   "SCENE_101": {
    "ornek": 0,
@@ -534,88 +532,88 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_105": {
    "ornek": 217,
-   "uyum": 0.93
+   "uyum": 0.92
   }
  },
  "kamera": {
   "SCENE_001": {
    "hareket": "path",
-   "olcek_degisimi": 1.32,
+   "olcek_degisimi": 1.33,
    "kayma": 0.27,
    "olcum": 13
   },
   "SCENE_002": {
    "hareket": "path",
-   "olcek_degisimi": 1.11,
+   "olcek_degisimi": 1.12,
    "kayma": 0.16,
    "olcum": 13
   },
   "SCENE_003": {
    "hareket": "path",
-   "olcek_degisimi": 0.99,
-   "kayma": 0.04,
+   "olcek_degisimi": 1.02,
+   "kayma": 0.01,
    "olcum": 1,
    "not": "arka plan yetersiz, videodan ölçülemedi; geometriden doğrulandı"
   },
   "SCENE_004": {
    "hareket": "path",
-   "olcek_degisimi": 1.87,
+   "olcek_degisimi": 1.93,
    "kayma": 0.1,
    "olcum": 14
   },
   "SCENE_005": {
    "hareket": "path",
-   "olcek_degisimi": 1.15,
-   "kayma": 0.28,
+   "olcek_degisimi": 1.14,
+   "kayma": 0.27,
    "olcum": 12
   },
   "SCENE_006": {
    "hareket": "path",
-   "olcek_degisimi": 1.73,
-   "kayma": 0.35,
+   "olcek_degisimi": 2.13,
+   "kayma": 0.37,
    "olcum": 12
   },
   "SCENE_007": {
    "hareket": "path",
-   "olcek_degisimi": 1.51,
-   "kayma": 0.13,
+   "olcek_degisimi": 1.45,
+   "kayma": 0.12,
    "olcum": 13
   },
   "SCENE_008": {
    "hareket": "path",
-   "olcek_degisimi": 1.03,
-   "kayma": 0.9,
+   "olcek_degisimi": 1.07,
+   "kayma": 0.89,
    "olcum": 11
   },
   "SCENE_009": {
    "hareket": "path",
-   "olcek_degisimi": 1.06,
-   "kayma": 0.23,
+   "olcek_degisimi": 1.08,
+   "kayma": 0.24,
    "olcum": 13
   },
   "SCENE_010": {
    "hareket": "path",
-   "olcek_degisimi": 1.77,
-   "kayma": 0.54,
+   "olcek_degisimi": 1.66,
+   "kayma": 0.52,
    "olcum": 12
   },
   "SCENE_011": {
    "hareket": "path",
-   "olcek_degisimi": 1.01,
+   "olcek_degisimi": 0.99,
    "kayma": 0.51,
    "olcum": 12
   },
   "SCENE_012": {
    "hareket": "path",
-   "olcek_degisimi": 1.09,
-   "kayma": 0.34,
+   "olcek_degisimi": 1.32,
+   "kayma": 0.36,
    "olcum": 10
   },
   "SCENE_013": {
    "hareket": "path",
-   "olcek_degisimi": 1.07,
-   "kayma": 0.12,
-   "olcum": 6
+   "olcek_degisimi": 1.16,
+   "kayma": 0.09,
+   "olcum": 5
   },
   "SCENE_014": {
    "hareket": "path",
@@ -626,8 +624,8 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_015": {
    "hareket": "path",
-   "olcek_degisimi": 0.96,
-   "kayma": 0.07,
+   "olcek_degisimi": 1.11,
+   "kayma": 0.08,
    "olcum": 14
   },
   "SCENE_016": {
@@ -639,7 +637,7 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_017": {
    "hareket": "path",
-   "olcek_degisimi": 1.45,
+   "olcek_degisimi": 1.47,
    "kayma": 0.06,
    "olcum": 12
   },
@@ -652,20 +650,20 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_019": {
    "hareket": "path",
-   "olcek_degisimi": 3.0,
-   "kayma": 0.66,
-   "olcum": 12
+   "olcek_degisimi": 3.83,
+   "kayma": 0.79,
+   "olcum": 13
   },
   "SCENE_020": {
    "hareket": "path",
-   "olcek_degisimi": 1.28,
-   "kayma": 0.25,
+   "olcek_degisimi": 1.32,
+   "kayma": 0.26,
    "olcum": 13
   },
   "SCENE_021": {
    "hareket": "path",
-   "olcek_degisimi": 1.63,
-   "kayma": 0.45,
+   "olcek_degisimi": 2.0,
+   "kayma": 0.43,
    "olcum": 13
   },
   "SCENE_022": {
@@ -685,13 +683,12 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   "SCENE_024": {
    "hareket": "path",
    "olcek_degisimi": 1.06,
-   "kayma": 0.01,
-   "olcum": 3,
-   "not": "arka plan yetersiz, videodan ölçülemedi; geometriden doğrulandı"
+   "kayma": 0.02,
+   "olcum": 4
   },
   "SCENE_025": {
    "hareket": "path",
-   "olcek_degisimi": 1.2,
+   "olcek_degisimi": 1.18,
    "kayma": 0.12,
    "olcum": 11
   },
@@ -711,45 +708,45 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_028": {
    "hareket": "path",
-   "olcek_degisimi": 1.02,
+   "olcek_degisimi": 1.03,
    "kayma": 0.19,
    "olcum": 13
   },
   "SCENE_029": {
    "hareket": "path",
-   "olcek_degisimi": 0.84,
-   "kayma": 0.66,
+   "olcek_degisimi": 1.14,
+   "kayma": 0.58,
    "olcum": 13
   },
   "SCENE_030": {
    "hareket": "path",
-   "olcek_degisimi": 1.71,
-   "kayma": 0.07,
+   "olcek_degisimi": 1.7,
+   "kayma": 0.08,
    "olcum": 14
   },
   "SCENE_031": {
    "hareket": "path",
    "olcek_degisimi": 1.07,
-   "kayma": 0.01,
+   "kayma": 0.02,
    "olcum": 2,
    "not": "arka plan yetersiz, videodan ölçülemedi; geometriden doğrulandı"
   },
   "SCENE_032": {
    "hareket": "path",
-   "olcek_degisimi": 1.06,
-   "kayma": 0.25,
+   "olcek_degisimi": 0.88,
+   "kayma": 0.26,
    "olcum": 8
   },
   "SCENE_033": {
    "hareket": "path",
-   "olcek_degisimi": 0.99,
-   "kayma": 0.19,
+   "olcek_degisimi": 1.01,
+   "kayma": 0.21,
    "olcum": 8
   },
   "SCENE_034": {
    "hareket": "path",
-   "olcek_degisimi": 1.14,
-   "kayma": 0.2,
+   "olcek_degisimi": 1.13,
+   "kayma": 0.19,
    "olcum": 13
   },
   "SCENE_035": {
@@ -768,7 +765,7 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_037": {
    "hareket": "path",
-   "olcek_degisimi": 1.22,
+   "olcek_degisimi": 1.21,
    "kayma": 0.32,
    "olcum": 5
   },
@@ -781,13 +778,13 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_039": {
    "hareket": "path",
-   "olcek_degisimi": 1.56,
+   "olcek_degisimi": 1.59,
    "kayma": 0.07,
    "olcum": 12
   },
   "SCENE_040": {
    "hareket": "path",
-   "olcek_degisimi": 1.22,
+   "olcek_degisimi": 1.2,
    "kayma": 0.2,
    "olcum": 13
   },
@@ -812,8 +809,8 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_044": {
    "hareket": "path",
-   "olcek_degisimi": 1.02,
-   "kayma": 0.5,
+   "olcek_degisimi": 1.03,
+   "kayma": 0.52,
    "olcum": 10
   },
   "SCENE_045": {
@@ -824,14 +821,14 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_046": {
    "hareket": "path",
-   "olcek_degisimi": 1.03,
+   "olcek_degisimi": 1.09,
    "kayma": 0.5,
    "olcum": 14
   },
   "SCENE_047": {
    "hareket": "path",
-   "olcek_degisimi": 1.04,
-   "kayma": 0.08,
+   "olcek_degisimi": 0.99,
+   "kayma": 0.1,
    "olcum": 12
   },
   "SCENE_048": {
@@ -843,147 +840,147 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_049": {
    "hareket": "path",
-   "olcek_degisimi": 1.61,
-   "kayma": 0.35,
+   "olcek_degisimi": 1.64,
+   "kayma": 0.36,
    "olcum": 12
   },
   "SCENE_050": {
    "hareket": "path",
    "olcek_degisimi": 1.06,
-   "kayma": 0.15,
+   "kayma": 0.2,
    "olcum": 14
   },
   "SCENE_051": {
    "hareket": "path",
-   "olcek_degisimi": 1.26,
-   "kayma": 0.15,
+   "olcek_degisimi": 1.22,
+   "kayma": 0.14,
    "olcum": 11
   },
   "SCENE_052": {
    "hareket": "path",
-   "olcek_degisimi": 1.57,
+   "olcek_degisimi": 1.53,
    "kayma": 0.02,
    "olcum": 10
   },
   "SCENE_053": {
    "hareket": "path",
-   "olcek_degisimi": 1.45,
-   "kayma": 0.07,
+   "olcek_degisimi": 1.44,
+   "kayma": 0.06,
    "olcum": 12
   },
   "SCENE_054": {
    "hareket": "path",
-   "olcek_degisimi": 1.94,
-   "kayma": 0.07,
+   "olcek_degisimi": 1.9,
+   "kayma": 0.06,
    "olcum": 15
   },
   "SCENE_055": {
    "hareket": "path",
-   "olcek_degisimi": 1.33,
-   "kayma": 0.45,
+   "olcek_degisimi": 1.32,
+   "kayma": 0.46,
    "olcum": 14
   },
   "SCENE_056": {
    "hareket": "path",
-   "olcek_degisimi": 2.09,
-   "kayma": 0.39,
+   "olcek_degisimi": 2.32,
+   "kayma": 0.4,
    "olcum": 12
   },
   "SCENE_057": {
    "hareket": "path",
-   "olcek_degisimi": 0.58,
-   "kayma": 0.26,
+   "olcek_degisimi": 0.61,
+   "kayma": 0.27,
    "olcum": 12
   },
   "SCENE_058": {
    "hareket": "path",
-   "olcek_degisimi": 1.47,
-   "kayma": 0.2,
+   "olcek_degisimi": 1.51,
+   "kayma": 0.19,
    "olcum": 11
   },
   "SCENE_059": {
    "hareket": "path",
-   "olcek_degisimi": 1.26,
+   "olcek_degisimi": 1.29,
    "kayma": 0.32,
    "olcum": 9
   },
   "SCENE_060": {
    "hareket": "path",
-   "olcek_degisimi": 0.99,
+   "olcek_degisimi": 1.0,
    "kayma": 0.65,
    "olcum": 12
   },
   "SCENE_061": {
    "hareket": "path",
-   "olcek_degisimi": 0.76,
-   "kayma": 0.29,
+   "olcek_degisimi": 0.8,
+   "kayma": 0.23,
    "olcum": 12
   },
   "SCENE_062": {
    "hareket": "path",
-   "olcek_degisimi": 0.97,
-   "kayma": 0.24,
+   "olcek_degisimi": 1.01,
+   "kayma": 0.27,
    "olcum": 13
   },
   "SCENE_063": {
    "hareket": "path",
    "olcek_degisimi": 1.5,
-   "kayma": 0.08,
+   "kayma": 0.07,
    "olcum": 13
   },
   "SCENE_064": {
    "hareket": "path",
-   "olcek_degisimi": 1.09,
-   "kayma": 0.03,
+   "olcek_degisimi": 0.81,
+   "kayma": 0.08,
    "olcum": 5
   },
   "SCENE_065": {
    "hareket": "path",
-   "olcek_degisimi": 0.38,
-   "kayma": 0.09,
+   "olcek_degisimi": 0.52,
+   "kayma": 0.14,
    "olcum": 14
   },
   "SCENE_066": {
    "hareket": "path",
-   "olcek_degisimi": 0.96,
+   "olcek_degisimi": 1.07,
    "kayma": 0.08,
    "olcum": 3,
    "not": "arka plan yetersiz, videodan ölçülemedi; geometriden doğrulandı"
   },
   "SCENE_067": {
    "hareket": "path",
-   "olcek_degisimi": 1.0,
-   "kayma": 0.03,
+   "olcek_degisimi": 1.28,
+   "kayma": 0.35,
    "olcum": 13
   },
   "SCENE_068": {
    "hareket": "path",
-   "olcek_degisimi": 0.93,
-   "kayma": 0.33,
+   "olcek_degisimi": 0.87,
+   "kayma": 0.37,
    "olcum": 10
   },
   "SCENE_069": {
    "hareket": "path",
-   "olcek_degisimi": 1.05,
-   "kayma": 0.37,
+   "olcek_degisimi": 1.04,
+   "kayma": 0.38,
    "olcum": 15
   },
   "SCENE_070": {
    "hareket": "path",
-   "olcek_degisimi": 1.19,
+   "olcek_degisimi": 1.2,
    "kayma": 0.55,
    "olcum": 11
   },
   "SCENE_071": {
    "hareket": "path",
-   "olcek_degisimi": 0.9,
-   "kayma": 0.3,
+   "olcek_degisimi": 1.02,
+   "kayma": 0.29,
    "olcum": 15
   },
   "SCENE_072": {
    "hareket": "path",
-   "olcek_degisimi": 0.96,
-   "kayma": 0.14,
+   "olcek_degisimi": 1.04,
+   "kayma": 0.11,
    "olcum": 12
   },
   "SCENE_073": {
@@ -996,18 +993,18 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   "SCENE_074": {
    "hareket": "path",
    "olcek_degisimi": 1.16,
-   "kayma": 0.1,
+   "kayma": 0.11,
    "olcum": 11
   },
   "SCENE_075": {
    "hareket": "path",
-   "olcek_degisimi": 1.12,
-   "kayma": 0.04,
-   "olcum": 6
+   "olcek_degisimi": 1.15,
+   "kayma": 0.05,
+   "olcum": 7
   },
   "SCENE_076": {
    "hareket": "path",
-   "olcek_degisimi": 1.05,
+   "olcek_degisimi": 1.06,
    "kayma": 0.02,
    "olcum": 10
   },
@@ -1020,20 +1017,20 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_078": {
    "hareket": "path",
-   "olcek_degisimi": 2.02,
-   "kayma": 0.21,
+   "olcek_degisimi": 1.71,
+   "kayma": 0.29,
    "olcum": 13
   },
   "SCENE_079": {
    "hareket": "path",
-   "olcek_degisimi": 1.17,
-   "kayma": 0.2,
+   "olcek_degisimi": 1.36,
+   "kayma": 0.15,
    "olcum": 14
   },
   "SCENE_080": {
    "hareket": "path",
-   "olcek_degisimi": 1.17,
-   "kayma": 0.15,
+   "olcek_degisimi": 1.06,
+   "kayma": 0.17,
    "olcum": 13
   },
   "SCENE_081": {
@@ -1044,9 +1041,9 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_082": {
    "hareket": "path",
-   "olcek_degisimi": 0.96,
-   "kayma": 0.65,
-   "olcum": 12
+   "olcek_degisimi": 1.25,
+   "kayma": 0.19,
+   "olcum": 11
   },
   "SCENE_083": {
    "hareket": "path",
@@ -1057,8 +1054,8 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_084": {
    "hareket": "path",
-   "olcek_degisimi": 1.14,
-   "kayma": 0.13,
+   "olcek_degisimi": 1.13,
+   "kayma": 0.12,
    "olcum": 15
   },
   "SCENE_085": {
@@ -1071,43 +1068,43 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   "SCENE_086": {
    "hareket": "path",
    "olcek_degisimi": 1.08,
-   "kayma": 0.15,
+   "kayma": 0.14,
    "olcum": 10
   },
   "SCENE_087": {
    "hareket": "path",
-   "olcek_degisimi": 1.11,
-   "kayma": 0.42,
+   "olcek_degisimi": 1.1,
+   "kayma": 0.44,
    "olcum": 13
   },
   "SCENE_088": {
    "hareket": "path",
-   "olcek_degisimi": 1.83,
+   "olcek_degisimi": 1.84,
    "kayma": 0.28,
    "olcum": 12
   },
   "SCENE_089": {
    "hareket": "path",
-   "olcek_degisimi": 1.6,
-   "kayma": 0.28,
-   "olcum": 12
+   "olcek_degisimi": 1.41,
+   "kayma": 0.32,
+   "olcum": 10
   },
   "SCENE_090": {
    "hareket": "path",
-   "olcek_degisimi": 1.05,
-   "kayma": 0.02,
+   "olcek_degisimi": 1.04,
+   "kayma": 0.03,
    "olcum": 2,
    "not": "arka plan yetersiz, videodan ölçülemedi; geometriden doğrulandı"
   },
   "SCENE_091": {
    "hareket": "path",
-   "olcek_degisimi": 1.6,
-   "kayma": 0.22,
+   "olcek_degisimi": 1.58,
+   "kayma": 0.21,
    "olcum": 11
   },
   "SCENE_092": {
    "hareket": "path",
-   "olcek_degisimi": 1.73,
+   "olcek_degisimi": 1.78,
    "kayma": 0.26,
    "olcum": 12
   },
@@ -1119,87 +1116,184 @@ Yeniden render edilecek sahneler: SCENE_003, SCENE_014, SCENE_015, SCENE_030, SC
   },
   "SCENE_094": {
    "hareket": "path",
-   "olcek_degisimi": 1.13,
+   "olcek_degisimi": 1.12,
    "kayma": 0.07,
    "olcum": 13
   },
   "SCENE_095": {
    "hareket": "path",
-   "olcek_degisimi": 0.91,
-   "kayma": 0.12,
+   "olcek_degisimi": 0.92,
+   "kayma": 0.13,
    "olcum": 12
   },
   "SCENE_096": {
    "hareket": "path",
    "olcek_degisimi": 1.15,
-   "kayma": 0.07,
+   "kayma": 0.13,
    "olcum": 13
   },
   "SCENE_097": {
    "hareket": "path",
    "olcek_degisimi": 1.19,
-   "kayma": 0.19,
+   "kayma": 0.17,
    "olcum": 9
   },
   "SCENE_098": {
    "hareket": "path",
-   "olcek_degisimi": 0.78,
-   "kayma": 0.17,
+   "olcek_degisimi": 0.9,
+   "kayma": 0.07,
    "olcum": 13
   },
   "SCENE_099": {
    "hareket": "path",
-   "olcek_degisimi": 1.0,
-   "kayma": 0.01,
-   "olcum": 1,
+   "olcek_degisimi": 1.01,
+   "kayma": 0.03,
+   "olcum": 2,
    "not": "arka plan yetersiz, videodan ölçülemedi; geometriden doğrulandı"
   },
   "SCENE_100": {
    "hareket": "path",
-   "olcek_degisimi": 1.24,
-   "kayma": 0.63,
+   "olcek_degisimi": 1.25,
+   "kayma": 0.62,
    "olcum": 13
   },
   "SCENE_101": {
    "hareket": "path",
-   "olcek_degisimi": 1.14,
-   "kayma": 0.46,
+   "olcek_degisimi": 1.12,
+   "kayma": 0.47,
    "olcum": 12
   },
   "SCENE_102": {
    "hareket": "path",
-   "olcek_degisimi": 1.63,
-   "kayma": 0.39,
+   "olcek_degisimi": 1.69,
+   "kayma": 0.4,
    "olcum": 14
   },
   "SCENE_103": {
    "hareket": "path",
-   "olcek_degisimi": 1.47,
-   "kayma": 0.57,
+   "olcek_degisimi": 1.43,
+   "kayma": 0.55,
    "olcum": 13
   },
   "SCENE_104": {
    "hareket": "path",
-   "olcek_degisimi": 0.91,
-   "kayma": 1.31,
-   "olcum": 12
+   "olcek_degisimi": 0.81,
+   "kayma": 1.27,
+   "olcum": 11
   },
   "SCENE_105": {
    "hareket": "path",
-   "olcek_degisimi": 1.41,
-   "kayma": 0.15,
-   "olcum": 7
+   "olcek_degisimi": 1.55,
+   "kayma": 0.42,
+   "olcum": 8
   }
  },
  "ses": {
-  "lufs": -14.1,
-  "tepe": -1.3,
-  "benzerlik": 0.977,
-  "duyulan": "kasabamızda gece olunca perdeler kapanır bütün ışıklar söner kimse konuşmaz çünkü saat da o gelir önce yerler titrer sonra bardaklar şıngırdar sonra koca bir gölge sokağa kaplar adı uzun dev evlerden bile uzun her gece bütün pencerelere tek tek bakar kimse neden baktığını bilmez aşçı çocuk aradığını söyler kaptan acıktığını söyler anneannemse hiçbir şey söylemez sadece perdeyi kapatır kural çok basit perdeyi sakın açma ona sakın bakma çünkü sen onu görürsen o da seni görür bir keresinde balıkçı perdesini açık unuttu sabah kapısında kocaman bir ayak izi vardı o günden beri hiç konuşmuyor sadece parmaklarıyla sayı sayıyor ben hiç bakmadım ama arkadaşım defne onu çok merak ediyordu belki de yalnızdır derdi ben ona gülmüştüm ama bir gece her şey değişti o gece fırtına vardı saat tam  oldu yer titredi bir adım bir adım daha sonra tam evimizin önünde durdu perdenin arkasında nefesini duydum elim perdeye gitti sadece bir parmak araladım ve onu gördüm kocaman sapsarı bir göz bana bakıyordu bağırmak istedim ama sesim çıkmadı dev parmağını kaldırdı sonra yan eve geçti o zaman bir şey fark ettim parmağıyla pencerelerdeki çocukları gösteriyordu donup kaldım dev bizi yemek istemiyordu dev bizi sayıyordu son pencereye geldi yatak boştu bir çocuk eksikti küçük defne evde yoktu yerde ıslak ayak izleri vardı hizler denize gidiyordu dev başını kaldırdım öyle bir bağırdı ki bütün canlar titredi herkes saklandı ama ben peşinden koştum dev denize doğru yürüyordu her adımında yer sarsılıyordu dalgaların arasında minicik bir kayık vardı defne o kayığın içindeydi akınca onu açığa sürüklemişti yuvat diye bağırıyordu ama kimse onu duymuyordu ne var hiç ucağı bir dalga yükseldi dev denize girdi o da üstüne yıkıldı sonra her şey sustu dev yoktu defne de yoktu iskelede bekledim bir dakika iki dakika sonra sudan kocaman bir el çıktı avucunda defne vardı onu yavaşça yere bıraktı ve gülümsedi o ölçü kasabalılar fenerlerle koşup geldi aşçı canavar diye bağırdı defne devin önüne geçti dokunmayın dedi o beni kurtardı herkes sustu anneannem kalabalığın arasından çıktı elinde eski bir fotoğraf vardı kırk yıl önce denizde bir çocuk kaybolmuş adı canmış devin oğluymuş o geceden beri her gece bizi sayıyormuş hepimiz evde miyiz diye yani dev bizi korkutmuyormuş bizi koruyormuş anneannem devin parmağını tuttu artık kimse perdesini kapatmıyor aşçı ona kazanla çorba pişiriyor balıkçı yeniden konuşuyor dev geçerken bütün çocuklar el sallıyor    ama dün gece dev bizim sokakta durdu ve bir daha saydı kasabada  çocuk var demin onlar dedi",
+  "lufs": -14.0,
+  "tepe": -1.4,
+  "benzerlik": 0.964,
+  "duyulan": "kasabamızda gece olunca perdeler kapanır bütün ışıklar söner kimse konuşmaz çünkü saat da o gelir önce yerler titrer sonra bardaklar şıngırdar sonra koca bir gölge sokağa kaplar adı uzun dev evlerden bile uzun her gece bütün pencerelere tek tek bakar kimse neden baktığını bilmez aşçı çocuk aradığını söyler kaptan acıktığını söyler anneannemse hiçbir şey söylemez sadece perdeyi kapatır kural çok basit perdeyi sakın açma ona sakın bakma çünkü sen onu görürsen o da seni görür bir keresinde balıkçı perdesini açık unuttu sabah kapısında kocaman bir ayak izi vardı o günden beri hiç konuşmuyor sadece parmaklarıyla sayı sayıyor ben hiç bakmadım ama arkadaşım defne onu çok merak ediyordu belki de yalnızdır derdi ben ona gülmüştüm ama bir gece her şey değişti o gece fırtınamardı saat tam  oldu yer titredi bir adım bir adım daha sonra tam evimizin önünde durdu perdenin arkasından nefesini duydu elin perdeye gitti sadece bir parmak araladı ve onu gördüm kocaman sapsarı bir göz bana bakıyordu bağırmak istedim ama sesim çıkmadı def parmağını kaldırdı sonra yan eve geçti o zaman bir şey fark ettim parmağıyla pencerelerdeki çocukları gösteriyordu dolup kaldım dev bizi yemek istemiyordu dev bizi sayıyordu son pencereye geldi yatak boştu bir çocuk eksikti küçük defne evde yoktu yerde ıslak ayak izleri vardı hizler denize gidiyordu dev başını kaldırdım öğle bir bağırdı gibi tüm canlar titredi herkes saklandı ama ben bir şeyden koştum dev denize doğru yürüyordu her adımında yer sarsılıyordu dalgaların arasında minicik bir kıyık vardı defne o kıyığın içindeydi akınca onu açığa sürüklemişti şimdi daha atıp dağılıyordu ama kimse onu dönmüyordu ne var hiç uca bir dalga yükseldi defne bize girdi orada üstüne yıkıldı hizler her şey sustu ne yoktu defne de yoktu iskelede bekledim bir dakika iki dakika sonra sudan kocaman bir el çıktı avucunda defne vardı onu yavaşça yere bıraktı ve gülümsedi o ölmüş kasabalılar fenerlerle koşup geldi aşçı canavar diye bağırdı defne devin önüne geçti dokunmayın dedi o beni kurtardı herkes sustu anneannem kalabalığın arasından çıktı elinde eski bir fotoğraf vardı kırk yıl önce denizde bir çocuk kaybolmuş adı canmış devin oğluymuş o geceden beri her gece bizi sayıyormuş hepimiz evde miyiz diye yani dev bizi korkutmuyormuş bizi koruyormuş anneannem devin parmağını tuttu artık kimse perdesini kapatmıyor aşçı ona kazanla çorba pişiriyor balıkçı yeniden konuşuyor dev geçerken bütün çocuklar el sallıyor on üç on üç on üç ama dün gece dev bizim sokakta durdu ve bir daha saydı kasabada on üç çocuk var benim onları değil",
   "altyazi_kayma": 0.0,
-  "en_kotu_kayma": 2.54,
-  "eslesen": 378,
+  "en_kotu_kayma": 0.68,
+  "eslesen": 362,
   "konusma_muzik_db": 12.5
+ },
+ "ikinci_dinleme": {
+  "SCENE_003": {
+   "beklenen": "kimse konuşmaz",
+   "duyulan": "kimse konuşmaz",
+   "oran": 1.0
+  },
+  "SCENE_030": {
+   "beklenen": "saat tam dokuz oldu",
+   "duyulan": "satan boku yoldum",
+   "oran": 0.72
+  },
+  "SCENE_031": {
+   "beklenen": "yer titredi",
+   "duyulan": "yer titredi",
+   "oran": 1.0
+  },
+  "SCENE_032": {
+   "beklenen": "bir adım",
+   "duyulan": "pılot",
+   "oran": 0.15
+  },
+  "SCENE_043": {
+   "beklenen": "sonra fısıldadı on bir",
+   "duyulan": "çeviri ve altyazı mk",
+   "oran": 0.29
+  },
+  "SCENE_045": {
+   "beklenen": "burada on iki",
+   "duyulan": "izlediğiniz için teşekkür ederim",
+   "oran": 0.22
+  },
+  "SCENE_046": {
+   "beklenen": "o zaman bir şey fark ettim",
+   "duyulan": "o zaman bir şey fark ettim",
+   "oran": 1.0
+  },
+  "SCENE_052": {
+   "beklenen": "yatak boştu",
+   "duyulan": "ya da boşlu",
+   "oran": 0.73
+  },
+  "SCENE_060": {
+   "beklenen": "ama ben peşinden koştum",
+   "duyulan": "ama ben peçimden kuştu",
+   "oran": 0.84
+  },
+  "SCENE_066": {
+   "beklenen": "imdat diye bağırıyordu",
+   "duyulan": "izlediğiniz için teşekkür ederim",
+   "oran": 0.07
+  },
+  "SCENE_068": {
+   "beklenen": "dev hariç",
+   "duyulan": "ı want you",
+   "oran": 0.21
+  },
+  "SCENE_070": {
+   "beklenen": "dev denize girdi",
+   "duyulan": "izlediğiniz için teşekkür ederim",
+   "oran": 0.29
+  },
+  "SCENE_072": {
+   "beklenen": "sonra her şey sustu",
+   "duyulan": "izlediğiniz için teşekkür ederim",
+   "oran": 0.2
+  },
+  "SCENE_073": {
+   "beklenen": "dev yoktu",
+   "duyulan": "evet",
+   "oran": 0.46
+  },
+  "SCENE_076": {
+   "beklenen": "bir dakika",
+   "duyulan": "bir dakika",
+   "oran": 1.0
+  },
+  "SCENE_081": {
+   "beklenen": "ve gülümsedi on üç",
+   "duyulan": "peki ünlübisede  gün",
+   "oran": 0.26
+  },
+  "SCENE_095": {
+   "beklenen": "bizi koruyormuş",
+   "duyulan": "izlediğiniz için teşekkür ederim",
+   "oran": 0.34
+  },
+  "SCENE_101": {
+   "beklenen": "on bir on iki on üç",
+   "duyulan": "izlediğiniz için teşekkür ederim",
+   "oran": 0.2
+  },
+  "SCENE_105": {
+   "beklenen": "dev on dört dedi",
+   "duyulan": "izlediğiniz için teşekkür ederim",
+   "oran": 0.12
+  }
  },
  "ajan": "henüz bakmadı"
 }

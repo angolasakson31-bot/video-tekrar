@@ -219,14 +219,6 @@
   },
   {
    "kod": "SEN_HIZ",
-   "sahne": "SCENE_101",
-   "kategori": "senaryo",
-   "onem": "MINOR",
-   "mesaj": "Konuşma hızı saniyede 5.1 kelime.",
-   "oneri": ""
-  },
-  {
-   "kod": "SEN_HIZ",
    "sahne": "SCENE_103",
    "kategori": "senaryo",
    "onem": "MINOR",
@@ -272,5 +264,5 @@
    "SCENE_104 KAM_KADRAJ: Kamera çocukların önünden kayar"
   ]
  },
- "zaman": "2026-12-31 23:59:20"
+ "zaman": "2027-01-01 00:44:11"
 }
