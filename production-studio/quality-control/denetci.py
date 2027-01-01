@@ -132,7 +132,7 @@ if not ON:
         for s in SA: # cumle cumle: tek bozuk cumle ortalamada kaybolmasin
             bk=" ".join(low(k[0]) for k in s["kelimeler"]); dy=" ".join(low(w.word) for w in W2 if s["bas"]-.15<=(w.start+w.end)/2<s["bit"]+.05); q=SM(None,bk,dy,autojunk=False).ratio()
             if q<.85: # kisa cumlede kelime siniri komsu cumleye kayabilir: ayni kesit videodan tek basina yeniden dinlenir
-                a,b2=s["kelimeler"][0][2]-.06,s["kelimeler"][-1][3]+.12; pr=np.concatenate([np.zeros(8000),y[max(0,int(a*16000)):int(b2*16000)],np.zeros(8000)]).astype(np.float32); d2=" ".join(low(x) for x in " ".join(z.text for z in WM.transcribe(pr,language="tr",beam_size=5)[0]).split()); q2=SM(None,bk,d2,autojunk=False).ratio(); KANIT.setdefault("ikinci_dinleme",{})[s["id"]]=dict(beklenen=bk,duyulan=d2,oran=round(q2,2))
+                a,b2=s["kelimeler"][0][1]-.06,s["kelimeler"][-1][2]+.12; pr=np.concatenate([np.zeros(8000),y[max(0,int(a*16000)):int(b2*16000)],np.zeros(8000)]).astype(np.float32); d2=" ".join(low(x) for x in " ".join(z.text for z in WM.transcribe(pr,language="tr",beam_size=5)[0]).split()); q2=SM(None,bk,d2,autojunk=False).ratio(); KANIT.setdefault("ikinci_dinleme",{})[s["id"]]=dict(beklenen=bk,duyulan=d2,oran=round(q2,2))
                 if q2>q: q,dy=q2,d2
             if q<.85: e("SES_CUMLE",s["id"],"ses","MAJOR",f"Cümle anlaşılmıyor (%{int(q*100)}): duyulan '{dy}'.","Bu cümle yeniden seslendirilmeli.")
         if [a[0] for a in al]!=[low(k[0]) for s in SA for k in s["kelimeler"]]: e("ALT_METIN","","ses","MAJOR","Altyazı kelimeleri senaryoyla aynı değil.","Altyazı yeniden üretilmeli.")

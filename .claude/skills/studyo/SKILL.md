@@ -34,3 +34,9 @@ Tam örnek: `projects/PROJECT_002_PAMUK/script/sahneler.py` (çekim listesini `s
 - Oda ENV_003/004/005: kamera -z tarafında, pencere z=6.6, zemin y=2; perde PROP_015-017 (`ac aralik golge gx gs esin`). Kamera +z yönüne baktığında ekranın sağı -x'tir.
 - Sahne alanları: `yagmur:true`, `simsek:[{at}]`, `pencereSon:[{at,k}]` (evlerin ışığı söner), `isikGuc`, `dev_sesi:true|"kelime"` (kalın ses), karakterde `yuk`/`yukAt` (zeminden yükseklik).
 - Atmosfer ayrıca: meydan_gunduz ani kabus aksam korku firtina oda_gece oda_lamba. Bilerek yapılan kural dışı kadraj: sahneye `niyet:{KOD:"gerekçe"}`.
+
+## Hazır ses kaydı (ör. Google sesi)
+- Uzun kayıtları cümlelere böl: `pipeline/ses_bol.py PROJE ETIKET kayit1.wav ...`. Sonra scenes.json'a `ses_kaydi:"ETIKET"`, tempo için `speed` ve cümleler arası denge için `hece_hizi` (PROJECT_003: 1.3 / 6.9).
+- Ses rengi: `mix.ses` bir ffmpeg süzgeç zinciridir, yalnız kurguda uygulanır; süre değişmediği için yeniden çizim gerekmez (örnek: PROJECT_003, daha tok ses).
+- API anahtarı asla depoya yazılmaz. Google sesine uzun talimat verme, yüksek sesle okur; `[excited] [fast]` gibi kısa etiket yeter.
+- `SES_CUMLE` uyarısında denetçi kısa cümleyi bir de tek başına dinler (rapor: `ikinci_dinleme`).
