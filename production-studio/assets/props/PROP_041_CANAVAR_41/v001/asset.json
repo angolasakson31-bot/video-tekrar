@@ -1,0 +1,17 @@
+{
+ "id": "PROP_041",
+ "ad": "Gökyüzü canavarı",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Gökyüzü canavarı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller5.js)",
+ "uretim_tarifi": {
+  "builder": "canavar",
+  "params": {}
+ },
+ "builder": "canavar",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

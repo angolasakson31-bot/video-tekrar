@@ -1,0 +1,40 @@
+{
+ "id": "CHAR_027",
+ "ad": "Babaanne",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Babaanne",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#3f8f8a",
+   "alt": "#54386e",
+   "tip": "hirka",
+   "detay": "#56aaa2",
+   "detay2": "#fbe9c8",
+   "sac": "#eceaf0",
+   "stil": "topuz",
+   "gozluk": 1,
+   "ten": "#eebf97",
+   "boy": 0.94,
+   "ayk": "#4a2f22"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#3f8f8a",
+  "alt": "#54386e",
+  "tip": "hirka",
+  "detay": "#56aaa2",
+  "detay2": "#fbe9c8",
+  "sac": "#eceaf0",
+  "stil": "topuz",
+  "gozluk": 1,
+  "ten": "#eebf97",
+  "boy": 0.94,
+  "ayk": "#4a2f22"
+ }
+}

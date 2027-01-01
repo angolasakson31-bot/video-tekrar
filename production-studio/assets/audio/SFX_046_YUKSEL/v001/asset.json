@@ -1,0 +1,14 @@
+{
+ "id": "SFX_046",
+ "ad": "Havaya yükselme",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Havaya yükselme",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "SFX_046_YUKSEL"
+ },
+ "dosya": "assets/audio/SFX_046_YUKSEL.wav"
+}

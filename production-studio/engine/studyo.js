@@ -4,6 +4,7 @@ import * as M from './modeller.js';
 import * as M2 from './modeller2.js';
 import * as M3 from './modeller3.js';
 import * as M4 from './modeller4.js';
+import * as M5 from './modeller5.js';
 import { kamera } from './kamera.js';
 const { clamp, lerp, ease, rnd, dalga } = M, Q = new URLSearchParams(location.search), W = +(Q.get('w') || 1080), H = +(Q.get('h') || 1920);
 const R = new T.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true }); R.setSize(W, H, false); document.body.append(R.domElement);
@@ -14,10 +15,10 @@ ana.castShadow = true; ana.shadow.mapSize.set(2048, 2048); ana.shadow.bias = -.0
 const PL = Array.from({ length: 4 }, () => { const l = new T.PointLight('#ff9a3c', 0, 24, 1.7); S.add(l); return l; });
 
 // ---------- varlik kuruculari: katalogdaki "builder" adlari ----------
-const gok = M.gok(), blt = M.bulutlar(); S.add(gok, blt);
+const gok = M.gok(), blt = M.bulutlar(); gok.renderOrder = -10; S.add(gok, blt);
 const MEKAN = { kasaba: () => { const g = new T.Group(), k = M.kasaba(), d = M.deniz(); g.add(k); /* deniz parcali: gorunmeyen parca cizilmez */ for (let i = 0; i < 8; i++) for (let j = 0; j < 7; j++) { const e = new T.PlaneGeometry(65, 58.6, 38, 36); e.rotateX(-Math.PI / 2); e.translate(-227.5 + i * 65, 0, .6 - 29.3 - j * 58.6); g.add(new T.Mesh(e, d.material)); } g.userData = { deniz: d.userData, pencere: k.userData.pencere, kayiklar: k.userData.kayiklar }; return g; }, meydan: () => { const g = M2.meydan(), d = M.deniz(), u = g.userData, m = new T.Group(); for (let i = 0; i < 8; i++) for (let j = 0; j < 7; j++) { const e = new T.PlaneGeometry(65, 58.6, 38, 36); e.rotateX(-Math.PI / 2); e.translate(-227.5 + i * 65, 0, -26 - 29.3 - j * 58.6); m.add(new T.Mesh(e, d.material)); } g.add(m); const p = M2.polen(); g.add(p); g.userData = { ...u, deniz: d.userData, polen: p }; return g; }, stuyo: () => { const g = new T.Group(); const z = M.mesh(new T.CircleGeometry(40, 48), M.mat('#c9cfe0'), 0, 0, 0, g); z.rotation.x = -Math.PI / 2; return g; } };
-const YAG = M3.yagmur(); YAG.visible = false; S.add(YAG); MEKAN.oda = o => M3.oda(o); MEKAN.koy = () => M4.koy(); MEKAN.evici = o => M4.evici(o);
-const NESNE = { ...M2.N2, ...M3.N3, ...M4.N4,
+const YAG = M3.yagmur(); YAG.visible = false; S.add(YAG); MEKAN.oda = o => M3.oda(o); MEKAN.koy = o => M4.koy(o); MEKAN.tarla = () => M5.tarla(); MEKAN.evici = o => M4.evici(o);
+const NESNE = { ...M2.N2, ...M3.N3, ...M4.N4, ...M5.N5,
   fener: () => { const g = new T.Group(); g.add(M.fener()); g.userData.isik = 1; return g; },
   dev_el: () => { const d = M.dev(), g = new T.Group(); d.sag.visible = true; d.sag.kivir(.12); g.add(d.sag); return g; },
   top: o => { const g = new T.Group(); M.mesh(new T.SphereGeometry(.62, 28, 20), M.mat(o.renk || '#e4573d'), 0, .62, 0, g); const b = M.mesh(new T.TorusGeometry(.62, .07, 8, 30), M.mat('#fff4dc'), 0, .62, 0, g); b.rotation.y = .5; return g; },

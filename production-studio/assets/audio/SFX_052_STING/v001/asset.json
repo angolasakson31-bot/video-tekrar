@@ -1,0 +1,14 @@
+{
+ "id": "SFX_052",
+ "ad": "Korku vuruşu",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Korku vuruşu",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "SFX_052_STING"
+ },
+ "dosya": "assets/audio/SFX_052_STING.wav"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "MUS_012",
+ "ad": "Yıldızlı zafer",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Yıldızlı zafer",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "MUS_012_ZAFER"
+ },
+ "dosya": "assets/audio/MUS_012_ZAFER.wav"
+}

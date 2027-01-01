@@ -1,0 +1,36 @@
+{
+ "id": "CHAR_026",
+ "ad": "Küçük Elif",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Küçük Elif",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#ff6f91",
+   "alt": "#7a4fb0",
+   "tip": "cizgili",
+   "detay2": "#fff6ea",
+   "sac": "#8a4a24",
+   "stil": "uzun",
+   "ten": "#f2c79c",
+   "boy": 0.66,
+   "ayk": "#ffffff"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#ff6f91",
+  "alt": "#7a4fb0",
+  "tip": "cizgili",
+  "detay2": "#fff6ea",
+  "sac": "#8a4a24",
+  "stil": "uzun",
+  "ten": "#f2c79c",
+  "boy": 0.66,
+  "ayk": "#ffffff"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "PROP_040",
+ "ad": "Sahte ay",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Sahte ay",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller5.js)",
+ "uretim_tarifi": {
+  "builder": "ay",
+  "params": {
+   "hale": "#c8b8ff"
+  }
+ },
+ "builder": "ay",
+ "params": {
+  "hale": "#c8b8ff"
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

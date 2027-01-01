@@ -1,0 +1,25 @@
+{
+ "id": "PROP_045",
+ "ad": "Kalabalık halka",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Kalabalık halka",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller5.js)",
+ "uretim_tarifi": {
+  "builder": "kalabalik",
+  "params": {
+   "n": 420,
+   "r0": 61,
+   "r1": 78
+  }
+ },
+ "builder": "kalabalik",
+ "params": {
+  "n": 420,
+  "r0": 61,
+  "r1": 78
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

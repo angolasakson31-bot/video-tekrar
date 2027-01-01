@@ -1,0 +1,21 @@
+{
+ "id": "ENV_010_CAYIR",
+ "ad": "Geniş çayır",
+ "kategori": "environments",
+ "surum": 1,
+ "aciklama": "Merkez (0,2,0), düz çayır yarıçap 90, çevrede köy evleri ve tepeler. Fener ayı için.",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller5.js)",
+ "uretim_tarifi": {
+  "builder": "tarla",
+  "params": {
+   "zemin": 2
+  }
+ },
+ "builder": "tarla",
+ "params": {
+  "zemin": 2
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

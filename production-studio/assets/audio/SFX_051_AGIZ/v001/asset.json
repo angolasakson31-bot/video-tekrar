@@ -1,0 +1,14 @@
+{
+ "id": "SFX_051",
+ "ad": "Dev ağzın açılması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Dev ağzın açılması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "SFX_051_AGIZ"
+ },
+ "dosya": "assets/audio/SFX_051_AGIZ.wav"
+}

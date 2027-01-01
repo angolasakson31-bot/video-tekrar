@@ -1,0 +1,14 @@
+{
+ "id": "SFX_045",
+ "ad": "Hepsinin aynı anda sönmesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Hepsinin aynı anda sönmesi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "SFX_045_SONME"
+ },
+ "dosya": "assets/audio/SFX_045_SONME.wav"
+}

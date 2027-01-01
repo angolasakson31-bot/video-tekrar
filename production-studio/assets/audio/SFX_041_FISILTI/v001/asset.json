@@ -1,0 +1,14 @@
+{
+ "id": "SFX_041",
+ "ad": "Ürpertici fısıltı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Ürpertici fısıltı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "SFX_041_FISILTI"
+ },
+ "dosya": "assets/audio/SFX_041_FISILTI.wav"
+}

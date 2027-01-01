@@ -1,0 +1,14 @@
+{
+ "id": "SFX_047",
+ "ad": "Göz açılması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Göz açılması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "SFX_047_GOZ"
+ },
+ "dosya": "assets/audio/SFX_047_GOZ.wav"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "PROP_043",
+ "ad": "Yıldızlı gökyüzü",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Yıldızlı gökyüzü",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller5.js)",
+ "uretim_tarifi": {
+  "builder": "yildizlar",
+  "params": {
+   "gok": 1,
+   "n": 1700
+  }
+ },
+ "builder": "yildizlar",
+ "params": {
+  "gok": 1,
+  "n": 1700
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

@@ -1,0 +1,40 @@
+{
+ "id": "CHAR_025",
+ "ad": "Abi",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Abi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#ffc83a",
+   "alt": "#3a4a86",
+   "tip": "mont",
+   "detay": "#fff0b0",
+   "detay2": "#e9f1f7",
+   "sac": "#3a2014",
+   "stil": "dagin",
+   "ten": "#f2c79c",
+   "boy": 0.8,
+   "ayk": "#b8452f",
+   "atki": "#e2483c"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#ffc83a",
+  "alt": "#3a4a86",
+  "tip": "mont",
+  "detay": "#fff0b0",
+  "detay2": "#e9f1f7",
+  "sac": "#3a2014",
+  "stil": "dagin",
+  "ten": "#f2c79c",
+  "boy": 0.8,
+  "ayk": "#b8452f",
+  "atki": "#e2483c"
+ }
+}

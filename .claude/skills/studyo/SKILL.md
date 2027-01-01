@@ -51,6 +51,13 @@ Tam örnek: `projects/PROJECT_002_PAMUK/script/sahneler.py` (çekim listesini `s
 - Hızlı kontrol: önce `denetci.py PROJE --on`; kadrajı yalnız birkaç karede `render.cjs anlar` ile dene, tam çizimi en sona bırak. Çizim sürerken motor ve sahne dosyalarına dokunma.
 - Ellere yakın plan: kolun karşı tarafından çek, yoksa kol eli kapatır. Şapkalı ve eğilen karakterde bakış noktasını yüzün hizasına indir.
 
+## İki Ay (PROJECT_005, en güncel örnek: dev ölçek, canavar, hızlı kurgu)
+- Modeller `engine/modeller5.js`, varlık/ses/atmosfer `pipeline/paket5.py`. 60 çekim / 111 sn: ortalama 1,85 sn, her çekimde tek fikir.
+- PROP_041 canavar (+z'ye bakar; kameraya dönük için rot 180; scale 8 = dağ gibi). p: `agiz` 0-1, `goz` 0-100 açık göz sayısı, `gor` 0-1 karanlıktan belirme, `rim` kenar ışığı, `isik` olta, `sark` oltayı yüzün önüne indirir, `yut` oltayı ağza alır, `karin` yarık, `ic` karındaki yıldızlar. Anahtar karede yazılmayan p 0 sayılır: hep `dol()` ile doldur.
+- PROP_039/040 ay (`goz`, `cizgi` kapalı göz, `bak`; aşağıdan bakılıyorsa egim 24-36). PROP_042 yıldız patlaması (k), PROP_043 yıldızlı gök, PROP_044 on bin fener (`yan`, `son`), PROP_045/046 kalabalık (kol, hop). ENV_009 tabelasız gece köyü, ENV_010 geniş çayır. Atmosfer `ay_*`.
+- Hedefi uzak çekimde `sars` uzaklıkla büyür: 0,06-0,3 kullan. Köyde kamera z > -31 kalsın (giriş takı -32'de).
+- Canavarın sesi: Kore + hafif perde + `aecho`; efekti artırınca yazı çözücü de insan da anlamıyor, mutlaka geri dinlet.
+
 ## Kullanıcının onayladığı ses (bundan sonra hep bu)
 - Anlatıcı Google sesi **Puck**, coşkulu ve hızlı: etiketler `[very excited, energetic, fast]`, `[shocked, amazed]`, `[thrilled, shouting with joy, fast]`; cümleler ünlemli ve kısa. Hedef saniyede ~3 kelime, hızlandırma en çok 1.28 (rubberband, formant korunur), cümle arası en çok 0.17 sn. Kızgın/panik yan karakter Fenrir, kalın yaşlı/dev ses Algenib, kadın Kore.
 - Örnekler: `templates/ses_bloklari.ornek.py`, `templates/ses_montaj.ornek.py`. Ücretsiz Google kotası günlük ve model başına az: bölümleri birleştir, modelleri sırayla kullan.

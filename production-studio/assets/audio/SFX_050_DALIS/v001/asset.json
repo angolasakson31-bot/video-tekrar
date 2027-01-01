@@ -1,0 +1,14 @@
+{
+ "id": "SFX_050",
+ "ad": "Canavarın dalışı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Canavarın dalışı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "SFX_050_DALIS"
+ },
+ "dosya": "assets/audio/SFX_050_DALIS.wav"
+}

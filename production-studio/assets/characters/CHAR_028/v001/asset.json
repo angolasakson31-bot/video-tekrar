@@ -1,0 +1,36 @@
+{
+ "id": "CHAR_028",
+ "ad": "Anne",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Anne",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#b85a9a",
+   "alt": "#3b4a68",
+   "tip": "hirka",
+   "detay": "#cc78b0",
+   "detay2": "#fff1dc",
+   "sac": "#3a2014",
+   "stil": "uzun",
+   "ten": "#efc3a0",
+   "boy": 0.98
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#b85a9a",
+  "alt": "#3b4a68",
+  "tip": "hirka",
+  "detay": "#cc78b0",
+  "detay2": "#fff1dc",
+  "sac": "#3a2014",
+  "stil": "uzun",
+  "ten": "#efc3a0",
+  "boy": 0.98
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "PROP_039",
+ "ad": "Gerçek ay",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Gerçek ay",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller5.js)",
+ "uretim_tarifi": {
+  "builder": "ay",
+  "params": {}
+ },
+ "builder": "ay",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

@@ -1,0 +1,14 @@
+{
+ "id": "SFX_049",
+ "ad": "Dağ kadar canavarın kükremesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Dağ kadar canavarın kükremesi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "SFX_049_DEVKUKRE"
+ },
+ "dosya": "assets/audio/SFX_049_DEVKUKRE.wav"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "PROP_044",
+ "ad": "On bin fener",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "On bin fener",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller5.js)",
+ "uretim_tarifi": {
+  "builder": "fenerTarla",
+  "params": {
+   "n": 10000,
+   "r": 58
+  }
+ },
+ "builder": "fenerTarla",
+ "params": {
+  "n": 10000,
+  "r": 58
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

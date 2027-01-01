@@ -1,0 +1,14 @@
+{
+ "id": "MUS_011",
+ "ad": "Karanlık takip, sakin",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Karanlık takip, sakin",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "MUS_011_TAKIP_SESSIZ"
+ },
+ "dosya": "assets/audio/MUS_011_TAKIP_SESSIZ.wav"
+}

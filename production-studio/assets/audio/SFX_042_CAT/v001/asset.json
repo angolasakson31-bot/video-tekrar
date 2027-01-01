@@ -1,0 +1,14 @@
+{
+ "id": "SFX_042",
+ "ad": "Dev kırılma: ÇAT",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Dev kırılma: ÇAT",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "SFX_042_CAT"
+ },
+ "dosya": "assets/audio/SFX_042_CAT.wav"
+}

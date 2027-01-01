@@ -1,0 +1,31 @@
+{
+ "id": "PROP_046",
+ "ad": "Kalabalık ön sıra",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Kalabalık ön sıra",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller5.js)",
+ "uretim_tarifi": {
+  "builder": "kalabalik",
+  "params": {
+   "n": 34,
+   "r0": 63,
+   "r1": 70,
+   "a0": 154,
+   "a1": 206,
+   "s": 3
+  }
+ },
+ "builder": "kalabalik",
+ "params": {
+  "n": 34,
+  "r0": 63,
+  "r1": 70,
+  "a0": 154,
+  "a1": 206,
+  "s": 3
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

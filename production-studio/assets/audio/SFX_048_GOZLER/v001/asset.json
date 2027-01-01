@@ -1,0 +1,14 @@
+{
+ "id": "SFX_048",
+ "ad": "Yüz gözün açılması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Yüz gözün açılması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "SFX_048_GOZLER"
+ },
+ "dosya": "assets/audio/SFX_048_GOZLER.wav"
+}

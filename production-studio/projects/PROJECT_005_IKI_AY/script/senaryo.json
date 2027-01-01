@@ -1,0 +1,43 @@
+{
+ "kaynak_gerekli": false,
+ "ozet": "İki aylı kasabada sahte ay insanları adlarıyla çağırıp yer; bir çocuk kardeşini kurtarmak için on bin fenerle yerde ay yapıp canavara kendi oltasını ısırtır.",
+ "karakterler": [
+  "Abi",
+  "Elif",
+  "Babaanne",
+  "Anne",
+  "Gökyüzü canavarı (Sahte Ay)",
+  "Kasabalılar"
+ ],
+ "mekanlar": [
+  "Gece köyü",
+  "Babaannenin odası",
+  "Geniş çayır"
+ ],
+ "zaman_cizgisi": [
+  "Kural",
+  "Dün gece: Elif kaçırılır",
+  "Olta ortaya çıkar",
+  "Fener planı",
+  "Isırık ve yıldızlar",
+  "Bu gece: ay göz kırpar"
+ ],
+ "nesneler": [
+  "Sahte ay (olta)",
+  "Fener",
+  "On bin fenerden ay",
+  "Yıldızlar"
+ ],
+ "gerilim_noktalari": [
+  "SCENE_003",
+  "SCENE_018",
+  "SCENE_042",
+  "SCENE_048"
+ ],
+ "duygu_noktalari": [
+  "SCENE_016",
+  "SCENE_025",
+  "SCENE_053"
+ ],
+ "sonuc": "Canavar kendi ışığını ısırır, yıldızlar ve Elif kurtulur; ama kalan ay da göz kırpar."
+}

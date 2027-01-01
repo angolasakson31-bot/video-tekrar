@@ -1,0 +1,14 @@
+{
+ "id": "SFX_043",
+ "ad": "Yıldız fışkırması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Yıldız fışkırması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket5.py)",
+ "tarif": {
+  "islev": "SFX_043_YILDIZ"
+ },
+ "dosya": "assets/audio/SFX_043_YILDIZ.wav"
+}

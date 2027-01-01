@@ -4,7 +4,7 @@ import sys; from ortak import *
 import librosa,numpy as np,soundfile as sf; from faster_whisper import WhisperModel; from difflib import SequenceMatcher as SM
 SAYI={str(i):x for i,x in enumerate('sıfır bir iki üç dört beş altı yedi sekiz dokuz on onbir oniki onüç ondört onbeş'.split())} # yazi cozucu sayilari rakamla yazabilir
 def ana(ad,et,dosya):
-    P=proje(ad); S=oku(P+"/scene_data/scenes.json"); ref=ses_dosyasi(S.get("voice","VOICE_001")); L=[s["narration"] for s in S["scenes"]]; W=WhisperModel(os.path.join(MODEL,"asr"),compute_type="int8",cpu_threads=4); rk=lambda t:re.sub(r"\d+",lambda m:SAYI.get(m[0],m[0]),t); n=lambda t:re.sub(r"[^\w]","",low(rk(t))); K=P+"/audio/kayit/"; pf=K+"puan.json"; pu=oku(pf) if os.path.exists(pf) else {}; sec={}; i=0
+    P=proje(ad); S=oku(P+"/scene_data/scenes.json"); ref=ses_dosyasi(S.get("voice","VOICE_001")); L=[s["narration"] for s in S["scenes"] if s["narration"]]; W=WhisperModel(os.path.join(MODEL,"asr"),compute_type="int8",cpu_threads=4); rk=lambda t:re.sub(r"\d+",lambda m:SAYI.get(m[0],m[0]),t); n=lambda t:re.sub(r"[^\w]","",low(rk(t))); K=P+"/audio/kayit/"; os.makedirs(K,exist_ok=True); pf=K+"puan.json"; pu=oku(pf) if os.path.exists(pf) else {}; sec={}; i=0
     for f in dosya:
         y,sr=librosa.load(f,sr=None); coz=lambda y:[q for z in W.transcribe(librosa.resample(y,orig_sr=sr,target_sr=16000),language="tr",beam_size=5,word_timestamps=True)[0] for q in z.words]; w=coz(y)
         # bastaki yonerge sesli okunduysa at: ilk iki cumlenin en iyi oturdugu kelimeyi bul, oncesini kes, yeniden coz

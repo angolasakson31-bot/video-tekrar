@@ -1,0 +1,99 @@
+{
+ "proje": "PROJECT_005_IKI_AY",
+ "tur": 0,
+ "on_kontrol": true,
+ "karar": "MAJOR",
+ "puan": {
+  "senaryo": 65,
+  "kamera": 100,
+  "gorsel": 80
+ },
+ "hatalar": [
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_011",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.5 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_031",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 5.1 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_041",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.4 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_049",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.0 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_056",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.6 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_058",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.4 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_059",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.2 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "GOR_NESNE",
+   "sahne": "SCENE_051",
+   "kategori": "gorsel",
+   "onem": "MAJOR",
+   "mesaj": "PROP_042 sahnede var ama hiç görünmüyor.",
+   "oneri": "Konum veya kamera düzeltilmeli."
+  }
+ ],
+ "yeniden_cizilecek": [
+  "SCENE_051"
+ ],
+ "kanit": {
+  "bilincli_tercih": [
+   "SCENE_001 KAM_KADRAJ: Özne gökteki iki ay",
+   "SCENE_005 KAM_KADRAJ: Özne sahte ay, çocuk alt kenarda ölçek için",
+   "SCENE_006 KAM_ENGEL: Kalabalık önünden kayma",
+   "SCENE_006 KAM_KADRAJ: Yüzünü kapatan kalabalık, tek özne yok",
+   "SCENE_007 KAM_KADRAJ: Özne yerden kesilen ayaklar",
+   "SCENE_008 KAM_KADRAJ: Özne boş gökyüzü, kamera yukarı kalkıyor",
+   "SCENE_015 KAM_KADRAJ: Özne yerden kesilen ayaklar",
+   "SCENE_022 KAM_KADRAJ: Özne canavar, çocuk ölçek için",
+   "SCENE_023 KAM_ONNESNE: Evler dişlerle boy karşılaştırması için önde",
+   "SCENE_037 KAM_ENGEL: Kalabalığın arkasından yükselen kamera",
+   "SCENE_043 KAM_KADRAJ: Özne dalan canavar, önde kaçanlar",
+   "SCENE_051 KAM_KADRAJ: Özne fışkıran yıldızlar",
+   "SCENE_053 KAM_KADRAJ: Özne gökten inen Elif",
+   "SCENE_059 KAM_KADRAJ: Özne gökyüzü"
+  ]
+ },
+ "zaman": "2027-01-01 18:30:00"
+}
