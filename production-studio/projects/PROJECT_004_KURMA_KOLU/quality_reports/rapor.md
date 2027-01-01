@@ -1,6 +1,6 @@
 # QUALITY REPORT: PROJECT_004_KURMA_KOLU
 
-Genel durum: **PASS** (tur 3, 2027-01-01 12:21:47)
+Genel durum: **PASS** (tur 3, 2027-01-01 12:32:45)
 
 | Alan | Puan |
 |---|---|
@@ -83,7 +83,7 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_004": {
    "ornek": 438,
-   "uyum": 0.88
+   "uyum": 0.89
   },
   "SCENE_005": {
    "ornek": 407,
@@ -95,7 +95,7 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_007": {
    "ornek": 282,
-   "uyum": 0.98
+   "uyum": 0.97
   },
   "SCENE_008": {
    "ornek": 307,
@@ -115,22 +115,22 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_012": {
    "ornek": 52,
-   "uyum": 0.75
+   "uyum": 0.81
   },
   "SCENE_013": {
    "ornek": 232,
-   "uyum": 0.7
+   "uyum": 0.71
   },
   "SCENE_014": {
    "ornek": 127,
-   "uyum": 0.88
+   "uyum": 0.89
   },
   "SCENE_015": {
    "ornek": 784,
-   "uyum": 0.96
+   "uyum": 0.97
   },
   "SCENE_016": {
-   "ornek": 729,
+   "ornek": 590,
    "uyum": 0.97
   },
   "SCENE_017": {
@@ -147,11 +147,11 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_020": {
    "ornek": 166,
-   "uyum": 0.95
+   "uyum": 0.96
   },
   "SCENE_021": {
    "ornek": 520,
-   "uyum": 0.87
+   "uyum": 0.86
   },
   "SCENE_022": {
    "ornek": 317,
@@ -191,11 +191,11 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_031": {
    "ornek": 249,
-   "uyum": 1.0
+   "uyum": 0.99
   },
   "SCENE_032": {
    "ornek": 56,
-   "uyum": 0.88
+   "uyum": 0.86
   },
   "SCENE_033": {
    "ornek": 670,
@@ -238,7 +238,7 @@ Yeniden render edilecek sahneler: yok
    "uyum": 0.88
   },
   "SCENE_043": {
-   "ornek": 429,
+   "ornek": 404,
    "uyum": 0.88
   },
   "SCENE_044": {
@@ -275,125 +275,124 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_052": {
    "ornek": 300,
-   "uyum": 0.91
+   "uyum": 0.92
   },
   "SCENE_053": {
    "ornek": 274,
-   "uyum": 0.89
+   "uyum": 0.9
   },
   "SCENE_054": {
-   "ornek": 173,
-   "uyum": 0.86
+   "ornek": 164,
+   "uyum": 0.88
   }
  },
  "kamera": {
   "SCENE_001": {
    "hareket": "path",
-   "olcek_degisimi": 0.88,
-   "kayma": 0.2,
+   "olcek_degisimi": 0.81,
+   "kayma": 0.25,
    "olcum": 8
   },
   "SCENE_002": {
    "hareket": "path",
-   "olcek_degisimi": 1.02,
-   "kayma": 0.3,
+   "olcek_degisimi": 0.97,
+   "kayma": 0.32,
    "olcum": 14
   },
   "SCENE_003": {
    "hareket": "path",
-   "olcek_degisimi": 1.17,
-   "kayma": 0.42,
+   "olcek_degisimi": 1.18,
+   "kayma": 0.41,
    "olcum": 13
   },
   "SCENE_004": {
    "hareket": "path",
-   "olcek_degisimi": 0.95,
-   "kayma": 0.18,
-   "olcum": 3,
-   "not": "arka plan yetersiz, videodan ölçülemedi; geometriden doğrulandı"
+   "olcek_degisimi": 0.87,
+   "kayma": 1.39,
+   "olcum": 6
   },
   "SCENE_005": {
    "hareket": "path",
-   "olcek_degisimi": 1.26,
-   "kayma": 0.2,
+   "olcek_degisimi": 1.19,
+   "kayma": 0.18,
    "olcum": 11
   },
   "SCENE_006": {
    "hareket": "path",
-   "olcek_degisimi": 0.89,
-   "kayma": 0.54,
-   "olcum": 13
+   "olcek_degisimi": 1.15,
+   "kayma": 0.12,
+   "olcum": 12
   },
   "SCENE_007": {
    "hareket": "path",
-   "olcek_degisimi": 1.1,
-   "kayma": 0.11,
+   "olcek_degisimi": 1.15,
+   "kayma": 0.08,
    "olcum": 14
   },
   "SCENE_008": {
    "hareket": "path",
-   "olcek_degisimi": 0.71,
-   "kayma": 0.88,
-   "olcum": 12
+   "olcek_degisimi": 0.62,
+   "kayma": 0.98,
+   "olcum": 13
   },
   "SCENE_009": {
    "hareket": "path",
-   "olcek_degisimi": 1.05,
-   "kayma": 1.13,
+   "olcek_degisimi": 1.04,
+   "kayma": 1.11,
    "olcum": 13
   },
   "SCENE_010": {
    "hareket": "path",
-   "olcek_degisimi": 1.24,
-   "kayma": 0.06,
-   "olcum": 7
+   "olcek_degisimi": 1.2,
+   "kayma": 0.05,
+   "olcum": 6
   },
   "SCENE_011": {
    "hareket": "path",
-   "olcek_degisimi": 0.89,
+   "olcek_degisimi": 0.87,
    "kayma": 0.12,
    "olcum": 9
   },
   "SCENE_012": {
    "hareket": "path",
-   "olcek_degisimi": 1.79,
-   "kayma": 0.07,
+   "olcek_degisimi": 1.8,
+   "kayma": 0.06,
    "olcum": 13
   },
   "SCENE_013": {
    "hareket": "path",
    "olcek_degisimi": 0.61,
-   "kayma": 0.43,
+   "kayma": 0.4,
    "olcum": 12
   },
   "SCENE_014": {
    "hareket": "path",
-   "olcek_degisimi": 0.69,
-   "kayma": 0.42,
-   "olcum": 13
+   "olcek_degisimi": 0.83,
+   "kayma": 1.09,
+   "olcum": 14
   },
   "SCENE_015": {
    "hareket": "path",
-   "olcek_degisimi": 0.98,
-   "kayma": 0.15,
+   "olcek_degisimi": 0.77,
+   "kayma": 0.33,
    "olcum": 6
   },
   "SCENE_016": {
    "hareket": "path",
-   "olcek_degisimi": 1.17,
-   "kayma": 0.53,
-   "olcum": 7
+   "olcek_degisimi": 1.16,
+   "kayma": 1.83,
+   "olcum": 10
   },
   "SCENE_017": {
    "hareket": "path",
    "olcek_degisimi": 0.85,
-   "kayma": 0.23,
+   "kayma": 0.24,
    "olcum": 8
   },
   "SCENE_018": {
    "hareket": "path",
-   "olcek_degisimi": 1.16,
-   "kayma": 0.14,
+   "olcek_degisimi": 1.15,
+   "kayma": 0.09,
    "olcum": 9
   },
   "SCENE_019": {
@@ -405,32 +404,32 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_020": {
    "hareket": "path",
-   "olcek_degisimi": 1.38,
+   "olcek_degisimi": 1.39,
    "kayma": 0.05,
    "olcum": 12
   },
   "SCENE_021": {
    "hareket": "path",
-   "olcek_degisimi": 1.14,
-   "kayma": 0.11,
+   "olcek_degisimi": 1.1,
+   "kayma": 0.1,
    "olcum": 12
   },
   "SCENE_022": {
    "hareket": "path",
-   "olcek_degisimi": 1.12,
+   "olcek_degisimi": 1.13,
    "kayma": 0.05,
    "olcum": 11
   },
   "SCENE_023": {
    "hareket": "path",
-   "olcek_degisimi": 1.13,
-   "kayma": 0.12,
+   "olcek_degisimi": 1.12,
+   "kayma": 0.13,
    "olcum": 12
   },
   "SCENE_024": {
    "hareket": "path",
    "olcek_degisimi": 0.97,
-   "kayma": 0.36,
+   "kayma": 0.34,
    "olcum": 15
   },
   "SCENE_025": {
@@ -448,38 +447,38 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_027": {
    "hareket": "path",
-   "olcek_degisimi": 1.31,
-   "kayma": 0.2,
+   "olcek_degisimi": 1.35,
+   "kayma": 0.21,
    "olcum": 13
   },
   "SCENE_028": {
    "hareket": "path",
-   "olcek_degisimi": 0.96,
+   "olcek_degisimi": 0.97,
    "kayma": 0.11,
    "olcum": 9
   },
   "SCENE_029": {
    "hareket": "path",
-   "olcek_degisimi": 1.03,
-   "kayma": 0.16,
+   "olcek_degisimi": 1.05,
+   "kayma": 0.17,
    "olcum": 12
   },
   "SCENE_030": {
    "hareket": "path",
    "olcek_degisimi": 1.3,
-   "kayma": 0.48,
+   "kayma": 0.52,
    "olcum": 12
   },
   "SCENE_031": {
    "hareket": "path",
-   "olcek_degisimi": 0.95,
-   "kayma": 0.73,
+   "olcek_degisimi": 1.31,
+   "kayma": 0.57,
    "olcum": 13
   },
   "SCENE_032": {
    "hareket": "path",
-   "olcek_degisimi": 1.08,
-   "kayma": 0.46,
+   "olcek_degisimi": 1.06,
+   "kayma": 0.49,
    "olcum": 12
   },
   "SCENE_033": {
@@ -499,7 +498,7 @@ Yeniden render edilecek sahneler: yok
   "SCENE_035": {
    "hareket": "path",
    "olcek_degisimi": 1.01,
-   "kayma": 0.07,
+   "kayma": 0.11,
    "olcum": 2,
    "not": "arka plan yetersiz, videodan ölçülemedi; geometriden doğrulandı"
   },
@@ -512,55 +511,55 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_037": {
    "hareket": "path",
-   "olcek_degisimi": 1.38,
-   "kayma": 0.14,
+   "olcek_degisimi": 1.4,
+   "kayma": 0.13,
    "olcum": 12
   },
   "SCENE_038": {
    "hareket": "path",
-   "olcek_degisimi": 1.5,
-   "kayma": 0.84,
+   "olcek_degisimi": 1.53,
+   "kayma": 0.86,
    "olcum": 12
   },
   "SCENE_039": {
    "hareket": "path",
-   "olcek_degisimi": 1.56,
+   "olcek_degisimi": 1.52,
    "kayma": 0.53,
    "olcum": 13
   },
   "SCENE_040": {
    "hareket": "path",
    "olcek_degisimi": 1.12,
-   "kayma": 0.07,
+   "kayma": 0.08,
    "olcum": 13
   },
   "SCENE_041": {
    "hareket": "path",
-   "olcek_degisimi": 1.02,
-   "kayma": 0.17,
+   "olcek_degisimi": 1.04,
+   "kayma": 0.15,
    "olcum": 12
   },
   "SCENE_042": {
    "hareket": "path",
-   "olcek_degisimi": 0.77,
+   "olcek_degisimi": 0.74,
    "kayma": 0.23,
    "olcum": 9
   },
   "SCENE_043": {
    "hareket": "path",
-   "olcek_degisimi": 1.11,
-   "kayma": 0.18,
+   "olcek_degisimi": 1.13,
+   "kayma": 0.16,
    "olcum": 12
   },
   "SCENE_044": {
    "hareket": "path",
-   "olcek_degisimi": 1.06,
-   "kayma": 0.17,
+   "olcek_degisimi": 1.16,
+   "kayma": 0.22,
    "olcum": 5
   },
   "SCENE_045": {
    "hareket": "path",
-   "olcek_degisimi": 1.13,
+   "olcek_degisimi": 1.19,
    "kayma": 0.18,
    "olcum": 13
   },
@@ -580,9 +579,9 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_048": {
    "hareket": "path",
-   "olcek_degisimi": 0.87,
-   "kayma": 0.21,
-   "olcum": 5
+   "olcek_degisimi": 0.83,
+   "kayma": 0.15,
+   "olcum": 4
   },
   "SCENE_049": {
    "hareket": "path",
@@ -592,20 +591,20 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_050": {
    "hareket": "path",
-   "olcek_degisimi": 1.09,
+   "olcek_degisimi": 0.94,
    "kayma": 0.82,
    "olcum": 12
   },
   "SCENE_051": {
    "hareket": "path",
-   "olcek_degisimi": 1.05,
-   "kayma": 0.42,
+   "olcek_degisimi": 1.01,
+   "kayma": 0.41,
    "olcum": 12
   },
   "SCENE_052": {
    "hareket": "path",
-   "olcek_degisimi": 1.08,
-   "kayma": 0.25,
+   "olcek_degisimi": 1.04,
+   "kayma": 0.22,
    "olcum": 13
   },
   "SCENE_053": {
@@ -616,8 +615,8 @@ Yeniden render edilecek sahneler: yok
   },
   "SCENE_054": {
    "hareket": "path",
-   "olcek_degisimi": 0.45,
-   "kayma": 0.64,
+   "olcek_degisimi": 0.41,
+   "kayma": 0.49,
    "olcum": 12
   }
  },
