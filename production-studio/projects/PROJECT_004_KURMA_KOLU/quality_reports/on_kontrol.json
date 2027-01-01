@@ -67,7 +67,7 @@
    "SCENE_011 KAM_ENGEL: Kapı yüzüne çarpılır",
    "SCENE_012 KAM_ENGEL: Perde kapanır",
    "SCENE_020 KAM_KADRAJ: Sırttan, kapıya giren adam",
-   "SCENE_026 KAM_ENGEL: Yalnız çizmeler",
+   "SCENE_022 KAM_ONNESNE: Çocuğun omzundan bakış",
    "SCENE_026 KAM_KADRAJ: Yalnız yaklaşan çizmeler",
    "SCENE_027 KAM_KADRAJ: Özne kola değen el",
    "SCENE_029 KAM_KADRAJ: Boş meydan, tek özne yok",
@@ -83,5 +83,5 @@
    "SCENE_053 GOR_NESNE PROP_001_LANTERN: Yalnız ışık kaynağı"
   ]
  },
- "zaman": "2027-01-01 11:37:53"
+ "zaman": "2027-01-01 12:00:44"
 }

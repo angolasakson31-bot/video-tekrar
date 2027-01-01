@@ -1,110 +1,61 @@
 {
- "video": "8a8c29aa355af43a",
+ "video": "ed0650bbcdf7927f",
  "bulgular": [
-  {
-   "sahne": "SCENE_016",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "Oturan çocuk çekimin ilk ~0,3-0,5 sn'sinde ayakta başlayıp banka çöküyor (34.0). Aynı hata: 017 (35.6), 025 (51.8), 033 (72.8), 034 (75.2), 035 (77.5), 037 (80.9), 043 (96.1). Kesmelerde zıplama yaratıyor.",
-   "oneri": "ANIM_003_SIT (043'te ANIM_046_SLEEP_SIT; İbrahim'in ANIM_048/052 girişleri de) çekim başında bitmiş pozda başlasın: t0 yaklaşık -1.0. 022, 026, 027, 028'de de aynı ayar var; siyah geçiş gizliyor olabilir, onlara da uygulanmalı."
-  },
-  {
-   "sahne": "SCENE_016",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "34.77-34.87 arası sokak lambası direği kadrajdan geçiyor, 2 karede kadrajın çoğunu kapatıyor; 'beni kuruyordu' anında kol ve çocuk görünmüyor.",
-   "oneri": "camera.keys[1].pos x 11.3 yerine ~10.3 (direğin iç tarafı) ya da direk bu sahnede gizlensin."
-  },
-  {
-   "sahne": "SCENE_023",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "'Elinde bir fener vardı' derken fener sol kenarda yarım, 49.3'ten sonra tamamen kadraj dışında.",
-   "oneri": "camera.keys look'u fenere kaydır, fov 38 yerine ~46; son karede fener ve yüz birlikte kalsın."
-  },
-  {
-   "sahne": "SCENE_021",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "43.0-44.5: kadının sus işareti yapan yumruğu ağzını ve yüzünün çoğunu kapatıyor; yumruk atıyor gibi okunuyor.",
-   "oneri": "CHAR_019 anim ANIM_025_HUSH yerine ANIM_011_TALK, ya da CHAR_019 yönü kameraya ~30 derece açılsın."
-  },
-  {
-   "sahne": "SCENE_027",
-   "kategori": "kamera",
-   "onem": "MAJOR",
-   "mesaj": "59-61: 'soğuk bir el değdi' derken el görünmüyor; çocuğun başı ve kolun halkası arkasında kalıyor. 037'de (81.5-83.4) 'Eli hâlâ koldaydı' için de aynı.",
-   "oneri": "027 ve 037 camera.keys: kola yakın plan, kameranın tarafı/yüksekliği değişsin; el ile halkanın teması kadraj ortasında görünsün."
-  },
   {
    "sahne": "SCENE_043",
    "kategori": "gorsel",
    "onem": "MAJOR",
-   "mesaj": "97.18-97.43: İbrahim öne eğilince şapkası kendi yüzünü, kolu ve çocuğun yüzünü örtüyor; 'son gücünü' anı kayboluyor.",
-   "oneri": "Eğilme miktarı azaltılsın ya da camera.keys pos y 5.4-5.7 yerine ~3.8 (şapka altından)."
+   "mesaj": "97.2-97.45: İbrahim eğilince şapka hâlâ kendi gözlerini ve çocuğun yüzünü örtüyor.",
+   "oneri": "ANIM_052_WIND_LOW'un son derin eğilmesi kesilsin: 048'e geçiş 97.1'den önce başlasın ya da eğilme açısı yarıya insin."
+  },
+  {
+   "sahne": "SCENE_026",
+   "kategori": "gorsel",
+   "onem": "MAJOR",
+   "mesaj": "Fener kolu çekim başında aşağıdan yukarı ~0,15 sn'de fırlıyor; 55.38'de elde 1 kare yeşil leke. Aynı kol sıçraması 023 (48.3), 024 (50.1), 025 (51.8).",
+   "oneri": "ANIM_049_LANTERN_WALK t0 yaklaşık -1.0; kol baştan kalkık olsun."
+  },
+  {
+   "sahne": "SCENE_016",
+   "kategori": "gorsel",
+   "onem": "MAJOR",
+   "mesaj": "Oturan çocuğun gövdesi bank tahtasının içinden geçiyor; kazak ve atkı tahtanın altında görünüyor (34.1). 015, 017, 025, 028, 033'te de var.",
+   "oneri": "Oturma yüksekliği, kalça tahtanın üstüne gelecek kadar yükseltilsin."
   },
   {
    "sahne": "SCENE_054",
    "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "130.3-136.9: kucaklaşma/kurma anında İbrahim'in yüzü şapka ve çocuğun başı arkasında; finalde iki yüz birlikte görünmüyor.",
-   "oneri": "CHAR_015 çocuğun yanına ~1.5 birim kaydırılsın ya da ANIM_045_WIND (dik duruş) kullanılsın; ilk anahtarda kamera alçaltılsın."
-  },
-  {
-   "sahne": "SCENE_054",
-   "kategori": "senaryo",
-   "onem": "MAJOR",
-   "mesaj": "'Ama yer yoktu' denirken (053) bank gösterilmiyor; 054'te bank boş duruyor. Söz ile görüntü çelişiyor.",
-   "oneri": "054'te banka 2-3 köylü oturtulsun ve 053 çocuğun omzundan dolu bankı göstererek başlasın."
+   "onem": "MINOR",
+   "mesaj": "130.3-132.3: İbrahim'in ağzı ve sakalı çocuğun saçı arkasında; yüzü yandan ve kısmen görünüyor.",
+   "oneri": "İbrahim ~0,8 birim daha sola alınsın ya da yüzü kameraya ~30 derece dönsün."
   },
   {
    "sahne": "SCENE_045",
    "kategori": "gorsel",
    "onem": "MINOR",
-   "mesaj": "104.0-105.0: çocuğun yumruğu yüzünün bir kısmını kapatıyor; çevirdiği kol kadrajda yok, boks duruşu gibi.",
-   "oneri": "camera.keys yana alınıp paslı kol ön planda gösterilsin."
-  },
-  {
-   "sahne": "SCENE_002",
-   "kategori": "kamera",
-   "onem": "MINOR",
-   "mesaj": "4.0-4.8: köpeğin başı sol kenardan çıkıyor, gövde kalıyor.",
-   "oneri": "camera.keys[1] look x 3.6 yerine ~5 ve pos x aynı oranda sağa değil, köpeğin başını kadrajda tutacak yöne; ya da fov 44 yerine 54."
-  },
-  {
-   "sahne": "SCENE_008",
-   "kategori": "kamera",
-   "onem": "MINOR",
-   "mesaj": "15.63-15.9: ön plandaki kahverengi kütle (çocuğun saçı) solu kapatıyor, öğretmenin yüzü pencere çıtasının arkasında.",
-   "oneri": "keys[0].pos ~0.8 birim camdan yana kaydırılsın; öğretmen çıtadan uzaklaşsın."
+   "mesaj": "103.8-105.0: yumruk yüzün yarısını kapatıyor, çevrilen kol hâlâ kadrajda yok.",
+   "oneri": "Kamera çocuğun diğer yanına alınsın, paslı kol ön planda görünsün."
   },
   {
    "sahne": "SCENE_017",
    "kategori": "senaryo",
    "onem": "MINOR",
-   "mesaj": "35.6-36.9: 'Peki ama, kimdi?' sorusunda çocuk hafif gülümsüyor; merak okunmuyor.",
-   "oneri": "CHAR_014 faces: normal yerine hayran."
+   "mesaj": "35.6-36.9: çocuk hâlâ gülümsüyor; altyazı ağzının üstüne geliyor.",
+   "oneri": "faces normal yerine hayran; look y biraz düşürülsün."
   },
   {
-   "sahne": "SCENE_026",
+   "sahne": "SCENE_008",
    "kategori": "kamera",
    "onem": "MINOR",
-   "mesaj": "55.3-58.6: amaç yalnız yaklaşan çizmeler; kadrajda yüz/sakal ve gövde var, baş üstten kesik.",
-   "oneri": "camera.keys look y 3.5/3.3 yerine ~2.2, fov ~36."
+   "mesaj": "15.63-15.9: saç solu, pencere çıtası öğretmenin yüzünü kapatıyor; değişmemiş.",
+   "oneri": "keys[0].pos ~0.8 birim yana."
   },
   {
-   "sahne": "SCENE_036",
-   "kategori": "senaryo",
-   "onem": "MINOR",
-   "mesaj": "İbrahim 043'te gözleri kapalı donuyor, 033-037'de gözleri açık donmuş görünüyor.",
-   "oneri": "043 donma yüzü açık göz olsun."
-  },
-  {
-   "sahne": "SCENE_039",
+   "sahne": "SCENE_002",
    "kategori": "kamera",
    "onem": "MINOR",
-   "mesaj": "86.0-88.3: kamera sağa kayınca sol sayfadaki isimler kesiliyor; 'bütün köyün adı' derken listenin yarısı görünmüyor.",
-   "oneri": "keys[1] kayması 'yazıyordu' kelimesine ertelensin; ilk 1,5 sn iki sayfa tam görünsün."
+   "mesaj": "4.2-4.8: köpeğin burnu ve yüzü hâlâ soldan çıkıyor.",
+   "oneri": "keys[1].look x köpeğin başına göre artırılsın."
   }
  ]
 }
