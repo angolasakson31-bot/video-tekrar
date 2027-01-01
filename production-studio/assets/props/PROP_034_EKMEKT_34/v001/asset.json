@@ -1,0 +1,17 @@
+{
+ "id": "PROP_034",
+ "ad": "Ekmek tepsisi",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Ekmek tepsisi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "ekmekT",
+  "params": {}
+ },
+ "builder": "ekmekT",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

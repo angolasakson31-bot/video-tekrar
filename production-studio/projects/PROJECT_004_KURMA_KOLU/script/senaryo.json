@@ -1,0 +1,47 @@
+{
+ "kaynak_gerekli": false,
+ "ozet": "Herkesin sırtında kurma kolu olan köyde kimsesiz bir çocuğu her gece, herkesin korktuğu İbrahim Dede kurar; dede donunca çocuk onu kurar ve bütün köy çocuğu kurmak için sıraya girer.",
+ "karakterler": [
+  "Banktaki çocuk",
+  "İbrahim Dede",
+  "Fırıncı",
+  "Öğretmen",
+  "Muhtar",
+  "Ayşe Teyze",
+  "Baba",
+  "Elif",
+  "Can"
+ ],
+ "mekanlar": [
+  "Yuvarlak köy meydanı",
+  "Ocaklı ev",
+  "Koltuklu ev"
+ ],
+ "zaman_cizgisi": [
+  "Gündüz: kural",
+  "Gece: çocuk kovulur",
+  "Akşam: korkulan adam",
+  "Dün gece: soğuk el",
+  "Donmuş sabah",
+  "Uyanış",
+  "Sıcak final gecesi"
+ ],
+ "nesneler": [
+  "Kurma kolu",
+  "Fener",
+  "Defter",
+  "Bank"
+ ],
+ "gerilim_noktalari": [
+  "SCENE_022",
+  "SCENE_027",
+  "SCENE_034"
+ ],
+ "duygu_noktalari": [
+  "SCENE_039",
+  "SCENE_043",
+  "SCENE_046",
+  "SCENE_054"
+ ],
+ "sonuc": "Korkulan adam herkesi koruyanmış; iyilik geri döner."
+}

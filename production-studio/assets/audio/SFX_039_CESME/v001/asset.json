@@ -1,0 +1,14 @@
+{
+ "id": "SFX_039",
+ "ad": "Çeşme suyu",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Çeşme suyu",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_039_CESME"
+ },
+ "dosya": "assets/audio/SFX_039_CESME.wav"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "SFX_034",
+ "ad": "Sabah kuşları",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Sabah kuşları",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_034_KUSLAR"
+ },
+ "dosya": "assets/audio/SFX_034_KUSLAR.wav"
+}

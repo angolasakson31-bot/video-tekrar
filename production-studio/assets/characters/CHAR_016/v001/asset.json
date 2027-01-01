@@ -1,0 +1,38 @@
+{
+ "id": "CHAR_016",
+ "ad": "Fırıncı",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Fırıncı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#f4f0e6",
+   "alt": "#6b6f7d",
+   "tip": "onluk",
+   "detay2": "#fffaf0",
+   "sapka": "asci",
+   "sac": "#2b1b14",
+   "stil": "kisa",
+   "biyik": 1,
+   "ten": "#e0a77d",
+   "kurma": "#e8853f"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#f4f0e6",
+  "alt": "#6b6f7d",
+  "tip": "onluk",
+  "detay2": "#fffaf0",
+  "sapka": "asci",
+  "sac": "#2b1b14",
+  "stil": "kisa",
+  "biyik": 1,
+  "ten": "#e0a77d",
+  "kurma": "#e8853f"
+ }
+}

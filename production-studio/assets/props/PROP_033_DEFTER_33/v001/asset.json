@@ -1,0 +1,17 @@
+{
+ "id": "PROP_033",
+ "ad": "Kurulanlar defteri",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Kurulanlar defteri",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "defter",
+  "params": {}
+ },
+ "builder": "defter",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

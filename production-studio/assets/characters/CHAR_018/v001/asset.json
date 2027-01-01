@@ -1,0 +1,42 @@
+{
+ "id": "CHAR_018",
+ "ad": "Muhtar",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Muhtar",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#fff4e0",
+   "alt": "#3a3f58",
+   "tip": "yelek",
+   "detay": "#8a3b4c",
+   "sac": "#8a8f9c",
+   "stil": "kisa",
+   "biyik": 1,
+   "sapka": "fotr",
+   "sapkaR": "#2f3550",
+   "ten": "#eebf97",
+   "boy": 1.02,
+   "kurma": "#c9d2dc"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#fff4e0",
+  "alt": "#3a3f58",
+  "tip": "yelek",
+  "detay": "#8a3b4c",
+  "sac": "#8a8f9c",
+  "stil": "kisa",
+  "biyik": 1,
+  "sapka": "fotr",
+  "sapkaR": "#2f3550",
+  "ten": "#eebf97",
+  "boy": 1.02,
+  "kurma": "#c9d2dc"
+ }
+}

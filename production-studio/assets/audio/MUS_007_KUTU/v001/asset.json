@@ -1,0 +1,14 @@
+{
+ "id": "MUS_007",
+ "ad": "Müzik kutusu valsi, neşeli",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Müzik kutusu valsi, neşeli",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "MUS_007_KUTU"
+ },
+ "dosya": "assets/audio/MUS_007_KUTU.wav"
+}

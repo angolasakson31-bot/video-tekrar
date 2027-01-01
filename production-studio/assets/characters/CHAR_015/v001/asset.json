@@ -1,0 +1,46 @@
+{
+ "id": "CHAR_015",
+ "ad": "İbrahim Dede",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "İbrahim Dede",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#39415a",
+   "alt": "#2c2c36",
+   "palto": "#3b4562",
+   "yaka": "#5b4a44",
+   "sac": "#e4e2de",
+   "stil": "kisa",
+   "ten": "#e6bd98",
+   "sakal": 1,
+   "sapka": "fotr",
+   "sapkaR": "#4a3832",
+   "ayk": "#2a1f1a",
+   "boy": 1.1,
+   "kurma": "pas",
+   "kurmaB": 1.05
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#39415a",
+  "alt": "#2c2c36",
+  "palto": "#3b4562",
+  "yaka": "#5b4a44",
+  "sac": "#e4e2de",
+  "stil": "kisa",
+  "ten": "#e6bd98",
+  "sakal": 1,
+  "sapka": "fotr",
+  "sapkaR": "#4a3832",
+  "ayk": "#2a1f1a",
+  "boy": 1.1,
+  "kurma": "pas",
+  "kurmaB": 1.05
+ }
+}

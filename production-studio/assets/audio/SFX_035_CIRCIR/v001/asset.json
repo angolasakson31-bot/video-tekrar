@@ -1,0 +1,14 @@
+{
+ "id": "SFX_035",
+ "ad": "Gece böcekleri",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Gece böcekleri",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_035_CIRCIR"
+ },
+ "dosya": "assets/audio/SFX_035_CIRCIR.wav"
+}

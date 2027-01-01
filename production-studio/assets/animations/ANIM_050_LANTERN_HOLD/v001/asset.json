@@ -1,0 +1,39 @@
+{
+ "id": "ANIM_050_LANTERN_HOLD",
+ "ad": "Fener tutma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Fener tutma",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "anahtar kare (JSON)",
+ "dur": 2,
+ "keys": [
+  {
+   "t": 0,
+   "sagK": [
+    -1.25,
+    0,
+    -0.05
+   ],
+   "govde": [
+    0.1,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 1,
+   "sagK": [
+    -1.3,
+    0,
+    -0.05
+   ],
+   "govde": [
+    0.1,
+    0,
+    0
+   ]
+  }
+ ]
+}

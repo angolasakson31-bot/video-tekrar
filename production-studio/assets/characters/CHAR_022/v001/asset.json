@@ -1,0 +1,36 @@
+{
+ "id": "CHAR_022",
+ "ad": "Can (kurmalı)",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Can (kurmalı)",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#ef8a3a",
+   "alt": "#3f5a4a",
+   "tip": "cizgili",
+   "detay2": "#fff0d0",
+   "sac": "#20140f",
+   "stil": "kisa",
+   "ten": "#c98a62",
+   "boy": 0.74,
+   "kurma": "#7ab648"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#ef8a3a",
+  "alt": "#3f5a4a",
+  "tip": "cizgili",
+  "detay2": "#fff0d0",
+  "sac": "#20140f",
+  "stil": "kisa",
+  "ten": "#c98a62",
+  "boy": 0.74,
+  "kurma": "#7ab648"
+ }
+}

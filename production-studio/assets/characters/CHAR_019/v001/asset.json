@@ -1,0 +1,38 @@
+{
+ "id": "CHAR_019",
+ "ad": "Ayşe Teyze",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Ayşe Teyze",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#e0708a",
+   "alt": "#6b4a7a",
+   "tip": "hirka",
+   "detay": "#e88aa0",
+   "detay2": "#fff1dc",
+   "sac": "#3a241a",
+   "stil": "uzun",
+   "ten": "#d99b72",
+   "boy": 0.95,
+   "kurma": "#b58cff"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#e0708a",
+  "alt": "#6b4a7a",
+  "tip": "hirka",
+  "detay": "#e88aa0",
+  "detay2": "#fff1dc",
+  "sac": "#3a241a",
+  "stil": "uzun",
+  "ten": "#d99b72",
+  "boy": 0.95,
+  "kurma": "#b58cff"
+ }
+}

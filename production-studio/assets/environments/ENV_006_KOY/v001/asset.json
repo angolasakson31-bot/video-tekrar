@@ -1,0 +1,21 @@
+{
+ "id": "ENV_006_KOY",
+ "ad": "Kurma kolu köyü",
+ "kategori": "environments",
+ "surum": 1,
+ "aciklama": "Yuvarlak meydan, merkez (0,2,0) çeşme. Evler yarıçap 31. Fırın -30°, öğretmen 0°, muhtar 30° yönünde (+z). Bank (7.5,-10.5). Tezgâhlar (-14.5,-4.5) (-14.2,6.5) (15,6.2). Yel değirmeni (30,84).",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "koy",
+  "params": {
+   "zemin": 2
+  }
+ },
+ "builder": "koy",
+ "params": {
+  "zemin": 2
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

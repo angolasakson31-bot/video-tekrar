@@ -1,0 +1,27 @@
+{
+ "id": "PROP_038",
+ "ad": "Parıltı patlaması",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Parıltı patlaması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "toz",
+  "params": {
+   "n": 46,
+   "renk": "#ffe08a",
+   "hiz": 7,
+   "omur": 1.4
+  }
+ },
+ "builder": "toz",
+ "params": {
+  "n": 46,
+  "renk": "#ffe08a",
+  "hiz": 7,
+  "omur": 1.4
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

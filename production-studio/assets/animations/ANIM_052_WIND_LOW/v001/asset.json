@@ -1,0 +1,83 @@
+{
+ "id": "ANIM_052_WIND_LOW",
+ "ad": "Eğilip kurma",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Eğilip kurma",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "anahtar kare (JSON)",
+ "dur": 0.9,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "sagK": [
+    -1.05,
+    0,
+    0.45
+   ],
+   "solK": [
+    -0.35,
+    0,
+    0.12
+   ],
+   "govde": [
+    0.5,
+    0,
+    0
+   ],
+   "bas": [
+    0.05,
+    0,
+    0.04
+   ]
+  },
+  {
+   "t": 0.5,
+   "sagK": [
+    -0.9,
+    0,
+    0
+   ],
+   "solK": [
+    -0.35,
+    0,
+    0.12
+   ],
+   "govde": [
+    0.54,
+    0,
+    0
+   ],
+   "bas": [
+    0.08,
+    0,
+    -0.04
+   ]
+  },
+  {
+   "t": 1,
+   "sagK": [
+    -1.05,
+    0,
+    0.45
+   ],
+   "solK": [
+    -0.35,
+    0,
+    0.12
+   ],
+   "govde": [
+    0.5,
+    0,
+    0
+   ],
+   "bas": [
+    0.05,
+    0,
+    0.04
+   ]
+  }
+ ]
+}

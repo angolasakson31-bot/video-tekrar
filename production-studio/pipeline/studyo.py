@@ -3,7 +3,7 @@
 import sys,subprocess,shutil,time as Z,numpy as np
 from difflib import SequenceMatcher as SM
 from ortak import *; import varlik as V
-PY=sys.executable; ENG=[yol("engine",x) for x in("modeller.js","studyo.js","kamera.js","modeller2.js","modeller3.js")]; SR=48000; ON=.12
+PY=sys.executable; ENG=[yol("engine",x) for x in("modeller.js","studyo.js","kamera.js","modeller2.js","modeller3.js","modeller4.js")]; SR=48000; ON=.12
 kos=lambda *a,**k:subprocess.run([str(x) for x in a],check=True,**k)
 class Proje:
     def __init__(s,ad): s.ad=ad; s.d=proje(ad); s.y=lambda *a:os.path.join(s.d,*a); s.c=db()
@@ -67,7 +67,7 @@ def zamanla(P):
             if not m: continue
             y=librosa.load(P.y("audio","kayit",sec[m]),sr=SR)[0]; iv=librosa.effects.split(y,top_db=38,frame_length=2048,hop_length=256); a=max(0,iv[0][0]-int(.03*SR)); e=min(len(y),iv[-1][1]+int(.09*SR)); y=y[a:e]
             if S.get("hece_hizi"): hiz=float(np.clip((S["hece_hizi"]/(max(1,len(re.findall("[aeıioöuü]",low(m))))/(len(y)/SR)))**.75,.92,1.5)) if not s.get("hiz") else s["hiz"] # cumleler arasi tempo farkini yumusat
-            tmp=P.y("audio","_a.wav"); sf.write(tmp,y,SR); kos("ffmpeg","-v","error","-y","-i",tmp,"-af",f"atempo={hiz}",tmp+"b.wav"); y=sf.read(tmp+"b.wav")[0]; os.remove(tmp); os.remove(tmp+"b.wav"); y=y/np.sqrt(np.mean(y[np.abs(y)>.01]**2))*.11; q=min(len(y),480); y[:q]*=np.linspace(0,1,q); y[-q:]*=np.linspace(1,0,q); d=len(y)/SR; dv=s.get("dev_sesi"); w_=pu[sec[m]]["kelime"]
+            tmp=P.y("audio","_a.wav"); sf.write(tmp,y,SR); kos("ffmpeg","-v","error","-y","-i",tmp,"-af",f"atempo={hiz}",tmp+"b.wav"); y=sf.read(tmp+"b.wav")[0]; os.remove(tmp); os.remove(tmp+"b.wav"); y=y/np.sqrt(np.mean(y[np.abs(y)>.01]**2))*.11*s.get("ses_guc",1); q=min(len(y),480); y[:q]*=np.linspace(0,1,q); y[-q:]*=np.linspace(1,0,q); d=len(y)/SR; dv=s.get("dev_sesi"); w_=pu[sec[m]]["kelime"]
             if dv:
                 i0=0 if dv is True else int(max(0,(next(q[1] for q in w_ if low(dv) in low(q[0]))-a/SR)/hiz-.05)*SR); k_=kalin(y[i0:],P.y("audio","_k.wav")); k_=k_+.18*np.concatenate([np.zeros(int(.09*SR)),k_])[:len(k_)]; z_=min(480,len(k_)); k_[:z_]*=np.linspace(0,1,z_); k_=k_/np.sqrt(np.mean(k_[np.abs(k_)>.01]**2))*.13; y=np.concatenate([y[:i0],k_])
             par.append((t,y))
@@ -81,6 +81,9 @@ def zamanla(P):
             for a in c.get("actions",[]): a["t0"]=f(a.get("at",0)); a["t1"]=f(a.get("until")); a["tut"]=a.get("hold",False)
             c["faces"]=[dict(face=q["face"],t0=f(q.get("at",0))) for q in c.get("faces",[])]
             if isinstance(c.get("face"),list): [q.update(t0=f(q.get("at",0))) for q in c["face"]]
+            if isinstance(c.get("donuk"),dict): D=c["donuk"]; D["t0"]=f(D.get("at",0)); D["t1"]=f(D["until"]) if "until" in D else 1e9
+            elif c.get("donuk"): c["donuk"]=dict(t0=0,t1=1e9)
+            for q in c.get("kol",[]): q["t0"]=f(q.get("at",0))
             if "go" in c: c["go"]=[f(x)/(son-bas) for x in c["go"]]
             if "yukAt" in c: c["yukAt"]=[f(x) for x in c["yukAt"]]
         for q in r.get("simsek",[])+r.get("pencereSon",[]): q["t0"]=f(q.get("at",0))
@@ -109,7 +112,7 @@ def zamanla(P):
     if amb: y=sf.read(ses_dosyasi(amb["id"]))[0]; F[:N]+=np.resize(y,N)*amb.get("gain",.08)
     B=S.get("music",[]); 
     for j,b in enumerate(B):
-        i0=int(next(r["bas"] for r in R if r["id"]==b["from"])*SR); i1=int(next(r["bas"] for r in R if r["id"]==B[j+1]["from"])*SR) if j+1<len(B) else N; y=np.resize(sf.read(ses_dosyasi(b["id"]))[0],i1-i0+int(.4*SR))[:len(mz)-i0].copy(); z=int(.4*SR); y[:z]*=np.linspace(0,1,z); y[-z:]*=np.linspace(1,0,z); mz[i0:i0+len(y)]+=y
+        i0=int(next(r["bas"] for r in R if r["id"]==b["from"])*SR); i1=int(next(r["bas"] for r in R if r["id"]==B[j+1]["from"])*SR) if j+1<len(B) else N; y=np.resize(sf.read(ses_dosyasi(b["id"]))[0],i1-i0+int(.4*SR))[:len(mz)-i0].copy(); z=int(.4*SR); y[:z]*=np.linspace(0,1,z); y[-z:]*=np.linspace(1,0,z); mz[i0:i0+len(y)]+=y*b.get("gain",1)
     z=int(.6*SR); mz=mz[:N]; mz[-z:]*=np.linspace(1,0,z); F=F[:N]; F[-z:]*=np.linspace(1,0,z); sf.write(P.y("audio","efekt.wav"),np.clip(F,-1,1),SR); sf.write(P.y("audio","muzik.wav"),mz*.6,SR)
     e=np.array([np.sqrt(np.mean(A[int(i/FPS*SR):int((i+1)/FPS*SR)]**2)+1e-12) for i in range(round(bas*FPS))]); e=np.convolve(e,[.25,.5,.25],"same"); e=np.clip(e/np.percentile(e,95),0,1)
     ids={x for r in R for x in [r["location"],*[c["id"] for c in r.get("characters",[])],*[p["id"] for p in r.get("props",[])]]}; an_ids={a["anim"] for r in R for c in r.get("characters",[]) for a in c.get("actions",[])}

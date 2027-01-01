@@ -1,0 +1,42 @@
+{
+ "id": "CHAR_014",
+ "ad": "Banktaki çocuk",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Banktaki çocuk",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#3fa7a0",
+   "alt": "#5a4a3a",
+   "tip": "cizgili",
+   "detay2": "#f2e2b8",
+   "sac": "#6a3a20",
+   "stil": "dagin",
+   "ten": "#f2c79c",
+   "boy": 0.78,
+   "ayk": "#7a4a30",
+   "atki": "#d8433f",
+   "kurma": "#f7c033",
+   "kurmaB": 1.05
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#3fa7a0",
+  "alt": "#5a4a3a",
+  "tip": "cizgili",
+  "detay2": "#f2e2b8",
+  "sac": "#6a3a20",
+  "stil": "dagin",
+  "ten": "#f2c79c",
+  "boy": 0.78,
+  "ayk": "#7a4a30",
+  "atki": "#d8433f",
+  "kurma": "#f7c033",
+  "kurmaB": 1.05
+ }
+}

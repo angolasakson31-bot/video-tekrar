@@ -1,0 +1,14 @@
+{
+ "id": "SFX_032",
+ "ad": "Kapı çalma",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kapı çalma",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_032_KAPIVUR"
+ },
+ "dosya": "assets/audio/SFX_032_KAPIVUR.wav"
+}

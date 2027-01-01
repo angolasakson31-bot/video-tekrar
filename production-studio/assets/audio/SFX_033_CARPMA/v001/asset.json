@@ -1,0 +1,14 @@
+{
+ "id": "SFX_033",
+ "ad": "Kapı çarpması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kapı çarpması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_033_CARPMA"
+ },
+ "dosya": "assets/audio/SFX_033_CARPMA.wav"
+}

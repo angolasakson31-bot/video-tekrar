@@ -1,0 +1,14 @@
+{
+ "id": "SFX_030",
+ "ad": "Mekanizmanın yerine oturması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Mekanizmanın yerine oturması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_030_KURTIK"
+ },
+ "dosya": "assets/audio/SFX_030_KURTIK.wav"
+}

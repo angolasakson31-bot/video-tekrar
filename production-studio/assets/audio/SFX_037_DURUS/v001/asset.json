@@ -1,0 +1,14 @@
+{
+ "id": "SFX_037",
+ "ad": "Mekanizmanın durması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Mekanizmanın durması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_037_DURUS"
+ },
+ "dosya": "assets/audio/SFX_037_DURUS.wav"
+}

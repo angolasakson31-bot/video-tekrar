@@ -1,0 +1,63 @@
+{
+ "id": "ANIM_043_YAWN",
+ "ad": "Esneyip gerinme",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "Esneyip gerinme",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "anahtar kare (JSON)",
+ "dur": 1,
+ "keys": [
+  {
+   "t": 0
+  },
+  {
+   "t": 0.5,
+   "solK": [
+    -2.5,
+    0,
+    0.9
+   ],
+   "sagK": [
+    -2.7,
+    0,
+    -0.8
+   ],
+   "govde": [
+    -0.16,
+    0,
+    0.05
+   ],
+   "bas": [
+    -0.28,
+    0,
+    0.08
+   ]
+  },
+  {
+   "t": 1,
+   "solK": [
+    -2.75,
+    0,
+    0.95
+   ],
+   "sagK": [
+    -2.9,
+    0,
+    -0.85
+   ],
+   "govde": [
+    -0.2,
+    0,
+    0.06
+   ],
+   "bas": [
+    -0.34,
+    0,
+    0.1
+   ],
+   "y": 0.04
+  }
+ ]
+}

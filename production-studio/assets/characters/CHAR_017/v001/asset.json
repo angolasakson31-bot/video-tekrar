@@ -1,0 +1,40 @@
+{
+ "id": "CHAR_017",
+ "ad": "Öğretmen",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Öğretmen",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#4f8f7a",
+   "alt": "#3b4a68",
+   "tip": "hirka",
+   "detay": "#5fa88f",
+   "detay2": "#fff3e0",
+   "sac": "#5a3220",
+   "stil": "topuz",
+   "gozluk": 1,
+   "ten": "#efc3a0",
+   "boy": 0.97,
+   "kurma": "#7fc8e8"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#4f8f7a",
+  "alt": "#3b4a68",
+  "tip": "hirka",
+  "detay": "#5fa88f",
+  "detay2": "#fff3e0",
+  "sac": "#5a3220",
+  "stil": "topuz",
+  "gozluk": 1,
+  "ten": "#efc3a0",
+  "boy": 0.97,
+  "kurma": "#7fc8e8"
+ }
+}

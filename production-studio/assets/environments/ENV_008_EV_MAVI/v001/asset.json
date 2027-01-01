@@ -1,0 +1,27 @@
+{
+ "id": "ENV_008_EV_MAVI",
+ "ad": "Koltuklu ev içi",
+ "kategori": "environments",
+ "surum": 1,
+ "aciklama": "ENV_007 ile aynı yerleşim, koltuk (6.6,2.4).",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "evici",
+  "params": {
+   "zemin": 2,
+   "d1": "#8fb8c8",
+   "d2": "#a2c8d6",
+   "koltuk": 1
+  }
+ },
+ "builder": "evici",
+ "params": {
+  "zemin": 2,
+  "d1": "#8fb8c8",
+  "d2": "#a2c8d6",
+  "koltuk": 1
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

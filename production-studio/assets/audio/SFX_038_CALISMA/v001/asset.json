@@ -1,0 +1,14 @@
+{
+ "id": "SFX_038",
+ "ad": "Mekanizmanın çalışması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Mekanizmanın çalışması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_038_CALISMA"
+ },
+ "dosya": "assets/audio/SFX_038_CALISMA.wav"
+}

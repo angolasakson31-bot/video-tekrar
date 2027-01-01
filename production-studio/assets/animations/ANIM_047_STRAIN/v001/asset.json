@@ -1,0 +1,84 @@
+{
+ "id": "ANIM_047_STRAIN",
+ "ad": "İki elle zorlanarak çevirme",
+ "kategori": "animations",
+ "surum": 1,
+ "aciklama": "İki elle zorlanarak çevirme",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "anahtar kare (JSON)",
+ "dur": 0.7,
+ "loop": true,
+ "keys": [
+  {
+   "t": 0,
+   "solK": [
+    -2.05,
+    0,
+    -0.5
+   ],
+   "sagK": [
+    -2.05,
+    0,
+    0.5
+   ],
+   "govde": [
+    0.05,
+    0.22,
+    0.12
+   ],
+   "bas": [
+    -0.2,
+    -0.1,
+    0
+   ]
+  },
+  {
+   "t": 0.5,
+   "solK": [
+    -1.95,
+    0,
+    -0.25
+   ],
+   "sagK": [
+    -2.2,
+    0,
+    0.6
+   ],
+   "govde": [
+    0.2,
+    -0.22,
+    -0.14
+   ],
+   "bas": [
+    -0.25,
+    0.15,
+    0
+   ],
+   "y": 0.05
+  },
+  {
+   "t": 1,
+   "solK": [
+    -2.05,
+    0,
+    -0.5
+   ],
+   "sagK": [
+    -2.05,
+    0,
+    0.5
+   ],
+   "govde": [
+    0.05,
+    0.22,
+    0.12
+   ],
+   "bas": [
+    -0.2,
+    -0.1,
+    0
+   ]
+  }
+ ]
+}

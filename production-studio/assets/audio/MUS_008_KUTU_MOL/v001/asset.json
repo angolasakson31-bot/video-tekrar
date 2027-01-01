@@ -1,0 +1,14 @@
+{
+ "id": "MUS_008",
+ "ad": "Müzik kutusu valsi, hüzünlü",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Müzik kutusu valsi, hüzünlü",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "MUS_008_KUTU_MOL"
+ },
+ "dosya": "assets/audio/MUS_008_KUTU_MOL.wav"
+}

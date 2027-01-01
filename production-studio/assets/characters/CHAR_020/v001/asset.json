@@ -1,0 +1,38 @@
+{
+ "id": "CHAR_020",
+ "ad": "Baba",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Baba",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#4a7ab8",
+   "alt": "#3a3f4e",
+   "tip": "yelek",
+   "detay": "#2f4a78",
+   "sac": "#2b1b14",
+   "stil": "kisa",
+   "biyik": 1,
+   "ten": "#e6b48c",
+   "boy": 1.02,
+   "kurma": "#f2b632"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#4a7ab8",
+  "alt": "#3a3f4e",
+  "tip": "yelek",
+  "detay": "#2f4a78",
+  "sac": "#2b1b14",
+  "stil": "kisa",
+  "biyik": 1,
+  "ten": "#e6b48c",
+  "boy": 1.02,
+  "kurma": "#f2b632"
+ }
+}

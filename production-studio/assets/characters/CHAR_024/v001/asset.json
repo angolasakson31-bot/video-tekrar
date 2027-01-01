@@ -1,0 +1,34 @@
+{
+ "id": "CHAR_024",
+ "ad": "Köylü Pembe",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Köylü Pembe",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#d86a8c",
+   "alt": "#5a3b5e",
+   "tip": "cizgili",
+   "detay2": "#fff",
+   "sac": "#1d1512",
+   "stil": "dagin",
+   "ten": "#c98a62",
+   "kurma": "#5ec4b6"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#d86a8c",
+  "alt": "#5a3b5e",
+  "tip": "cizgili",
+  "detay2": "#fff",
+  "sac": "#1d1512",
+  "stil": "dagin",
+  "ten": "#c98a62",
+  "kurma": "#5ec4b6"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "proje": "PROJECT_004_KURMA_KOLU",
+ "tur": 0,
+ "on_kontrol": true,
+ "karar": "PASS",
+ "puan": {
+  "senaryo": 70,
+  "kamera": 100,
+  "gorsel": 100
+ },
+ "hatalar": [
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_017",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.8 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_022",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 1.3 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_026",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 1.1 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_028",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 1.1 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_044",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 1.2 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_049",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 1.2 kelime.",
+   "oneri": ""
+  }
+ ],
+ "yeniden_cizilecek": [],
+ "kanit": {
+  "bilincli_tercih": [
+   "SCENE_002 KAM_ENGEL: Koşan köpek",
+   "SCENE_008 KAM_KADRAJ: Camdan çocuğa dönüş",
+   "SCENE_010 KAM_ENGEL: Kapı açılınca yüz görünür",
+   "SCENE_011 KAM_ENGEL: Kapı yüzüne çarpılır",
+   "SCENE_012 KAM_ENGEL: Perde kapanır",
+   "SCENE_016 KAM_ENGEL: Kolun arkasından dolanma",
+   "SCENE_016 KAM_ONNESNE: Dönen kol bilerek ön planda",
+   "SCENE_020 KAM_KADRAJ: Sırttan, kapıya giren adam",
+   "SCENE_022 KAM_ONNESNE: Çocuğun omzundan bakış",
+   "SCENE_026 KAM_ENGEL: Yalnız çizmeler",
+   "SCENE_026 KAM_KADRAJ: Yalnız yaklaşan çizmeler",
+   "SCENE_027 KAM_KADRAJ: Özne kola değen el",
+   "SCENE_029 KAM_KADRAJ: Boş meydan, tek özne yok",
+   "SCENE_030 KAM_ENGEL: Ekmek tepsisi önünde",
+   "SCENE_032 KAM_KADRAJ: Donmuş kalabalık",
+   "SCENE_035 KAM_ENGEL: Çocuğun omzundan açılış",
+   "SCENE_037 KAM_KADRAJ: Özne koldaki el",
+   "SCENE_038 KAM_ENGEL: Özne defter",
+   "SCENE_038 KAM_KADRAJ: Özne düşen defter",
+   "SCENE_043 GOR_NESNE PROP_001_LANTERN: Yalnız ışık kaynağı",
+   "SCENE_044 KAM_KADRAJ: Özne paslı kol",
+   "SCENE_051 KAM_KADRAJ: Sırayla uyananlar",
+   "SCENE_053 GOR_NESNE PROP_001_LANTERN: Yalnız ışık kaynağı"
+  ]
+ },
+ "zaman": "2027-01-01 10:45:52"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "SFX_040",
+ "ad": "Defter düşmesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Defter düşmesi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_040_DEFTER"
+ },
+ "dosya": "assets/audio/SFX_040_DEFTER.wav"
+}

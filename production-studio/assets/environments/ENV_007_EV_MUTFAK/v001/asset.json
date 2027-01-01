@@ -1,0 +1,21 @@
+{
+ "id": "ENV_007_EV_MUTFAK",
+ "ad": "Ocaklı ev içi",
+ "kategori": "environments",
+ "surum": 1,
+ "aciklama": "Kamera -z tarafında, arka duvar z=7. Ocak (-5.6, 6), masa (7,3).",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "evici",
+  "params": {
+   "zemin": 2
+  }
+ },
+ "builder": "evici",
+ "params": {
+  "zemin": 2
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

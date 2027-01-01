@@ -1,0 +1,21 @@
+{
+ "id": "PROP_031",
+ "ad": "Açılan muhtar evi",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Açılan muhtar evi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "evKapi",
+  "params": {
+   "hangi": "muhtar"
+  }
+ },
+ "builder": "evKapi",
+ "params": {
+  "hangi": "muhtar"
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

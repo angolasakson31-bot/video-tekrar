@@ -1,0 +1,14 @@
+{
+ "id": "SFX_036",
+ "ad": "Paslı kol gıcırtısı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Paslı kol gıcırtısı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_036_PASLI"
+ },
+ "dosya": "assets/audio/SFX_036_PASLI.wav"
+}

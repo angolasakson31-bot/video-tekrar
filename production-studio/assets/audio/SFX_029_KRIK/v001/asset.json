@@ -1,0 +1,14 @@
+{
+ "id": "SFX_029",
+ "ad": "Kurma kolu çevrilmesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kurma kolu çevrilmesi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_029_KRIK"
+ },
+ "dosya": "assets/audio/SFX_029_KRIK.wav"
+}

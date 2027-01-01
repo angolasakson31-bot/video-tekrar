@@ -1,0 +1,14 @@
+{
+ "id": "SFX_031",
+ "ad": "Köpek havlaması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Köpek havlaması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket4.py)",
+ "tarif": {
+  "islev": "SFX_031_HAVLAMA"
+ },
+ "dosya": "assets/audio/SFX_031_HAVLAMA.wav"
+}
