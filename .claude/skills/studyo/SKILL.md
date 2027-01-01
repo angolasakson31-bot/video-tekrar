@@ -50,3 +50,8 @@ Tam örnek: `projects/PROJECT_002_PAMUK/script/sahneler.py` (çekim listesini `s
 - Geçişler ayrıca: `don` (kamera döner), `kapak` (göz kapağı; `sure`,`bekle`), `isik` (beyaz parlama).
 - Hızlı kontrol: önce `denetci.py PROJE --on`; kadrajı yalnız birkaç karede `render.cjs anlar` ile dene, tam çizimi en sona bırak. Çizim sürerken motor ve sahne dosyalarına dokunma.
 - Ellere yakın plan: kolun karşı tarafından çek, yoksa kol eli kapatır. Şapkalı ve eğilen karakterde bakış noktasını yüzün hizasına indir.
+
+## Kullanıcının onayladığı ses (bundan sonra hep bu)
+- Anlatıcı Google sesi **Puck**, coşkulu ve hızlı: etiketler `[very excited, energetic, fast]`, `[shocked, amazed]`, `[thrilled, shouting with joy, fast]`; cümleler ünlemli ve kısa. Hedef saniyede ~3 kelime, hızlandırma en çok 1.28 (rubberband, formant korunur), cümle arası en çok 0.17 sn. Kızgın/panik yan karakter Fenrir, kalın yaşlı/dev ses Algenib, kadın Kore.
+- Örnekler: `templates/ses_bloklari.ornek.py`, `templates/ses_montaj.ornek.py`. Ücretsiz Google kotası günlük ve model başına az: bölümleri birleştir, modelleri sırayla kullan.
+- Hikâye tercihi: ilk saniyede dev ve imkânsız görüntü, özgün ve gerçekten ürkütücü kötü karakter, zekice yenilgi, renk dönüşümü, yorum yazdıran açık son.
