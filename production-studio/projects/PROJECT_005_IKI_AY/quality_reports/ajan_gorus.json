@@ -1,89 +1,68 @@
 {
- "video": "a6097256be61fa22",
+ "video": "fe7c372ebf31e482",
  "bulgular": [
-  {
-   "sahne": "SCENE_016",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "\"Elini yakaladım\" derken eller hiç değmiyor (28.85-29.49 s): Elif'in eli Abi'nin elinin üstünde boşta, yüzü de saçının arkasında. Kayma bu yüzden anlaşılmıyor.",
-   "oneri": "Elif'in ilk yuk değerini (3.5) ve start x değerini eller birleşecek kadar düşür/yaklaştır; \"@kaydı\"ya kadar temas korunmalı. Kamerayı Elif'in yüzünü görecek tarafa al."
-  },
   {
    "sahne": "SCENE_017",
    "kategori": "gorsel",
    "onem": "MAJOR",
-   "mesaj": "\"Işığa doğru yükseldi\" denirken Elif 30.9 s'de ayın üst kenarına çıkıyor, 31.2 s'den sonra ayın epey üstünde, boş gökte. 18. çekimde yeniden ayın önünde.",
-   "oneri": "characters[ELIF].yuk [8,26] son değerini ay diskinin içinde bitecek kadar düşür (deneme: 15)."
+   "mesaj": "Eski bulgu kaldı: Elif \"yükseldi\" sözünde 31.1 s'de ayın üst kenarını geçiyor, 31.5 s'de tümüyle ayın üstünde, boş gökte bitiyor; ışığa değil yanından yukarı gidiyor.",
+   "oneri": "characters[CHAR_026].yuk [8,17] son değerini ay diskinin ortasında bitecek kadar düşür (deneme: 12)."
   },
   {
-   "sahne": "SCENE_024",
+   "sahne": "SCENE_039",
    "kategori": "gorsel",
    "onem": "MAJOR",
-   "mesaj": "Ağız kapanınca (43.8-44.37 s) kırmızı ağız içi çenenin altından taşıyor, dil çeneyi deliyor.",
-   "oneri": "agiz 0.25 altına inince PROP_041 ağız içi ve dilini gizle/küçült; ya da agiz sonunu 0.12 yap ve kamerayı çene altını görmeyecek kadar yükselt."
-  },
-  {
-   "sahne": "SCENE_029",
-   "kategori": "senaryo",
-   "onem": "MAJOR",
-   "mesaj": "\"Herkes ışığını söndürdü\" derken yalnız üst kat pencereleri kararıyor; iki sokak lambası ve alt pencereler yanık, meydan aynı parlaklıkta. 32 ve 35. çekimlerde pencereler yine yanık.",
-   "oneri": "@söndürdü anında lambaları ve alt pencereleri de söndür, ortam ışığını düşür (atmosphere ay_kara). 32 ve 35'te de pencereleri kapalı tut."
+   "mesaj": "68.1-68.67 s: canavar bize dönünce alt çenenin ortası tepenin içinde kalıyor, alt dişler tepenin önünde havada asılı duruyor; çekim bu kareyle bitiyor.",
+   "oneri": "PROP_041 pos y 60 değerini yükselt (deneme: 82, 42. çekimdeki gibi), son rot x 10 yerine 0, son agiz 0.25 yerine 0.1."
   },
   {
    "sahne": "SCENE_042",
    "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "73.5-74.17 s: alt çene tepelerin içinde kalıyor, alt dişler tepelerin önünde havada asılı duruyor. Yüz göz anının sonunu bozuyor.",
-   "oneri": "PROP_041 pos y değerini 60'tan yukarı al (deneme: 80) ya da z'yi tepelerin önüne çek; son agiz 0.45 yerine 0.3."
+   "onem": "MINOR",
+   "mesaj": "Eski bulgu azaldı ama bitmedi: 73.8-74.17 s arasında tepe alt çenenin ortasını kesiyor, ortadaki iki diş tepenin önünde boşta.",
+   "oneri": "Son agiz 0.45 yerine 0.3 ya da pos y 82 yerine 90."
   },
   {
-   "sahne": "SCENE_048",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "Olta ısırılmıyor: 84.28 s'de ay üst dudağın ve gözün içinden geçiyor, 84.5 s'de dişlerin ardında neredeyse görünmüyor, ağız sonra boş gibi kapanıyor. Çekim aysız başlıyor.",
-   "oneri": "yut yolunu dudağın önünden dolaştır; ay açık ağızda dişlerin arasında en az 0.25 s görünsün, sonra agiz 0 olsun. Açılış look noktasını ayı alacak şekilde sola kaydır."
-  },
-  {
-   "sahne": "SCENE_050",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "87.9 s'den sonra altın gökyüzü ağzın içindeki deliklerden ve gövdeden görünüyor; canavar cam gibi saydam. 51'de (90.5 s sonrası) neredeyse tümüyle saydamlaşıyor.",
-   "oneri": "karin artarken gövde ve ağız içi malzemesini opak tut, deliklerin arkasına koyu iç yüzey koy. 51'de saydamlaşma yerine canavarı tepelerin arkasına düşür."
-  },
-  {
-   "sahne": "SCENE_060",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "Kapanış uyarısındaki \"sus\" hareketi görünmüyor: kamera sağa kayınca susturan el sol kenarda kesiliyor (108.2 s'den sona), Abi köşede kalıyor.",
-   "oneri": "camera.keys 2. ve 3. look x değerlerini (-.1, -.2) artır (+x ekranda sol; deneme: .9) ya da Abi start x .95 yerine .3."
-  },
-  {
-   "sahne": "SCENE_014",
+   "sahne": "SCENE_016",
    "kategori": "gorsel",
    "onem": "MINOR",
-   "mesaj": "İlk yarıda (26.2-26.8 s) Elif'in başı gövdesine gömülü, ağzı kazağın arkasında kesik.",
-   "oneri": "bakyuk öncesi baş eğimini azalt ya da hareketi at=-1 ile yukarı bakışa yakın başlat."
+   "mesaj": "Eller artık birleşik görünüyor; Elif'in yüzü çekim boyunca saçının ve kolunun arkasında.",
+   "oneri": "Kamerayı Elif'in yüzünü görecek tarafa al."
   },
   {
    "sahne": "SCENE_036",
    "kategori": "senaryo",
    "onem": "MINOR",
-   "mesaj": "\"Yan yana dizdik\" derken kimse fenere dokunmuyor; dört kişi sırtı dönük, fenerler arkalarında dağınık.",
-   "oneri": "En az bir karaktere elde fener ver ve yere koydur; öndeki fenerleri düzgün sıra yap."
+   "mesaj": "Fenerler düzgün sırada, ama \"dizdik\" derken hâlâ kimse fenere dokunmuyor; karakterler sırtı dönük, sıra arkalarında.",
+   "oneri": "En az bir karaktere elde fener ver ve yere koydur."
   },
   {
-   "sahne": "SCENE_049",
+   "sahne": "SCENE_048",
    "kategori": "gorsel",
    "onem": "MINOR",
-   "mesaj": "Canavar ters dönmüş ve yüzü kadrajda yok; çatlayan şeyin karnı olduğu ilk bakışta zor okunuyor.",
-   "oneri": "rot [-18,136,34] değerini en az bir büyük göz görünecek kadar çevir ya da kamerayı geri al."
+   "mesaj": "Isırma okunuyor; ancak 84.7-85.6 s arasında olta sapının ucu alnın üstünde boşta bitiyor, 84.77 s'de alt dişler bir an çenesiz görünüyor.",
+   "oneri": "Ağız kapanırken sapın ucunu dudak çizgisinde ağza sok; pos y 62 değerini yükselt."
+  },
+  {
+   "sahne": "SCENE_051",
+   "kategori": "gorsel",
+   "onem": "MINOR",
+   "mesaj": "90.2-90.7 s: canavarın çenesi keskin bir çizgiyle ikiye bölünüyor, bir yanı lacivert bir yanı gri; sonra gövde bütünüyle soluk griye dönüyor.",
+   "oneri": "Parıltı ya da sis hacminin gövdeyi kesmesini önle; PROP_041 son pos z 290 değerini küçült (deneme: 230)."
   },
   {
    "sahne": "SCENE_057",
-   "kategori": "senaryo",
+   "kategori": "gorsel",
    "onem": "MINOR",
-   "mesaj": "\"Kırptı\" sözü 103.33 s'de bitiyor, göz ancak yaklaşık 103.6 s'de kapanıyor. Yarı açık karede kapalı göz çizgileri gözün üstünde kalıyor (103.48 s).",
-   "oneri": "Göz kapanma anahtarlarını .62/.74'ten \"@kırptı\" sözüne bağla; goz>0 iken cizgi=0."
+   "mesaj": "Kırpma artık söze oturuyor; yarı açık göz karelerinde (102.7 s) kapalı göz çizgileri hâlâ gözün üstünde.",
+   "oneri": "goz 0'dan büyükken cizgi=0."
+  },
+  {
+   "sahne": "SCENE_060",
+   "kategori": "gorsel",
+   "onem": "MINOR",
+   "mesaj": "El artık kadrajda; 108.1-109.15 s'de altyazı Abi'nin gözlerinin üstüne biniyor.",
+   "oneri": "camera.keys 2. ve 3. look y değerini yüz altyazının üstünde kalacak kadar düşür."
   }
  ]
 }
