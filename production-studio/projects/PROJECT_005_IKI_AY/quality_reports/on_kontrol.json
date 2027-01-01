@@ -38,7 +38,7 @@
    "sahne": "SCENE_049",
    "kategori": "senaryo",
    "onem": "MINOR",
-   "mesaj": "Sahne 1.0 saniye.",
+   "mesaj": "Sahne 1.1 saniye.",
    "oneri": ""
   },
   {
@@ -81,10 +81,9 @@
    "SCENE_037 KAM_ENGEL: Kalabalığın arkasından yükselen kamera",
    "SCENE_043 KAM_KADRAJ: Özne dalan canavar, önde kaçanlar",
    "SCENE_051 KAM_KADRAJ: Özne fışkıran yıldızlar",
-   "SCENE_051 GOR_NESNE PROP_042: Binlerce küçük yıldız; önizlemede gözle görüldü",
    "SCENE_053 KAM_KADRAJ: Özne gökten inen Elif",
    "SCENE_059 KAM_KADRAJ: Özne gökyüzü"
   ]
  },
- "zaman": "2027-01-01 18:33:00"
+ "zaman": "2027-01-01 19:10:45"
 }
