@@ -40,3 +40,13 @@ Tam örnek: `projects/PROJECT_002_PAMUK/script/sahneler.py` (çekim listesini `s
 - Ses rengi: `mix.ses` bir ffmpeg süzgeç zinciridir, yalnız kurguda uygulanır; süre değişmediği için yeniden çizim gerekmez (örnek: PROJECT_003, daha tok ses).
 - API anahtarı asla depoya yazılmaz. Google sesine uzun talimat verme, yüksek sesle okur; `[excited] [fast]` gibi kısa etiket yeter.
 - `SES_CUMLE` uyarısında denetçi kısa cümleyi bir de tek başına dinler (rapor: `ikinci_dinleme`).
+
+## Kurma Kolu köyü (PROJECT_004, en güncel örnek)
+Örnek: `projects/PROJECT_004_KURMA_KOLU/script/sahneler.py` (birinci ağız anlatım, 54 plan, ~2:17). Varlıklar `pipeline/paket4.py` ile kuruldu.
+- Köy ENV_006: yuvarlak meydan, çeşme ortada (0,0), bank (7.5,-10.5); kamera -z tarafında durur. Kahraman evler: firin -30°, okul 0°, muhtar 30°; `H(ev,lx,lz,y)` evin yerel noktasını dünyaya çevirir. Direklere dikkat: lambalar (12.4,-9.6) (-12,-11) (±19.6,9) (±7.4,20.5).
+- Açılan ev PROP_029/030/031: `p:{ac,perde,isik}`. Ev içi ENV_007/008.
+- Karakter alanları: `kol:[{at,deg}]` sırttaki kurma kolu, `donuk:true|{at,until}` donup solma, `donukYuz`, `yatik`. Sahnede `donukDunya:true` bütün köyü durdurur.
+- Eşyayı ele verme: prop'ta `elde:"CHAR_x"`, `ofs`, `egim`.
+- Geçişler ayrıca: `don` (kamera döner), `kapak` (göz kapağı; `sure`,`bekle`), `isik` (beyaz parlama).
+- Hızlı kontrol: önce `denetci.py PROJE --on`; kadrajı yalnız birkaç karede `render.cjs anlar` ile dene, tam çizimi en sona bırak. Çizim sürerken motor ve sahne dosyalarına dokunma.
+- Ellere yakın plan: kolun karşı tarafından çek, yoksa kol eli kapatır. Şapkalı ve eğilen karakterde bakış noktasını yüzün hizasına indir.
