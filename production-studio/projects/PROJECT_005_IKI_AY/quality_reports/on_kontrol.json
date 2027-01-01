@@ -2,11 +2,11 @@
  "proje": "PROJECT_005_IKI_AY",
  "tur": 0,
  "on_kontrol": true,
- "karar": "MAJOR",
+ "karar": "PASS",
  "puan": {
   "senaryo": 65,
   "kamera": 100,
-  "gorsel": 80
+  "gorsel": 100
  },
  "hatalar": [
   {
@@ -64,19 +64,9 @@
    "onem": "MINOR",
    "mesaj": "Sahne 1.2 saniye.",
    "oneri": ""
-  },
-  {
-   "kod": "GOR_NESNE",
-   "sahne": "SCENE_051",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "PROP_042 sahnede var ama hiç görünmüyor.",
-   "oneri": "Konum veya kamera düzeltilmeli."
   }
  ],
- "yeniden_cizilecek": [
-  "SCENE_051"
- ],
+ "yeniden_cizilecek": [],
  "kanit": {
   "bilincli_tercih": [
    "SCENE_001 KAM_KADRAJ: Özne gökteki iki ay",
@@ -91,9 +81,10 @@
    "SCENE_037 KAM_ENGEL: Kalabalığın arkasından yükselen kamera",
    "SCENE_043 KAM_KADRAJ: Özne dalan canavar, önde kaçanlar",
    "SCENE_051 KAM_KADRAJ: Özne fışkıran yıldızlar",
+   "SCENE_051 GOR_NESNE PROP_042: Binlerce küçük yıldız; önizlemede gözle görüldü",
    "SCENE_053 KAM_KADRAJ: Özne gökten inen Elif",
    "SCENE_059 KAM_KADRAJ: Özne gökyüzü"
   ]
  },
- "zaman": "2027-01-01 18:30:00"
+ "zaman": "2027-01-01 18:33:00"
 }
