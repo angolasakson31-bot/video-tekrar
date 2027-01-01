@@ -64,6 +64,8 @@ if not ON:
         for k,f in enumerate(K):
             if f.mean()<9: say[sahne(k)]=say.get(sahne(k),0)+1
         for a,b in say.items():
+            kp=any((next(s for s in SA if s["id"]==a)["camera"].get(z) or {}).get("tip")=="kapak" for z in("giris","cikis"))
+            if kp and b<=6: KANIT.setdefault("bilincli_tercih",[]).append(f"{a} TEK_SIYAH: göz kapağı geçişi, {b} kare"); continue # planli kapanma en fazla 0.2 sn siyah kalabilir
             if b/R["fps"]>=R["siyah_sn"]: e("TEK_SIYAH",a,"teknik","CRITICAL",f"{b} kare siyah.","Sahne yeniden çizilmeli.")
         d=[float(cv2.absdiff(K[i],K[i-1])[:200].mean()) for i in range(1,len(K))]; k=0
         for i,x in enumerate(d+[9]):
@@ -73,6 +75,7 @@ if not ON:
                 k=0
         for s in SA[1:]: # kesme gercekten planlanan karede mi
             k=s["k0"]
+            if (s["camera"].get("giris") or {}).get("tip") in("kapak","isik"): continue # kesme bilerek siyahin/isigin icinde saklanir
             if k<len(d) and d[k-1]<3*np.median(d) and "TEK_KESME" not in s.get("niyet",{}): e("TEK_KESME",s["id"],"teknik","MAJOR","Sahne geçişi planlanan karede değil.","Sahne yeniden çizilmeli.")
         # B) gorsel: videodaki piksel rengi, kutuphanedeki modelin rengiyle uyusuyor mu
         KANIT["renk"]={}; AT=oku(yol("templates","atmosfer.json")); lin=lambda h:np.array([int(h[i:i+2],16)/255 for i in(5,3,1)])**2.2 # BGR

@@ -242,10 +242,10 @@ Dialogue: 0,0:02:07.65,0:02:08.20,A,,0,0,0,,{\pos(540,1335)}YİNE BANKA {\c&H1FD
 Dialogue: 0,0:02:08.42,0:02:08.65,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}AMA{\c&HFFFFFF&} YER YOKTU
 Dialogue: 0,0:02:08.65,0:02:08.94,A,,0,0,0,,{\pos(540,1335)}AMA {\c&H1FD8FF&}YER{\c&HFFFFFF&} YOKTU
 Dialogue: 0,0:02:08.94,0:02:09.70,A,,0,0,0,,{\pos(540,1335)}AMA YER {\c&H1FD8FF&}YOKTU{\c&HFFFFFF&}
-Dialogue: 0,0:02:10.12,0:02:10.75,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BÜTÜN{\c&HFFFFFF&} KÖY
-Dialogue: 0,0:02:10.75,0:02:11.16,A,,0,0,0,,{\pos(540,1335)}BÜTÜN {\c&H1FD8FF&}KÖY{\c&HFFFFFF&}
-Dialogue: 0,0:02:11.16,0:02:11.53,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BENİ{\c&HFFFFFF&} KURMAK İÇİN
-Dialogue: 0,0:02:11.53,0:02:11.98,A,,0,0,0,,{\pos(540,1335)}BENİ {\c&H1FD8FF&}KURMAK{\c&HFFFFFF&} İÇİN
-Dialogue: 0,0:02:11.98,0:02:12.22,A,,0,0,0,,{\pos(540,1335)}BENİ KURMAK {\c&H1FD8FF&}İÇİN{\c&HFFFFFF&}
-Dialogue: 0,0:02:12.22,0:02:12.72,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}SIRAYA{\c&HFFFFFF&} GİRMİŞTİ
-Dialogue: 0,0:02:12.72,0:02:13.45,A,,0,0,0,,{\pos(540,1335)}SIRAYA {\c&H1FD8FF&}GİRMİŞTİ{\c&HFFFFFF&}
+Dialogue: 0,0:02:10.28,0:02:10.90,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BÜTÜN{\c&HFFFFFF&} KÖY
+Dialogue: 0,0:02:10.90,0:02:11.31,A,,0,0,0,,{\pos(540,1335)}BÜTÜN {\c&H1FD8FF&}KÖY{\c&HFFFFFF&}
+Dialogue: 0,0:02:11.31,0:02:11.68,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BENİ{\c&HFFFFFF&} KURMAK İÇİN
+Dialogue: 0,0:02:11.68,0:02:12.13,A,,0,0,0,,{\pos(540,1335)}BENİ {\c&H1FD8FF&}KURMAK{\c&HFFFFFF&} İÇİN
+Dialogue: 0,0:02:12.13,0:02:12.37,A,,0,0,0,,{\pos(540,1335)}BENİ KURMAK {\c&H1FD8FF&}İÇİN{\c&HFFFFFF&}
+Dialogue: 0,0:02:12.37,0:02:12.87,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}SIRAYA{\c&HFFFFFF&} GİRMİŞTİ
+Dialogue: 0,0:02:12.87,0:02:13.60,A,,0,0,0,,{\pos(540,1335)}SIRAYA {\c&H1FD8FF&}GİRMİŞTİ{\c&HFFFFFF&}

@@ -66,10 +66,7 @@
    "SCENE_010 KAM_ENGEL: Kapı açılınca yüz görünür",
    "SCENE_011 KAM_ENGEL: Kapı yüzüne çarpılır",
    "SCENE_012 KAM_ENGEL: Perde kapanır",
-   "SCENE_016 KAM_ENGEL: Kolun arkasından dolanma",
-   "SCENE_016 KAM_ONNESNE: Dönen kol bilerek ön planda",
    "SCENE_020 KAM_KADRAJ: Sırttan, kapıya giren adam",
-   "SCENE_022 KAM_ONNESNE: Çocuğun omzundan bakış",
    "SCENE_026 KAM_ENGEL: Yalnız çizmeler",
    "SCENE_026 KAM_KADRAJ: Yalnız yaklaşan çizmeler",
    "SCENE_027 KAM_KADRAJ: Özne kola değen el",
@@ -86,5 +83,5 @@
    "SCENE_053 GOR_NESNE PROP_001_LANTERN: Yalnız ışık kaynağı"
   ]
  },
- "zaman": "2027-01-01 10:47:26"
+ "zaman": "2027-01-01 11:36:36"
 }
