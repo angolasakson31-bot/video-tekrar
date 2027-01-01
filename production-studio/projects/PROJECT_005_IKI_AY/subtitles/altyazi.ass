@@ -201,50 +201,50 @@ Dialogue: 0,0:01:23.44,0:01:23.72,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,
 Dialogue: 0,0:01:23.72,0:01:24.18,A,,0,0,0,,{\pos(540,1335)}VE {\c&H1FD8FF&}CANAVAR{\c&HFFFFFF&}
 Dialogue: 0,0:01:24.18,0:01:24.50,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}ONU{\c&HFFFFFF&} ISIRDI!
 Dialogue: 0,0:01:24.50,0:01:25.35,A,,0,0,0,,{\pos(540,1335)}ONU {\c&H1FD8FF&}ISIRDI!{\c&HFFFFFF&}
-Dialogue: 0,0:01:26.44,0:01:26.96,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}KARNI{\c&HFFFFFF&}
-Dialogue: 0,0:01:26.96,0:01:27.40,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BOYDAN{\c&HFFFFFF&} BOYA
-Dialogue: 0,0:01:27.40,0:01:27.66,A,,0,0,0,,{\pos(540,1335)}BOYDAN {\c&H1FD8FF&}BOYA{\c&HFFFFFF&}
-Dialogue: 0,0:01:27.66,0:01:28.41,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}YARILDI!{\c&HFFFFFF&}
-Dialogue: 0,0:01:28.73,0:01:29.25,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}İÇİNDEN{\c&HFFFFFF&}
-Dialogue: 0,0:01:29.25,0:01:29.85,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BİNLERCE{\c&HFFFFFF&} YILDIZ
-Dialogue: 0,0:01:29.85,0:01:30.17,A,,0,0,0,,{\pos(540,1335)}BİNLERCE {\c&H1FD8FF&}YILDIZ{\c&HFFFFFF&}
-Dialogue: 0,0:01:30.17,0:01:30.96,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}FIŞKIRDI!{\c&HFFFFFF&}
-Dialogue: 0,0:01:31.59,0:01:31.95,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}MEĞER{\c&HFFFFFF&} YILLARDIR
-Dialogue: 0,0:01:31.95,0:01:32.49,A,,0,0,0,,{\pos(540,1335)}MEĞER {\c&H1FD8FF&}YILLARDIR{\c&HFFFFFF&}
-Dialogue: 0,0:01:32.49,0:01:33.09,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}YILDIZLARIMIZI{\c&HFFFFFF&}
-Dialogue: 0,0:01:33.09,0:01:33.78,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}YİYORMUŞ!{\c&HFFFFFF&}
-Dialogue: 0,0:01:33.89,0:01:34.20,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}VE{\c&HFFFFFF&} YILDIZLARIN
-Dialogue: 0,0:01:34.20,0:01:34.69,A,,0,0,0,,{\pos(540,1335)}VE {\c&H1FD8FF&}YILDIZLARIN{\c&HFFFFFF&}
-Dialogue: 0,0:01:34.69,0:01:35.11,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}ARASINDA{\c&HFFFFFF&}
-Dialogue: 0,0:01:35.11,0:01:35.53,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}ELİF{\c&HFFFFFF&} SÜZÜLEREK
-Dialogue: 0,0:01:35.53,0:01:35.98,A,,0,0,0,,{\pos(540,1335)}ELİF {\c&H1FD8FF&}SÜZÜLEREK{\c&HFFFFFF&}
-Dialogue: 0,0:01:35.98,0:01:36.56,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}İNDİ!{\c&HFFFFFF&}
-Dialogue: 0,0:01:37.08,0:01:37.23,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BU{\c&HFFFFFF&} GECE
-Dialogue: 0,0:01:37.23,0:01:37.45,A,,0,0,0,,{\pos(540,1335)}BU {\c&H1FD8FF&}GECE{\c&HFFFFFF&}
-Dialogue: 0,0:01:37.45,0:01:38.03,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}GÖKYÜZÜNDE{\c&HFFFFFF&} TEK BİR
-Dialogue: 0,0:01:38.03,0:01:38.29,A,,0,0,0,,{\pos(540,1335)}GÖKYÜZÜNDE {\c&H1FD8FF&}TEK{\c&HFFFFFF&} BİR
-Dialogue: 0,0:01:38.29,0:01:38.45,A,,0,0,0,,{\pos(540,1335)}GÖKYÜZÜNDE TEK {\c&H1FD8FF&}BİR{\c&HFFFFFF&}
-Dialogue: 0,0:01:38.45,0:01:38.61,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}AY{\c&HFFFFFF&} VAR
-Dialogue: 0,0:01:38.61,0:01:39.08,A,,0,0,0,,{\pos(540,1335)}AY {\c&H1FD8FF&}VAR{\c&HFFFFFF&}
-Dialogue: 0,0:01:39.10,0:01:39.48,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}SONUNDA{\c&HFFFFFF&}
-Dialogue: 0,0:01:39.48,0:01:40.37,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}GÜVENDEYİZ!{\c&HFFFFFF&}
-Dialogue: 0,0:01:40.58,0:01:40.78,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}AMA{\c&HFFFFFF&} AZ ÖNCE
-Dialogue: 0,0:01:40.78,0:01:41.08,A,,0,0,0,,{\pos(540,1335)}AMA {\c&H1FD8FF&}AZ{\c&HFFFFFF&} ÖNCE
-Dialogue: 0,0:01:41.08,0:01:41.48,A,,0,0,0,,{\pos(540,1335)}AMA AZ {\c&H1FD8FF&}ÖNCE{\c&HFFFFFF&}
-Dialogue: 0,0:01:42.05,0:01:42.37,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}O{\c&HFFFFFF&} AY GÖZ
-Dialogue: 0,0:01:42.37,0:01:42.63,A,,0,0,0,,{\pos(540,1335)}O {\c&H1FD8FF&}AY{\c&HFFFFFF&} GÖZ
-Dialogue: 0,0:01:42.63,0:01:42.87,A,,0,0,0,,{\pos(540,1335)}O AY {\c&H1FD8FF&}GÖZ{\c&HFFFFFF&}
-Dialogue: 0,0:01:42.87,0:01:43.58,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}KIRPTI{\c&HFFFFFF&}
-Dialogue: 0,0:01:44.26,0:01:44.59,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}SİZİN{\c&HFFFFFF&} ORADA KAÇ
-Dialogue: 0,0:01:44.59,0:01:44.73,A,,0,0,0,,{\pos(540,1335)}SİZİN {\c&H1FD8FF&}ORADA{\c&HFFFFFF&} KAÇ
-Dialogue: 0,0:01:44.73,0:01:45.01,A,,0,0,0,,{\pos(540,1335)}SİZİN ORADA {\c&H1FD8FF&}KAÇ{\c&HFFFFFF&}
-Dialogue: 0,0:01:45.01,0:01:45.17,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}AY{\c&HFFFFFF&} VAR?
-Dialogue: 0,0:01:45.17,0:01:45.64,A,,0,0,0,,{\pos(540,1335)}AY {\c&H1FD8FF&}VAR?{\c&HFFFFFF&}
-Dialogue: 0,0:01:45.64,0:01:45.76,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BİR{\c&HFFFFFF&} BAKIN!
-Dialogue: 0,0:01:45.76,0:01:46.37,A,,0,0,0,,{\pos(540,1335)}BİR {\c&H1FD8FF&}BAKIN!{\c&HFFFFFF&}
-Dialogue: 0,0:01:46.84,0:01:47.00,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}AMA{\c&HFFFFFF&} ADINIZI
-Dialogue: 0,0:01:47.00,0:01:47.44,A,,0,0,0,,{\pos(540,1335)}AMA {\c&H1FD8FF&}ADINIZI{\c&HFFFFFF&}
-Dialogue: 0,0:01:47.44,0:01:47.88,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}SÖYLERSE{\c&HFFFFFF&}
-Dialogue: 0,0:01:47.88,0:01:48.20,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}SAKIN{\c&HFFFFFF&} CEVAP
-Dialogue: 0,0:01:48.20,0:01:48.46,A,,0,0,0,,{\pos(540,1335)}SAKIN {\c&H1FD8FF&}CEVAP{\c&HFFFFFF&}
-Dialogue: 0,0:01:48.46,0:01:49.15,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}VERMEYİN!{\c&HFFFFFF&}
+Dialogue: 0,0:01:26.69,0:01:27.21,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}KARNI{\c&HFFFFFF&}
+Dialogue: 0,0:01:27.21,0:01:27.65,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BOYDAN{\c&HFFFFFF&} BOYA
+Dialogue: 0,0:01:27.65,0:01:27.91,A,,0,0,0,,{\pos(540,1335)}BOYDAN {\c&H1FD8FF&}BOYA{\c&HFFFFFF&}
+Dialogue: 0,0:01:27.91,0:01:28.66,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}YARILDI!{\c&HFFFFFF&}
+Dialogue: 0,0:01:28.98,0:01:29.50,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}İÇİNDEN{\c&HFFFFFF&}
+Dialogue: 0,0:01:29.50,0:01:30.10,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BİNLERCE{\c&HFFFFFF&} YILDIZ
+Dialogue: 0,0:01:30.10,0:01:30.42,A,,0,0,0,,{\pos(540,1335)}BİNLERCE {\c&H1FD8FF&}YILDIZ{\c&HFFFFFF&}
+Dialogue: 0,0:01:30.42,0:01:31.21,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}FIŞKIRDI!{\c&HFFFFFF&}
+Dialogue: 0,0:01:31.84,0:01:32.20,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}MEĞER{\c&HFFFFFF&} YILLARDIR
+Dialogue: 0,0:01:32.20,0:01:32.74,A,,0,0,0,,{\pos(540,1335)}MEĞER {\c&H1FD8FF&}YILLARDIR{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.74,0:01:33.34,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}YILDIZLARIMIZI{\c&HFFFFFF&}
+Dialogue: 0,0:01:33.34,0:01:34.03,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}YİYORMUŞ!{\c&HFFFFFF&}
+Dialogue: 0,0:01:34.14,0:01:34.45,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}VE{\c&HFFFFFF&} YILDIZLARIN
+Dialogue: 0,0:01:34.45,0:01:34.94,A,,0,0,0,,{\pos(540,1335)}VE {\c&H1FD8FF&}YILDIZLARIN{\c&HFFFFFF&}
+Dialogue: 0,0:01:34.94,0:01:35.36,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}ARASINDA{\c&HFFFFFF&}
+Dialogue: 0,0:01:35.36,0:01:35.78,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}ELİF{\c&HFFFFFF&} SÜZÜLEREK
+Dialogue: 0,0:01:35.78,0:01:36.23,A,,0,0,0,,{\pos(540,1335)}ELİF {\c&H1FD8FF&}SÜZÜLEREK{\c&HFFFFFF&}
+Dialogue: 0,0:01:36.23,0:01:36.81,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}İNDİ!{\c&HFFFFFF&}
+Dialogue: 0,0:01:37.33,0:01:37.48,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BU{\c&HFFFFFF&} GECE
+Dialogue: 0,0:01:37.48,0:01:37.70,A,,0,0,0,,{\pos(540,1335)}BU {\c&H1FD8FF&}GECE{\c&HFFFFFF&}
+Dialogue: 0,0:01:37.70,0:01:38.28,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}GÖKYÜZÜNDE{\c&HFFFFFF&} TEK BİR
+Dialogue: 0,0:01:38.28,0:01:38.54,A,,0,0,0,,{\pos(540,1335)}GÖKYÜZÜNDE {\c&H1FD8FF&}TEK{\c&HFFFFFF&} BİR
+Dialogue: 0,0:01:38.54,0:01:38.70,A,,0,0,0,,{\pos(540,1335)}GÖKYÜZÜNDE TEK {\c&H1FD8FF&}BİR{\c&HFFFFFF&}
+Dialogue: 0,0:01:38.70,0:01:38.86,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}AY{\c&HFFFFFF&} VAR
+Dialogue: 0,0:01:38.86,0:01:39.33,A,,0,0,0,,{\pos(540,1335)}AY {\c&H1FD8FF&}VAR{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.35,0:01:39.73,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}SONUNDA{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.73,0:01:40.62,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}GÜVENDEYİZ!{\c&HFFFFFF&}
+Dialogue: 0,0:01:40.83,0:01:41.03,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}AMA{\c&HFFFFFF&} AZ ÖNCE
+Dialogue: 0,0:01:41.03,0:01:41.33,A,,0,0,0,,{\pos(540,1335)}AMA {\c&H1FD8FF&}AZ{\c&HFFFFFF&} ÖNCE
+Dialogue: 0,0:01:41.33,0:01:41.73,A,,0,0,0,,{\pos(540,1335)}AMA AZ {\c&H1FD8FF&}ÖNCE{\c&HFFFFFF&}
+Dialogue: 0,0:01:42.30,0:01:42.62,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}O{\c&HFFFFFF&} AY GÖZ
+Dialogue: 0,0:01:42.62,0:01:42.88,A,,0,0,0,,{\pos(540,1335)}O {\c&H1FD8FF&}AY{\c&HFFFFFF&} GÖZ
+Dialogue: 0,0:01:42.88,0:01:43.12,A,,0,0,0,,{\pos(540,1335)}O AY {\c&H1FD8FF&}GÖZ{\c&HFFFFFF&}
+Dialogue: 0,0:01:43.12,0:01:43.83,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}KIRPTI{\c&HFFFFFF&}
+Dialogue: 0,0:01:44.51,0:01:44.84,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}SİZİN{\c&HFFFFFF&} ORADA KAÇ
+Dialogue: 0,0:01:44.84,0:01:44.98,A,,0,0,0,,{\pos(540,1335)}SİZİN {\c&H1FD8FF&}ORADA{\c&HFFFFFF&} KAÇ
+Dialogue: 0,0:01:44.98,0:01:45.26,A,,0,0,0,,{\pos(540,1335)}SİZİN ORADA {\c&H1FD8FF&}KAÇ{\c&HFFFFFF&}
+Dialogue: 0,0:01:45.26,0:01:45.42,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}AY{\c&HFFFFFF&} VAR?
+Dialogue: 0,0:01:45.42,0:01:45.89,A,,0,0,0,,{\pos(540,1335)}AY {\c&H1FD8FF&}VAR?{\c&HFFFFFF&}
+Dialogue: 0,0:01:45.89,0:01:46.01,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}BİR{\c&HFFFFFF&} BAKIN!
+Dialogue: 0,0:01:46.01,0:01:46.62,A,,0,0,0,,{\pos(540,1335)}BİR {\c&H1FD8FF&}BAKIN!{\c&HFFFFFF&}
+Dialogue: 0,0:01:47.09,0:01:47.25,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}AMA{\c&HFFFFFF&} ADINIZI
+Dialogue: 0,0:01:47.25,0:01:47.69,A,,0,0,0,,{\pos(540,1335)}AMA {\c&H1FD8FF&}ADINIZI{\c&HFFFFFF&}
+Dialogue: 0,0:01:47.69,0:01:48.13,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}SÖYLERSE{\c&HFFFFFF&}
+Dialogue: 0,0:01:48.13,0:01:48.45,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}SAKIN{\c&HFFFFFF&} CEVAP
+Dialogue: 0,0:01:48.45,0:01:48.71,A,,0,0,0,,{\pos(540,1335)}SAKIN {\c&H1FD8FF&}CEVAP{\c&HFFFFFF&}
+Dialogue: 0,0:01:48.71,0:01:49.40,A,,0,0,0,,{\pos(540,1335)}{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H1FD8FF&}VERMEYİN!{\c&HFFFFFF&}
