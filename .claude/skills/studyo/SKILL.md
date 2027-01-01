@@ -58,7 +58,10 @@ Tam örnek: `projects/PROJECT_002_PAMUK/script/sahneler.py` (çekim listesini `s
 - Hedefi uzak çekimde `sars` uzaklıkla büyür: 0,06-0,3 kullan. Köyde kamera z > -31 kalsın (giriş takı -32'de).
 - Canavarın sesi: Kore + hafif perde + `aecho`; efekti artırınca yazı çözücü de insan da anlamıyor, mutlaka geri dinlet.
 
-## Kullanıcının onayladığı ses (bundan sonra hep bu)
+## Kullanıcının seçtiği ses (en güncel: "A")
+- Çocuksu ses istemiyor: yetişkin, coşkulu, bir çırpıda. Kelime ve cümle araları kesilir, hız ve kalınlık `templates/ses_olgun.ornek.py` içindeki A ayarıyla verilir. Kayıt yönergesine "mature adult storyteller, no pauses" yaz; cümle içi üç nokta ve gereksiz virgül kullanma. Süre ~90 sn. Kötü karakter çizgi film gibi olmasın, gerçekten ürkütsün.
+
+## Önceki ses ayarı (A'nın ham kaydı için geçerli)
 - Anlatıcı Google sesi **Puck**, coşkulu ve hızlı: etiketler `[very excited, energetic, fast]`, `[shocked, amazed]`, `[thrilled, shouting with joy, fast]`; cümleler ünlemli ve kısa. Hedef saniyede ~3 kelime, hızlandırma en çok 1.28 (rubberband, formant korunur), cümle arası en çok 0.17 sn. Kızgın/panik yan karakter Fenrir, kalın yaşlı/dev ses Algenib, kadın Kore.
 - Örnekler: `templates/ses_bloklari.ornek.py`, `templates/ses_montaj.ornek.py`. Ücretsiz Google kotası günlük ve model başına az: bölümleri birleştir, modelleri sırayla kullan.
 - Hikâye tercihi: ilk saniyede dev ve imkânsız görüntü, özgün ve gerçekten ürkütücü kötü karakter, zekice yenilgi, renk dönüşümü, yorum yazdıran açık son.
