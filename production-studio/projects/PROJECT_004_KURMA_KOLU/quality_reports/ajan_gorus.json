@@ -1,61 +1,33 @@
 {
- "video": "ed0650bbcdf7927f",
+ "video": "7d957a312c3706dc",
  "bulgular": [
-  {
-   "sahne": "SCENE_043",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "97.2-97.45: İbrahim eğilince şapka hâlâ kendi gözlerini ve çocuğun yüzünü örtüyor.",
-   "oneri": "ANIM_052_WIND_LOW'un son derin eğilmesi kesilsin: 048'e geçiş 97.1'den önce başlasın ya da eğilme açısı yarıya insin."
-  },
-  {
-   "sahne": "SCENE_026",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "Fener kolu çekim başında aşağıdan yukarı ~0,15 sn'de fırlıyor; 55.38'de elde 1 kare yeşil leke. Aynı kol sıçraması 023 (48.3), 024 (50.1), 025 (51.8).",
-   "oneri": "ANIM_049_LANTERN_WALK t0 yaklaşık -1.0; kol baştan kalkık olsun."
-  },
-  {
-   "sahne": "SCENE_016",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "Oturan çocuğun gövdesi bank tahtasının içinden geçiyor; kazak ve atkı tahtanın altında görünüyor (34.1). 015, 017, 025, 028, 033'te de var.",
-   "oneri": "Oturma yüksekliği, kalça tahtanın üstüne gelecek kadar yükseltilsin."
-  },
   {
    "sahne": "SCENE_054",
    "kategori": "gorsel",
+   "onem": "MAJOR",
+   "mesaj": "130.4-133.5: İbrahim'in kolu ve eli, bankta oturan hasır şapkalı kadının yüzünün içinden geçiyor; kadın İbrahim'in yüzünü de büyük ölçüde kapatıyor.",
+   "oneri": "Hasır şapkalı kadın 053 ve 054'te bankın öbür ucuna (çocuktan ~2 birim uzağa) alınsın ya da 054'te İbrahim çocuğun diğer yanına geçsin."
+  },
+  {
+   "sahne": "SCENE_043",
+   "kategori": "gorsel",
    "onem": "MINOR",
-   "mesaj": "130.3-132.3: İbrahim'in ağzı ve sakalı çocuğun saçı arkasında; yüzü yandan ve kısmen görünüyor.",
-   "oneri": "İbrahim ~0,8 birim daha sola alınsın ya da yüzü kameraya ~30 derece dönsün."
+   "mesaj": "96.1-98: alçak açıda çocuk bankın üstünde havada duruyor gibi, bacakla tahta arasında boşluk görünüyor; 96.1-97.5'te ceket düğmesi sakalın içinden çıkıyor.",
+   "oneri": "Kamera y ~0,7 yükseltilsin; üst düğme gizlensin ya da baş eğimi azaltılsın."
+  },
+  {
+   "sahne": "SCENE_016",
+   "kategori": "kamera",
+   "onem": "MINOR",
+   "mesaj": "34.3-35.3: çocuğun başının üstü kadrajdan kesiliyor.",
+   "oneri": "camera.keys look y ~0,7 artırılsın."
   },
   {
    "sahne": "SCENE_045",
-   "kategori": "gorsel",
-   "onem": "MINOR",
-   "mesaj": "103.8-105.0: yumruk yüzün yarısını kapatıyor, çevrilen kol hâlâ kadrajda yok.",
-   "oneri": "Kamera çocuğun diğer yanına alınsın, paslı kol ön planda görünsün."
-  },
-  {
-   "sahne": "SCENE_017",
    "kategori": "senaryo",
    "onem": "MINOR",
-   "mesaj": "35.6-36.9: çocuk hâlâ gülümsüyor; altyazı ağzının üstüne geliyor.",
-   "oneri": "faces normal yerine hayran; look y biraz düşürülsün."
-  },
-  {
-   "sahne": "SCENE_008",
-   "kategori": "kamera",
-   "onem": "MINOR",
-   "mesaj": "15.63-15.9: saç solu, pencere çıtası öğretmenin yüzünü kapatıyor; değişmemiş.",
-   "oneri": "keys[0].pos ~0.8 birim yana."
-  },
-  {
-   "sahne": "SCENE_002",
-   "kategori": "kamera",
-   "onem": "MINOR",
-   "mesaj": "4.2-4.8: köpeğin burnu ve yüzü hâlâ soldan çıkıyor.",
-   "oneri": "keys[1].look x köpeğin başına göre artırılsın."
+   "mesaj": "103.7-105: yüz artık açık, ama çevrilen kol kadrajda yok; hareket boşa görünüyor.",
+   "oneri": "İbrahim'in paslı kolu ön planda kadraja girsin."
   }
  ]
 }
