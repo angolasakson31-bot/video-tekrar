@@ -18,6 +18,5 @@ for k,(s,e) in enumerate(m):
     p=a[max(0,s*h-int(.02*sr)):e*h+int(.03*sr)].copy(); p[:f]*=np.linspace(0,1,f); p[-f:]*=np.linspace(1,0,f); out=np.concatenate([out,p])
     if k+1<len(m) and (m[k+1][0]-e)*h/sr>.3: out=np.concatenate([out,np.zeros(int(.04*sr))])
 sf.write(D+"o0.wav",out,sr); print(len(a)/sr,"->",len(out)/sr)
-eq="highpass=f=70,equalizer=f=150:t=q:w=1:g={b},equalizer=f=4200:t=q:w=1:g=-1,acompressor=threshold=-20dB:ratio=3:attack=6:release=90:makeup=2,loudnorm=I=-15:TP=-2"
-for ad,fl in dict(A="rubberband=tempo=1.08:pitch=.96:formant=shifted,"+eq.format(b=1),B="rubberband=tempo=1.0:pitch=.93:formant=shifted,rubberband=tempo=1.1:pitch=.86:formant=preserved,"+eq.format(b=3)).items():
-    subprocess.run(["ffmpeg","-v","error","-y","-i",D+"o0.wav","-af",fl,"-ar","44100","-b:a","192k",D+f"Ses_{ad}.mp3"],check=True)
+TIZ3="rubberband=tempo=1.10:pitch=1.10:formant=shifted,highpass=f=130,equalizer=f=1200:t=q:w=1.4:g=4,equalizer=f=2400:t=q:w=1.2:g=4,equalizer=f=250:t=q:w=1:g=-4,asoftclip=type=tanh:threshold=.6,acompressor=threshold=-22dB:ratio=4:attack=4:release=70:makeup=3,loudnorm=I=-15:TP=-2"
+subprocess.run(["ffmpeg","-v","error","-y","-i",D+"o0.wav","-af",TIZ3,"-ar","44100","-b:a","192k",D+"Ses.mp3"],check=True)
