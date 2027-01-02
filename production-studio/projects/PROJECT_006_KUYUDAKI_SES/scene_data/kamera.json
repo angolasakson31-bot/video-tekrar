@@ -462,34 +462,34 @@
   "hareket": "path",
   "egri": "soft",
   "sure": 1.267,
-  "hiz": 1.59,
+  "hiz": 1.61,
   "baslangic": {
    "konum": [
-    -3.6,
+    -1.6,
     5.2,
     -16.6
    ],
    "hedef": [
-    0.5,
+    1.4,
     4.9,
-    -7
+    -6
    ],
-   "fov": 44,
-   "odak": 10.44
+   "fov": 46,
+   "odak": 11.02
   },
   "bitis": {
    "konum": [
-    -3.4,
+    -1.2,
     5.2,
     -14.6
    ],
    "hedef": [
-    0.2,
+    0.8,
     4.9,
-    -6.6
+    -5.6
    ],
-   "fov": 36,
-   "odak": 8.78
+   "fov": 34,
+   "odak": 9.22
   },
   "gecis": "cut"
  },
@@ -547,11 +547,11 @@
    ],
    "hedef": [
     -6,
-    5.4,
+    4.5,
     -3.2
    ],
    "fov": 42,
-   "odak": 10.88
+   "odak": 10.92
   },
   "bitis": {
    "konum": [
@@ -561,11 +561,11 @@
    ],
    "hedef": [
     -8,
-    7.5,
+    5.8,
     -3
    ],
    "fov": 50,
-   "odak": 14.95
+   "odak": 14.9
   },
   "gecis": "cut"
  },
@@ -964,12 +964,12 @@
     -30.6
    ],
    "hedef": [
-    4.8,
+    5.4,
     5.2,
-    -21
+    -20.5
    ],
-   "fov": 56,
-   "odak": 11.23
+   "fov": 60,
+   "odak": 11.97
   },
   "bitis": {
    "konum": [
@@ -1031,8 +1031,8 @@
   "aci": "eye",
   "hareket": "path",
   "egri": "soft",
-  "sure": 2.2,
-  "hiz": 0.5,
+  "sure": 2,
+  "hiz": 0.55,
   "baslangic": {
    "konum": [
     -3.4,
@@ -1221,8 +1221,8 @@
   "aci": "eye",
   "hareket": "path",
   "egri": "soft",
-  "sure": 3.233,
-  "hiz": 1.28,
+  "sure": 3.833,
+  "hiz": 1.08,
   "baslangic": {
    "konum": [
     1,
@@ -1245,11 +1245,11 @@
    ],
    "hedef": [
     0,
-    4.7,
+    5.55,
     -3
    ],
-   "fov": 34,
-   "odak": 5.41
+   "fov": 30,
+   "odak": 5.43
   },
   "gecis": "cut"
  },
@@ -1259,8 +1259,8 @@
   "aci": "eye",
   "hareket": "path",
   "egri": "soft",
-  "sure": 3.667,
-  "hiz": 1.98,
+  "sure": 3.7,
+  "hiz": 1.97,
   "baslangic": {
    "konum": [
     5.4,
@@ -1269,11 +1269,11 @@
    ],
    "hedef": [
     -7,
-    6.4,
+    5,
     -3.2
    ],
    "fov": 46,
-   "odak": 12.81
+   "odak": 12.85
   },
   "bitis": {
    "konum": [

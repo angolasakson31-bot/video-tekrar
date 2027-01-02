@@ -1,68 +1,47 @@
 {
- "video": "37c376de6ec50e0d",
+ "video": "34bc6ada0c533bdd",
  "bulgular": [
   {
-   "sahne": "SCENE_033",
+   "sahne": "SCENE_001",
    "kategori": "gorsel",
    "onem": "MAJOR",
-   "mesaj": "74.0-76.5 sn: Kayanın altından çıkan şey el gibi okunmuyor; parmaksız, düz bej bir küp ve arkasında gri bir blok görünüyor. Sessiz izleyen gerçek Kerem'in kuyuda kaldığını anlayamaz, açık sonun ilk yarısı kayboluyor.",
-   "oneri": "PROP_060 'kucuk' parçasına parmak ve Kerem'in çizgili kol ağzı eklenmeli ya da aralıktan Kerem'in korkmuş yüzü görünmeli. scenes.json içinde camera.keys son anahtar fov 34 -> 42 yapılırsa kol ve kaya aralığı birlikte görünür."
-  },
-  {
-   "sahne": "SCENE_028",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "61.2-62.0 sn: Sahnenin ilk karesinde kuyu adamın başının arkasında iri, mat sarı toplar beliriyor ve dağılıyor. Patlama düşüşten sonra olmalıydı; yenilgi anını karıştırıyor, düşüş bitince ise hiçbir şey olmuyor.",
-   "oneri": "PROP_038 k=0 iken de görünüyor ve sahne başında oynuyor; anahtarları (0, 0.84, 1) videoda karşılık bulmuyor. Ya zamanlaması düzeltilmeli ya da PROP_038 bu sahnenin props listesinden çıkarılmalı."
-  },
-  {
-   "sahne": "SCENE_028",
-   "kategori": "senaryo",
-   "onem": "MINOR",
-   "mesaj": "60.6-61.6 sn: 'Kendi içine düştü' denirken önce gövde kayboluyor, sonra baş gökyüzünde asılı kalıp küçülerek yok oluyor. Düşme ya da aynaya çekilme görünmüyor; sessiz izlenince sadece küçülüp yok olma olarak okunuyor.",
-   "oneri": "PROP_048 için pos anahtarı eklenip @içine -> 0.88 arasında kuyu ağzına (0, -20, 0) indirilebilir."
-  },
-  {
-   "sahne": "SCENE_013",
-   "kategori": "gorsel",
-   "onem": "MAJOR",
-   "mesaj": "26.7-27.2 sn: Annenin kolu Kerem'in yüzünü kapatıyor, sarılma değil yüzüne el uzatma gibi duruyor. Annenin yüzü hiç görünmediği için 'ağlayarak' da görülmüyor.",
-   "oneri": "Kamera yandan alınmalı: camera.keys pos yaklaşık [-9, 5.2, -8], look [0.3, 4.9, -6.6]. CHAR_028 end [0.8,-7.2] -> [0.2,-7.0]. Çizimden sonra kareyle doğrulanmalı."
-  },
-  {
-   "sahne": "SCENE_015",
-   "kategori": "kamera",
-   "onem": "MINOR",
-   "mesaj": "30.6-31.5 sn: Altyazı Kerem'in yüzünün tam üstüne geliyor, göz ve ağız kapanıyor. Yüz ancak altyazı bitince görülüyor. Aynı çakışma SCENE_034 dönüş anında da var (78.5 sn).",
-   "oneri": "camera.keys 2 ve 3 look y değerleri 7 ve 7.5 -> yaklaşık 5.8 ve 6.2; yüz altyazının üstüne çıkar."
-  },
-  {
-   "sahne": "SCENE_029",
-   "kategori": "senaryo",
-   "onem": "MINOR",
-   "mesaj": "64-66 sn: 24. sahnede kuyu adamın içine çekilen aşçı (CHAR_003) kuyudan çıkanların arasında yok. Onun yerine 10. sahnede evine kaçan hasır şapkalı köylü (CHAR_007) kaybolanlardan biri gibi çıkıyor.",
-   "oneri": "characters içinde CHAR_007 -> CHAR_003."
-  },
-  {
-   "sahne": "SCENE_022",
-   "kategori": "gorsel",
-   "onem": "MINOR",
-   "mesaj": "47.2-49.8 sn: 'Boş çivi' düz, turuncu bir daire gibi görünüyor; çivi olduğu anlaşılmıyor.",
-   "oneri": "Kamera hafif yandan bakmalı: son anahtar pos x 0 -> 3; PROP_050 çivisine metal malzeme ve duvardan çıkıntı verilmeli."
+   "mesaj": "2.00-2.17 sn: Altın araba kuyudan yükselirken ön tamponu ve iki farı kuyunun ön duvarının taşlarından dışarı çıkıyor, duvar boyunca yukarı kayıyor. Parlak ve karenin ortasında; kancada iç içe geçme olarak görülüyor.",
+   "oneri": "PROP_061 kuyu içindeyken duvara sığmalı: @altın anahtarında rot [-20,140,0] yerine araba dik (burnu yukarı, x yaklaşık -85) olsun, ağzı geçtikten sonra [10,235,8] konumuna dönsün; gerekirse scale 1.15 -> 0.8. Çizimden sonra 1.9-2.3 sn kareyle doğrulanmalı."
   },
   {
    "sahne": "SCENE_026",
    "kategori": "gorsel",
    "onem": "MINOR",
-   "mesaj": "56.1-57.6 sn: Boy aynası koşunun başından beri çocuğun yanında ayakta duruyor, çocuk önünden geçiyor, sonra ayna eline değmeden havalanıyor. 'Kaptım' hareketi görünmüyor.",
-   "oneri": "PROP_051 @kaptım pos [3.4,2.6,-20] çocuğun o andaki eline hizalanmalı; ANIM_055_REACH_UP 0.5 yerine @kaptım anında başlamalı."
+   "mesaj": "57.0-57.25 sn: Kaptığı anda çocuğun bacağı aynanın içinden geçiyor; ayağı aynanın altından ve arkasından çıkıyor, baş da çerçeveye giriyor.",
+   "oneri": "PROP_051 @kaptım pos z -20 -> yaklaşık -18.8 (çocuğun önünde kalsın); kareyle doğrulanmalı."
   },
   {
-   "sahne": "SCENE_001",
+   "sahne": "SCENE_029",
    "kategori": "gorsel",
    "onem": "MINOR",
-   "mesaj": "0.0-0.5 sn: İlk karede kırmızı arabanın altında altına benzemeyen mat bej toplar yığın halinde duruyor. Düşen araba merak uyandırıyor ama toplar anlamsız; altın çıkarken patlama da görünmüyor.",
-   "oneri": "PROP_038 yalnızca @altın anında görünmeli; düzelmezse props listesinden çıkarılmalı."
+   "mesaj": "64.3-65.5 sn: Aşçının kalkık kolu arkadaki kırmızı bereli adamın yüzünü büyük ölçüde kapatıyor. Aşçının önlüğünden de bacağı dışarı çıkıyor (64.67 sn).",
+   "oneri": "CHAR_003 actions ANIM_026_CHEER -> ANIM_034_WAVE_BIG ya da CHAR_006 start x -0.2 -> 0.3; kareyle doğrulanmalı."
+  },
+  {
+   "sahne": "SCENE_033",
+   "kategori": "gorsel",
+   "onem": "MINOR",
+   "mesaj": "75.2-77.0 sn: Kerem'in saçının üstü kayanın alt yüzüne giriyor, kaya ile saç aynı kahverengi olduğu için birbirine karışıyor. Yüz ve ağlama net okunuyor.",
+   "oneri": "CHAR_030 yuk [-3, 0.2] -> [-3, -0.2]; yüz altyazıya inerse look y de aynı oranda azaltılmalı."
+  },
+  {
+   "sahne": "SCENE_034",
+   "kategori": "gorsel",
+   "onem": "MINOR",
+   "mesaj": "77.8-78.5 sn: Gölge gövdesinin yanlarında dört koyu yuvarlak leke duruyor (henüz açılmamış kolların elleri). Hata gibi görünüyor ve dönüşü 'kim' sözünden önce ele veriyor.",
+   "oneri": "PROP_056 @kim anahtarında p.kol 0.1 -> 0."
+  },
+  {
+   "sahne": "SCENE_025",
+   "kategori": "kamera",
+   "onem": "MINOR",
+   "mesaj": "55.0 sn: 'O AN ANLADIM' altyazısı çocuğun ağzının üstüne geliyor, ifade kısmen kapanıyor.",
+   "oneri": "camera.keys ilk anahtar look y 7 -> yaklaşık 6.5; yüz altyazının üstüne çıkar."
   }
  ]
 }
