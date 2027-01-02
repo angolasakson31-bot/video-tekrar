@@ -84,3 +84,9 @@ Tam örnek: `projects/PROJECT_002_PAMUK/script/sahneler.py` (çekim listesini `s
 - Önce hikâye metni onaylanır, sonra ses örnekleri gösterilir, sonra video biter.
 - Eski videolar hakkında soru sorma, yalnız yeni hikâyeyi konuş.
 - Yüz Kişilik Köy: hem 13-20 yaş hem yetişkin için ayrı birer örnek istendi.
+
+## Anlatım tonu (çok izlenen Türkçe korku hikâyelerinden, 2026-27)
+- Sakin ve düz başla, heyecanı baştan harcama. Kelime arası boşluk yok; yalnız sürprizden hemen önce 0,4-0,5 sn sus.
+- En korkunç sözü bağırma, sesi alçalt. Son cümle kısa, yavaş ve düz.
+- Karakterler ayrı seslerle konuşsun (rakiplerin zayıf yanı hep aynı ses).
+- Google anahtarı yoksa Chatterbox: `c` harfi "k" okunuyor, seslendirme metninde `dj` yaz. Başa gelen fazla heceyi kes, her cümleyi 2-4 kez okutup yazıya çevirerek seç.
