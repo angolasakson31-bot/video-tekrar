@@ -75,3 +75,12 @@ Tam örnek: `projects/PROJECT_002_PAMUK/script/sahneler.py` (çekim listesini `s
 - Kısa kötü karakter cümlesi tek kelime olmasın ("Canlı." anlaşılmadı, "Bu sefer canlı istiyorum." anlaşıldı).
 - Başa takılan parça denetçide karakterin kendisi sayılır; ayna gibi çekimlerde `subject="PROP_..."` ver.
 
+## Hikâye temeli (kullanıcının kendi cevapları, yeni hikâyede tekrar sorma)
+- Ana duygu: merak. Kuyudaki Ses "karışıktı, merak ettirmedi": tek kural, tek soru, az kişi, tek ters köşe.
+- Süre 60-75 sn. Her hikâye tamamen ayrı, seri veya ortak dünya yok.
+- Kötü karakter görünür ve sade olur; çözüm tek ve hemen anlaşılan bir harekettir. Son açık ve ters köşeli.
+- Anlatan: hikâyedeki çocuğun kendisi, genç erkek sesi (16-18), çocuksu değil, kelime arası boşluksuz. Tiz 3 bırakıldı.
+- Karakterler yalnız vurucu yerde bir iki kısa söz söyler. Kan yok.
+- Önce hikâye metni onaylanır, sonra ses örnekleri gösterilir, sonra video biter.
+- Eski videolar hakkında soru sorma, yalnız yeni hikâyeyi konuş.
+- Yüz Kişilik Köy: hem 13-20 yaş hem yetişkin için ayrı birer örnek istendi.
