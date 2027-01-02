@@ -17,6 +17,10 @@ def ana(ad,et,dosya):
             k=[e[q] for q in range(c,c+len(n(x))) if q in e]; c+=len(n(x))
             if len(k)<.6*len(n(x)): break
             kes.append((x,w[yer[k[0]]],w[yer[k[-1]]],yer[k[0]],yer[k[-1]]))
+        if not kes and i<len(L) and len(w)<=len(L[i].split())+1 and len(y)/sr<5: # tek kisa cumle (ör. efektli canavar sesi) taninmadi: dosya oldugu gibi o cumledir, sureler harf payina gore
+            x=L[i]; iv=librosa.effects.split(y,top_db=30); t0,t1=iv[0][0]/sr,iv[-1][1]/sr; z=x.split(); T=sum(map(len,z)); c=0; kk=[]
+            for q in z: kk.append([" "+q,t0+(t1-t0)*c/T,t0+(t1-t0)*(c+len(q))/T,1.]); c+=len(q)
+            ad_=f"{ozet(x,ref)}_{et}.wav"; sf.write(K+ad_,y,sr); pu[ad_]=dict(puan=1.,kelime=kk,elle=True); sec[x]=ad_; i+=1; print(f,"1 cumle (taninmadi, butun alindi); toplam",i,flush=True); continue
         assert kes,'hizalanamadi: '+" ".join(q.word for q in w)
         dip=lambda a,b:(int(a*sr/240)+int(np.argmin(r[int(a*sr/240):max(int(a*sr/240)+1,int(b*sr/240))])))*240/sr
         sinir=[max(0,kes[0][1].start-.25)]+[dip(max(p[1].start+.05,p[2].end-.12),max(q[1].start+.1,p[2].end+.05)) for p,q in zip(kes,kes[1:])]+[len(y)/sr]
