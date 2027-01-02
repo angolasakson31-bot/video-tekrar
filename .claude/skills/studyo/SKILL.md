@@ -67,3 +67,11 @@ Tam örnek: `projects/PROJECT_002_PAMUK/script/sahneler.py` (çekim listesini `s
 - Anlatıcı Google sesi **Puck**, coşkulu ve hızlı: etiketler `[very excited, energetic, fast]`, `[shocked, amazed]`, `[thrilled, shouting with joy, fast]`; cümleler ünlemli ve kısa. Hedef saniyede ~3 kelime, hızlandırma en çok 1.28 (rubberband, formant korunur), cümle arası en çok 0.17 sn. Kızgın/panik yan karakter Fenrir, kalın yaşlı/dev ses Algenib, kadın Kore.
 - Örnekler: `templates/ses_bloklari.ornek.py`, `templates/ses_montaj.ornek.py`. Ücretsiz Google kotası günlük ve model başına az: bölümleri birleştir, modelleri sırayla kullan.
 - Hikâye tercihi: ilk saniyede dev ve imkânsız görüntü, özgün ve gerçekten ürkütücü kötü karakter, zekice yenilgi, renk dönüşümü, yorum yazdıran açık son.
+
+## Kuyudaki Ses'ten gelenler (PROJECT_006)
+- `engine/modeller6.js`: `kuyu` (poz: isik, kaya, el = taşan parmaklar, kucuk = çocuk eli, vur), `kuyuAdam` (boy, egil, kol, uzan, isik, yut, ic = kendi içine çöküş, maske), `yuzCik` (yüzü maske gibi çıkarma, `basta:"CHAR_..."` ile başa takılır), `kuyuIci` (yüzlerle dolu tünel), `ayna` (parla, ic, isin), `esya` (kasik / traktor / araba; alt = altın, tas = taş), `golge` (altı kollu duvar gölgesi), `izler`.
+- `sabit` ifadesi: göz kırpmayan donuk gülüş. Korku için `mutlu` yerine bunu kullan.
+- Korkutan şey parça parça gelir: önce ses, sonra parmaklar, sonra yanlış duran çocuk, sonra gölge, en son bütün gövde.
+- Kısa kötü karakter cümlesi tek kelime olmasın ("Canlı." anlaşılmadı, "Bu sefer canlı istiyorum." anlaşıldı).
+- Başa takılan parça denetçide karakterin kendisi sayılır; ayna gibi çekimlerde `subject="PROP_..."` ver.
+
