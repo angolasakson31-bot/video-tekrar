@@ -1,0 +1,14 @@
+{
+ "id": "SFX_060",
+ "ad": "Kayaya üç vuruş",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kayaya üç vuruş",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket6.py)",
+ "tarif": {
+  "islev": "SFX_060_VUR3"
+ },
+ "dosya": "assets/audio/SFX_060_VUR3.wav"
+}

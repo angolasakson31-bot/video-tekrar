@@ -1,0 +1,25 @@
+{
+ "id": "PROP_059",
+ "ad": "Sökülen ev mavi",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Sökülen ev mavi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller6.js)",
+ "uretim_tarifi": {
+  "builder": "evSokuk",
+  "params": {
+   "duvar": "#a9cdf5",
+   "cati": "#3b6cb8",
+   "panjur": "#d8604f"
+  }
+ },
+ "builder": "evSokuk",
+ "params": {
+  "duvar": "#a9cdf5",
+  "cati": "#3b6cb8",
+  "panjur": "#d8604f"
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

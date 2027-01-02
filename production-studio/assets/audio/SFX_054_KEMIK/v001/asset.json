@@ -1,0 +1,14 @@
+{
+ "id": "SFX_054",
+ "ad": "Kemik çıtırtısıyla uzama",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kemik çıtırtısıyla uzama",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket6.py)",
+ "tarif": {
+  "islev": "SFX_054_KEMIK"
+ },
+ "dosya": "assets/audio/SFX_054_KEMIK.wav"
+}

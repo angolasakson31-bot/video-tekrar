@@ -1,0 +1,14 @@
+{
+ "id": "SFX_061",
+ "ad": "Kuyunun iniltisi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kuyunun iniltisi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket6.py)",
+ "tarif": {
+  "islev": "SFX_061_KUYUIN"
+ },
+ "dosya": "assets/audio/SFX_061_KUYUIN.wav"
+}

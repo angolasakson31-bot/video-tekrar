@@ -1,0 +1,14 @@
+{
+ "id": "MUS_014",
+ "ad": "Korku kaçışı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Korku kaçışı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket6.py)",
+ "tarif": {
+  "islev": "MUS_014_KACIS"
+ },
+ "dosya": "assets/audio/MUS_014_KACIS.wav"
+}

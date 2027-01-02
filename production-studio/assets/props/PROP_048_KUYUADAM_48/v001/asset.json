@@ -1,0 +1,17 @@
+{
+ "id": "PROP_048",
+ "ad": "Kuyu yüzlü adam",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Kuyu yüzlü adam",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller6.js)",
+ "uretim_tarifi": {
+  "builder": "kuyuAdam",
+  "params": {}
+ },
+ "builder": "kuyuAdam",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

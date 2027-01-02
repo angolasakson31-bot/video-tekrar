@@ -1,0 +1,14 @@
+{
+ "id": "SFX_053",
+ "ad": "Altın şıngırtısı",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Altın şıngırtısı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket6.py)",
+ "tarif": {
+  "islev": "SFX_053_ALTIN"
+ },
+ "dosya": "assets/audio/SFX_053_ALTIN.wav"
+}

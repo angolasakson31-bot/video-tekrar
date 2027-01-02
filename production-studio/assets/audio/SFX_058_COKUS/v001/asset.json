@@ -1,0 +1,14 @@
+{
+ "id": "SFX_058",
+ "ad": "Kendi içine çökme",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kendi içine çökme",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket6.py)",
+ "tarif": {
+  "islev": "SFX_058_COKUS"
+ },
+ "dosya": "assets/audio/SFX_058_COKUS.wav"
+}

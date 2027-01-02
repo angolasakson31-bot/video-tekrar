@@ -3,7 +3,7 @@
 import sys,subprocess,shutil,time as Z,numpy as np
 from difflib import SequenceMatcher as SM
 from ortak import *; import varlik as V
-PY=sys.executable; ENG=[yol("engine",x) for x in("modeller.js","studyo.js","kamera.js","modeller2.js","modeller3.js","modeller4.js","modeller5.js")]; SR=48000; ON=.12
+PY=sys.executable; ENG=[yol("engine",x) for x in("modeller.js","studyo.js","kamera.js","modeller2.js","modeller3.js","modeller4.js","modeller5.js","modeller6.js")]; SR=48000; ON=.12
 kos=lambda *a,**k:subprocess.run([str(x) for x in a],check=True,**k)
 class Proje:
     def __init__(s,ad): s.ad=ad; s.d=proje(ad); s.y=lambda *a:os.path.join(s.d,*a); s.c=db()

@@ -1,0 +1,25 @@
+{
+ "id": "ENV_011_KUYU_KOYU",
+ "ad": "Kuyu köyü",
+ "kategori": "environments",
+ "surum": 1,
+ "aciklama": "ENV_009 yerleşimi, ortada çeşme yok; PROP_047 kuyu (0,2,0) konur.",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller6.js)",
+ "uretim_tarifi": {
+  "builder": "koy",
+  "params": {
+   "zemin": 2,
+   "sade": 1,
+   "cesmesiz": 1
+  }
+ },
+ "builder": "koy",
+ "params": {
+  "zemin": 2,
+  "sade": 1,
+  "cesmesiz": 1
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

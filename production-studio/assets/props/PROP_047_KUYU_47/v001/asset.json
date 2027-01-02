@@ -1,0 +1,17 @@
+{
+ "id": "PROP_047",
+ "ad": "Köy kuyusu",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Köy kuyusu",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller6.js)",
+ "uretim_tarifi": {
+  "builder": "kuyu",
+  "params": {}
+ },
+ "builder": "kuyu",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "PROP_053",
+ "ad": "Traktör",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Traktör",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller6.js)",
+ "uretim_tarifi": {
+  "builder": "esya",
+  "params": {
+   "tip": "traktor"
+  }
+ },
+ "builder": "esya",
+ "params": {
+  "tip": "traktor"
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

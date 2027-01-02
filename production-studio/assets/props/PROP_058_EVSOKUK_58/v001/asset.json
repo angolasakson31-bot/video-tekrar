@@ -1,0 +1,17 @@
+{
+ "id": "PROP_058",
+ "ad": "Sökülen ev",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Sökülen ev",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller6.js)",
+ "uretim_tarifi": {
+  "builder": "evSokuk",
+  "params": {}
+ },
+ "builder": "evSokuk",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

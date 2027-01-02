@@ -1,0 +1,21 @@
+{
+ "id": "PROP_060",
+ "ad": "Çatısız kuyu",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Çatısız kuyu",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller6.js)",
+ "uretim_tarifi": {
+  "builder": "kuyu",
+  "params": {
+   "catisiz": 1
+  }
+ },
+ "builder": "kuyu",
+ "params": {
+  "catisiz": 1
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

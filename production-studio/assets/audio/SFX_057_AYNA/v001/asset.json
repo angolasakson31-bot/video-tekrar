@@ -1,0 +1,14 @@
+{
+ "id": "SFX_057",
+ "ad": "Ayna çınlaması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Ayna çınlaması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket6.py)",
+ "tarif": {
+  "islev": "SFX_057_AYNA"
+ },
+ "dosya": "assets/audio/SFX_057_AYNA.wav"
+}

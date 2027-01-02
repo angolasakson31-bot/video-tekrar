@@ -1,0 +1,14 @@
+{
+ "id": "SFX_055",
+ "ad": "Yüzün yerinden çıkması",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Yüzün yerinden çıkması",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket6.py)",
+ "tarif": {
+  "islev": "SFX_055_KOPMA"
+ },
+ "dosya": "assets/audio/SFX_055_KOPMA.wav"
+}

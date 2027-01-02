@@ -1,0 +1,14 @@
+{
+ "id": "SFX_059",
+ "ad": "Kayanın düşmesi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Kayanın düşmesi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket6.py)",
+ "tarif": {
+  "islev": "SFX_059_KAYA"
+ },
+ "dosya": "assets/audio/SFX_059_KAYA.wav"
+}

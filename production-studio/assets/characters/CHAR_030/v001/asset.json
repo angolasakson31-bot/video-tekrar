@@ -1,0 +1,36 @@
+{
+ "id": "CHAR_030",
+ "ad": "Kerem",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Kerem",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#b9c4cf",
+   "alt": "#4a5568",
+   "tip": "cizgili",
+   "detay2": "#7f8fa3",
+   "sac": "#3a2014",
+   "stil": "dagin",
+   "ten": "#f2c79c",
+   "boy": 0.68,
+   "ayk": "#2e3440"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#b9c4cf",
+  "alt": "#4a5568",
+  "tip": "cizgili",
+  "detay2": "#7f8fa3",
+  "sac": "#3a2014",
+  "stil": "dagin",
+  "ten": "#f2c79c",
+  "boy": 0.68,
+  "ayk": "#2e3440"
+ }
+}

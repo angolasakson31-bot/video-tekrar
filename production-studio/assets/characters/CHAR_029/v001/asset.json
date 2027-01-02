@@ -1,0 +1,38 @@
+{
+ "id": "CHAR_029",
+ "ad": "Yusuf",
+ "kategori": "characters",
+ "surum": 1,
+ "aciklama": "Yusuf",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller.js + modeller4.js)",
+ "uretim_tarifi": {
+  "builder": "karakter",
+  "params": {
+   "ust": "#3d5a80",
+   "alt": "#2a2f3d",
+   "tip": "mont",
+   "detay": "#6d4c33",
+   "detay2": "#d8dde6",
+   "sac": "#1f1510",
+   "stil": "dagin",
+   "ten": "#e5b48a",
+   "boy": 0.98,
+   "ayk": "#3a2a20"
+  }
+ },
+ "builder": "karakter",
+ "params": {
+  "ust": "#3d5a80",
+  "alt": "#2a2f3d",
+  "tip": "mont",
+  "detay": "#6d4c33",
+  "detay2": "#d8dde6",
+  "sac": "#1f1510",
+  "stil": "dagin",
+  "ten": "#e5b48a",
+  "boy": 0.98,
+  "ayk": "#3a2a20"
+ }
+}

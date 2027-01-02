@@ -1159,5 +1159,341 @@
    "#ffc890",
    0.7
   ]
+ },
+ "ku_gunduz": {
+  "gokUst": "#4a4aa8",
+  "gokAlt": "#ffb07a",
+  "yildiz": 0,
+  "cisim": [
+   -0.5,
+   0.1,
+   1
+  ],
+  "cisimRenk": "#ffe0a8",
+  "bulut": "#ffc6a8",
+  "bulutIsik": "#a85a70",
+  "sis": [
+   80,
+   360
+  ],
+  "hemi": [
+   "#d8b8ff",
+   "#a0686a",
+   1.45
+  ],
+  "ana": [
+   "#ffb070",
+   2.7,
+   [
+    -0.75,
+    0.42,
+    -0.5
+   ]
+  ],
+  "dolgu": [
+   "#ffd8c0",
+   0.9
+  ],
+  "deniz": [
+   "#1a63a8",
+   "#3f9ed0"
+  ],
+  "pencere": 0.5,
+  "poz": 1.2,
+  "doy": 1.2,
+  "vinyet": 0.22,
+  "parlama": 0.26,
+  "kontur": [
+   "#ffc890",
+   1.2
+  ]
+ },
+ "ku_gece": {
+  "gokUst": "#02060c",
+  "gokAlt": "#12343c",
+  "yildiz": 0,
+  "cisim": [
+   0,
+   -1,
+   0
+  ],
+  "cisimRenk": "#000000",
+  "bulut": "#1a2350",
+  "bulutIsik": "#0a1030",
+  "sis": [
+   40,
+   260
+  ],
+  "hemi": [
+   "#5f95a8",
+   "#26303a",
+   1.2
+  ],
+  "ana": [
+   "#a8d4e0",
+   1.7,
+   [
+    -0.4,
+    0.75,
+    -0.5
+   ]
+  ],
+  "dolgu": [
+   "#ffcf9a",
+   0.8
+  ],
+  "deniz": [
+   "#12297a",
+   "#3a63c4"
+  ],
+  "pencere": 1.2,
+  "poz": 1.22,
+  "doy": 1.08,
+  "vinyet": 0.42,
+  "parlama": 0.4,
+  "kontur": [
+   "#a8e0f0",
+   1.8
+  ]
+ },
+ "ku_korku": {
+  "gokUst": "#03090c",
+  "gokAlt": "#1f4c56",
+  "yildiz": 0,
+  "cisim": [
+   0,
+   -1,
+   0
+  ],
+  "cisimRenk": "#000000",
+  "bulut": "#1a2350",
+  "bulutIsik": "#0a1030",
+  "sis": [
+   30,
+   190
+  ],
+  "hemi": [
+   "#5c93a2",
+   "#222a32",
+   1.25
+  ],
+  "ana": [
+   "#a8d4e0",
+   1.75,
+   [
+    0.4,
+    0.7,
+    -0.5
+   ]
+  ],
+  "dolgu": [
+   "#ffcf9a",
+   0.8
+  ],
+  "deniz": [
+   "#12297a",
+   "#3a63c4"
+  ],
+  "pencere": 0.05,
+  "poz": 1.22,
+  "doy": 1.0,
+  "vinyet": 0.52,
+  "parlama": 0.4,
+  "kontur": [
+   "#b0e8f4",
+   2.6
+  ]
+ },
+ "ku_sis": {
+  "gokUst": "#5d727a",
+  "gokAlt": "#93a6a8",
+  "yildiz": 0,
+  "cisim": [
+   0,
+   -1,
+   0
+  ],
+  "cisimRenk": "#000000",
+  "bulut": "#8c9ea4",
+  "bulutIsik": "#4a5a60",
+  "sis": [
+   14,
+   92
+  ],
+  "hemi": [
+   "#b4c6ca",
+   "#5d6468",
+   1.35
+  ],
+  "ana": [
+   "#dce8ea",
+   1.5,
+   [
+    -0.4,
+    0.8,
+    -0.5
+   ]
+  ],
+  "dolgu": [
+   "#ffcf9a",
+   0.8
+  ],
+  "deniz": [
+   "#12297a",
+   "#3a63c4"
+  ],
+  "pencere": 0.2,
+  "poz": 1.08,
+  "doy": 0.86,
+  "vinyet": 0.36,
+  "parlama": 0.2,
+  "kontur": [
+   "#a8e0f0",
+   1.8
+  ]
+ },
+ "ku_ic": {
+  "gokUst": "#000000",
+  "gokAlt": "#020405",
+  "yildiz": 0,
+  "cisim": [
+   0,
+   -1,
+   0
+  ],
+  "cisimRenk": "#000000",
+  "bulut": "#1a2350",
+  "bulutIsik": "#0a1030",
+  "sis": [
+   40,
+   140
+  ],
+  "hemi": [
+   "#4f7f8c",
+   "#1d2228",
+   0.55
+  ],
+  "ana": [
+   "#9cc8d4",
+   0.5,
+   [
+    0,
+    0.7,
+    -0.5
+   ]
+  ],
+  "dolgu": [
+   "#ffcf9a",
+   0.8
+  ],
+  "deniz": [
+   "#12297a",
+   "#3a63c4"
+  ],
+  "pencere": 0.05,
+  "poz": 1.22,
+  "doy": 1.0,
+  "vinyet": 0.52,
+  "parlama": 0.4,
+  "kontur": [
+   "#b0e8f4",
+   2.6
+  ]
+ },
+ "ku_oda": {
+  "gokUst": "#03040f",
+  "gokAlt": "#1b2a66",
+  "yildiz": 0,
+  "cisim": [
+   0,
+   -1,
+   0
+  ],
+  "cisimRenk": "#000000",
+  "bulut": "#9fb0ea",
+  "bulutIsik": "#36418c",
+  "sis": [
+   60,
+   330
+  ],
+  "hemi": [
+   "#ffdcb0",
+   "#7a5248",
+   1.5
+  ],
+  "ana": [
+   "#ffe0b4",
+   1.7,
+   [
+    -0.3,
+    0.9,
+    -0.7
+   ]
+  ],
+  "dolgu": [
+   "#ffcf9a",
+   1.1
+  ],
+  "deniz": [
+   "#12297a",
+   "#3a63c4"
+  ],
+  "pencere": 1.8,
+  "poz": 1.2,
+  "doy": 1.14,
+  "vinyet": 0.5,
+  "parlama": 0.3,
+  "kontur": [
+   "#ffc890",
+   0.7
+  ]
+ },
+ "ku_safak": {
+  "gokUst": "#3a5a9a",
+  "gokAlt": "#f0b070",
+  "yildiz": 0,
+  "cisim": [
+   0,
+   -1,
+   0
+  ],
+  "cisimRenk": "#000000",
+  "bulut": "#1a2350",
+  "bulutIsik": "#0a1030",
+  "sis": [
+   80,
+   420
+  ],
+  "hemi": [
+   "#b8b0ff",
+   "#c87a50",
+   1.75
+  ],
+  "ana": [
+   "#ffe2a0",
+   2.5,
+   [
+    -0.4,
+    0.8,
+    -0.55
+   ]
+  ],
+  "dolgu": [
+   "#ffe0b0",
+   1.0
+  ],
+  "deniz": [
+   "#12297a",
+   "#3a63c4"
+  ],
+  "pencere": 1.9,
+  "poz": 1.22,
+  "doy": 1.22,
+  "vinyet": 0.2,
+  "parlama": 0.42,
+  "kontur": [
+   "#ffe0a0",
+   1.7
+  ]
  }
 }

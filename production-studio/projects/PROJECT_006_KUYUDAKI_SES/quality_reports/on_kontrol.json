@@ -1,0 +1,125 @@
+{
+ "proje": "PROJECT_006_KUYUDAKI_SES",
+ "tur": 0,
+ "on_kontrol": true,
+ "karar": "PASS",
+ "puan": {
+  "senaryo": 45,
+  "kamera": 100,
+  "gorsel": 100
+ },
+ "hatalar": [
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_002",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 5.7 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_002",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.2 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_003",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.5 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_004",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.3 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_006",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 1.0 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_008",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 5.6 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_009",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 1.3 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_012",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.7 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_016",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.0 saniye.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_HIZ",
+   "sahne": "SCENE_019",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Konuşma hızı saniyede 4.2 kelime.",
+   "oneri": ""
+  },
+  {
+   "kod": "SEN_SURE",
+   "sahne": "SCENE_025",
+   "kategori": "senaryo",
+   "onem": "MINOR",
+   "mesaj": "Sahne 1.1 saniye.",
+   "oneri": ""
+  }
+ ],
+ "yeniden_cizilecek": [],
+ "kanit": {
+  "bilincli_tercih": [
+   "SCENE_002 KAM_KADRAJ: Özne kaşık",
+   "SCENE_003 KAM_KADRAJ: Özne traktör",
+   "SCENE_004 KAM_ENGEL: Kalabalık",
+   "SCENE_004 KAM_KADRAJ: Kalabalık coşku, tek özne yok",
+   "SCENE_010 KAM_KADRAJ: Kaçışan köylüler, tek özne yok",
+   "SCENE_013 KAM_ENGEL: Sarılma",
+   "SCENE_014 KAM_KADRAJ: Çok yakın göz planı",
+   "SCENE_014 KAM_ONNESNE: Çok yakın göz planı",
+   "SCENE_015 GOR_NESNE PROP_056: Gölge duvarda düz bir şekil",
+   "SCENE_017 KAM_KADRAJ: Özne yerdeki izler",
+   "SCENE_019 KAM_KADRAJ: Yüz yerine kuyuya dalış",
+   "SCENE_020 KAM_KADRAJ: Özne uzayan kuyu adam",
+   "SCENE_024 KAM_KADRAJ: Özne kuyu adam",
+   "SCENE_025 KAM_KADRAJ: Kararlı göz planı",
+   "SCENE_027 KAM_KADRAJ: Özne aynadaki yansıma",
+   "SCENE_029 KAM_ENGEL: Altın yığını taşa dönüyor",
+   "SCENE_029 KAM_KADRAJ: Özne kuyudan çıkanlar",
+   "SCENE_034 GOR_NESNE PROP_056: Gölge duvarda düz bir şekil"
+  ]
+ },
+ "zaman": "2027-01-02 08:44:01"
+}

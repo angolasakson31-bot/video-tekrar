@@ -1,0 +1,21 @@
+{
+ "id": "PROP_055",
+ "ad": "Emiş girdabı",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Emiş girdabı",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller6.js)",
+ "uretim_tarifi": {
+  "builder": "emis",
+  "params": {
+   "y": 22
+  }
+ },
+ "builder": "emis",
+ "params": {
+  "y": 22
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

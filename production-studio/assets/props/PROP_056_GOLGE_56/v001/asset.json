@@ -1,0 +1,21 @@
+{
+ "id": "PROP_056",
+ "ad": "Altı kollu gölge",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Altı kollu gölge",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller6.js)",
+ "uretim_tarifi": {
+  "builder": "golge",
+  "params": {
+   "w": 12
+  }
+ },
+ "builder": "golge",
+ "params": {
+  "w": 12
+ },
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

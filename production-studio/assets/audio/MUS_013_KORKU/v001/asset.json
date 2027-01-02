@@ -1,0 +1,14 @@
+{
+ "id": "MUS_013",
+ "ad": "Korku uğultusu",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Korku uğultusu",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket6.py)",
+ "tarif": {
+  "islev": "MUS_013_KORKU"
+ },
+ "dosya": "assets/audio/MUS_013_KORKU.wav"
+}

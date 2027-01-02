@@ -1,0 +1,17 @@
+{
+ "id": "PROP_054",
+ "ad": "Altın yığını",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Altın yığını",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller6.js)",
+ "uretim_tarifi": {
+  "builder": "altinYigin",
+  "params": {}
+ },
+ "builder": "altinYigin",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}

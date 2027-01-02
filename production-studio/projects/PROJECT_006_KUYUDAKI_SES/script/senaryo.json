@@ -1,0 +1,47 @@
+{
+ "kaynak_gerekli": false,
+ "ozet": "Atılanı altına çeviren kuyu sonunda canlı ister; kaybolan kardeşin kılığında gelen kuyu yüzlü adam aynada kendini görüp kendi içine düşer, ama kayanın altından gerçek Kerem seslenir.",
+ "karakterler": [
+  "Yusuf (anlatıcı)",
+  "Kerem",
+  "Anne",
+  "Kuyu yüzlü adam",
+  "Köylüler"
+ ],
+ "mekanlar": [
+  "Kuyulu köy meydanı",
+  "Kerem'in odası",
+  "Kuyunun içi"
+ ],
+ "zaman_cizgisi": [
+  "Kural: atılan altın döner",
+  "Kuyu canlı ister",
+  "Kerem geri gelir",
+  "Takip ve yüzün çıkması",
+  "Ayna",
+  "Kayanın altından ses"
+ ],
+ "nesneler": [
+  "Kuyu",
+  "Kaşık",
+  "Traktör",
+  "Boy aynası",
+  "Altın ayak izleri",
+  "Kaya"
+ ],
+ "gerilim_noktalari": [
+  "SCENE_006",
+  "SCENE_009",
+  "SCENE_015",
+  "SCENE_020",
+  "SCENE_024",
+  "SCENE_031",
+  "SCENE_034"
+ ],
+ "duygu_noktalari": [
+  "SCENE_013",
+  "SCENE_029",
+  "SCENE_033"
+ ],
+ "sonuc": "Kuyu aynada kendini görüp kendi içine düşer, kaybolanlar döner; ama kayanın altındaki ses evdeki Kerem'in gerçek olmadığını söyler."
+}

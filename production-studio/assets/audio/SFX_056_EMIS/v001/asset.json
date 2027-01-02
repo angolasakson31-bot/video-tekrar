@@ -1,0 +1,14 @@
+{
+ "id": "SFX_056",
+ "ad": "Girdap emişi",
+ "kategori": "audio",
+ "surum": 1,
+ "aciklama": "Girdap emişi",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "numpy ses sentezi (pipeline/paket6.py)",
+ "tarif": {
+  "islev": "SFX_056_EMIS"
+ },
+ "dosya": "assets/audio/SFX_056_EMIS.wav"
+}

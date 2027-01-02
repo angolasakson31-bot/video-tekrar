@@ -1,0 +1,17 @@
+{
+ "id": "PROP_057",
+ "ad": "Altın ayak izleri",
+ "kategori": "props",
+ "surum": 1,
+ "aciklama": "Altın ayak izleri",
+ "seed": null,
+ "kaynak": "özgün",
+ "yontem": "prosedürel three.js modeli (engine/modeller6.js)",
+ "uretim_tarifi": {
+  "builder": "izler",
+  "params": {}
+ },
+ "builder": "izler",
+ "params": {},
+ "seed_notu": "Model kodla kurulur, seed kullanılmaz."
+}
