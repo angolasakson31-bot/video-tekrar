@@ -90,3 +90,5 @@ Tam örnek: `projects/PROJECT_002_PAMUK/script/sahneler.py` (çekim listesini `s
 - En korkunç sözü bağırma, sesi alçalt. Son cümle kısa, yavaş ve düz.
 - Karakterler ayrı seslerle konuşsun (rakiplerin zayıf yanı hep aynı ses).
 - Google anahtarı yoksa Chatterbox: `c` harfi "k" okunuyor, seslendirme metninde `dj` yaz. Başa gelen fazla heceyi kes, her cümleyi 2-4 kez okutup yazıya çevirerek seç.
+- Chatterbox sesini kullanıcı "çok kötü" buldu, artık kullanma. Google sesi (`gemini-3.8-flash-tts`) kullan, hikâyeyi tek seferde baştan sona okut.
+- `#` başlıklı uzun yönerge yazma, model onu da yüksek sesle okuyor. Kısa köşeli parantez etiketi yaz. Her kaydı baştan sona yazıya çevirip kontrol et.
